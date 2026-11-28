@@ -1,18 +1,18 @@
 {
   "_notes": "Generado por actualizar.py --nacional. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-11-27T19:08:25",
+  "generated_at": "2026-11-28T17:44:37",
   "summary": {
     "sources_attempted": 9,
     "sources_ok": 8,
     "sources_failed": 1,
-    "events_found": 64,
-    "events_inserted": 39,
+    "events_found": 63,
+    "events_inserted": 38,
     "events_merged": 1,
-    "possible_events": 4,
+    "possible_events": 8,
     "quarantined_candidates": 0,
-    "candidates": 1,
-    "revalidation_attempts": 24,
-    "revalidated_ok": 24,
+    "candidates": 3,
+    "revalidation_attempts": 23,
+    "revalidated_ok": 23,
     "errors": [
       {
         "source": "ChileCultura (Ministerio de las Culturas)",
@@ -54,7 +54,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -92,7 +92,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -195,7 +195,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -233,7 +233,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -271,7 +271,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -309,7 +309,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -356,7 +356,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -475,7 +475,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -513,7 +513,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -551,7 +551,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -734,7 +734,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -772,7 +772,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -859,7 +859,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -887,7 +887,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/31-minutos-400x300.jpg",
-      "discovered_at": "2026-11-27T19:07:20",
+      "discovered_at": "2026-11-28T17:43:39",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -899,7 +899,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:20"
+          "seen_at": "2026-11-28T17:43:39"
         }
       ],
       "changes": [],
@@ -937,7 +937,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -975,7 +975,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1013,7 +1013,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1051,7 +1051,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1089,7 +1089,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1117,7 +1117,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/foto-2-450x300.jpeg",
-      "discovered_at": "2026-11-27T19:07:20",
+      "discovered_at": "2026-11-28T17:43:39",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -1129,7 +1129,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:20"
+          "seen_at": "2026-11-28T17:43:39"
         }
       ],
       "changes": [],
@@ -1167,7 +1167,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1205,7 +1205,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1243,7 +1243,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -1281,115 +1281,189 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
     },
     {
-      "title": "Cultura comunitaria tendrá primera muestra regional en Valdivia",
-      "description": null,
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
       "date": "2026-11-27",
       "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Valdivia",
-      "category": "Empresarial",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Por confirmar",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/cultura-comunitaria-tendra-primera-muestra-regional-en-valdivia/",
-      "source_type": "aggregator",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/taller-de-alfareria-lanco-450x300.jpg",
-      "discovered_at": "2026-11-27T19:07:20",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Agenda Cultural del Ministerio de las Culturas",
-          "url": "https://www.cultura.gob.cl/agendacultural/cultura-comunitaria-tendra-primera-muestra-regional-en-valdivia/",
-          "type": "aggregator",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:07:20"
-        }
-      ],
-      "changes": [],
-      "region": "Los Ríos"
-    },
-    {
-      "title": "Sonidos del sur: Solistas OCM – Concierto de Temporada VIII",
-      "description": null,
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Talca",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Teatro Regional del Maule",
-      "source_url": "https://www.teatroregional.cl/archivo/28546",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": null,
-      "discovered_at": "2026-11-27T19:08:06",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Teatro Regional del Maule",
-          "url": "https://www.teatroregional.cl/archivo/28546",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:08:06"
-        }
-      ],
-      "changes": [],
-      "region": "Maule"
-    },
-    {
-      "title": "Valparaíso vivirá la “Noche de los Teatros Porteños 2026”",
-      "description": null,
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
       "commune": "Valparaíso",
       "category": "Cultura",
       "audience": null,
       "access": null,
       "price_value": null,
       "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:12"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Matta: Memorias de Guerra\"",
+      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
+      "date": "2026-11-27",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Galería de Artes Visuales",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:12"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Noche de los teatros porteños",
+      "description": "En el marco de la Noche de los Teatros Porteños se exhibirá \"El Viaje de Mamadú, encuentro de gigantes al atardecer\" una obra de teatro de marionetas gigantes que invita a emprender un viaje por la memoria, las raíces familiares y los encuentros entre culturas. La obra es apta para todas las edades, se exhibirá…",
+      "date": "2026-11-27",
+      "end_date": null,
+      "time": "21:00",
+      "end_time": "22:30",
+      "venue": "Explanada del Parque Cultural de Valparaíso",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/noche-de-los-teatros-portenos/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/El_viaje_de_mamadu_logos_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/noche-de-los-teatros-portenos/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:12"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Laboratorio de creación performática - NEXOLAB",
+      "description": null,
+      "date": "2026-11-28",
+      "end_date": null,
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Centro Cultural La Moneda",
+      "source_url": "https://www.cclm.cl/actividades/laboratorio-de-creacion-performatica-nexolab/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://cdn.cclm.cl/web/wp-content/uploads/2026/10/nexolab.jpg",
+      "discovered_at": "2026-11-28T17:43:35",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Centro Cultural La Moneda",
+          "url": "https://www.cclm.cl/actividades/laboratorio-de-creacion-performatica-nexolab/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:35"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Seremi de las Culturas y Universidad de La Frontera invitan a exhibición de El Gringuito y a encuentro con su director",
+      "description": null,
+      "date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Los Sauces",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
       "status": "Por confirmar",
       "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/valparaiso-vivira-la-noche-de-los-teatros-portenos-2026/",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/seremi-de-las-culturas-y-universidad-de-la-frontera-invitan-a-exhibicion-de-el-gringuito-y-a-encuentro-con-su-director/",
       "source_type": "aggregator",
       "source_priority": 1,
       "official": true,
-      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/01-1-450x300.jpg",
-      "discovered_at": "2026-11-27T19:07:20",
+      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/afiche-el-gringuito-3-533x300.jpg",
+      "discovered_at": "2026-11-28T17:43:39",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -1397,20 +1471,20 @@
       "sources": [
         {
           "name": "Agenda Cultural del Ministerio de las Culturas",
-          "url": "https://www.cultura.gob.cl/agendacultural/valparaiso-vivira-la-noche-de-los-teatros-portenos-2026/",
+          "url": "https://www.cultura.gob.cl/agendacultural/seremi-de-las-culturas-y-universidad-de-la-frontera-invitan-a-exhibicion-de-el-gringuito-y-a-encuentro-con-su-director/",
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:20"
+          "seen_at": "2026-11-28T17:43:39"
         }
       ],
       "changes": [],
-      "region": "Valparaíso"
+      "region": "La Araucanía"
     },
     {
       "title": "El sonido de los polinizadores: Instalación sonora multiespecie",
       "description": "Las nuevas áreas verdes de GAM se abren a la escucha. Dirigido por Paula Aros Gho y con textos de Nona Fernández, un recorrido sonoro invita a caminar el jar...",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "end_date": "2026-12-13",
       "time": "09:00",
       "end_time": null,
@@ -1422,7 +1496,7 @@
       "access": null,
       "price_value": 0,
       "price_status": "free",
-      "status": "Confirmado",
+      "status": "Reprogramado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
       "source_type": "venue",
@@ -1430,7 +1504,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/PortadaPolizinadores.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": "2026-11-27T19:07:52",
+      "changed_at": "2026-11-28T17:44:08",
       "tags": [],
       "sources": [
         {
@@ -1439,7 +1513,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [
@@ -1874,242 +1948,24 @@
           "source": "Centro Cultural Gabriela Mistral (GAM)",
           "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
           "changed_at": "2026-11-27T19:07:52"
-        }
-      ],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
+        },
         {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:06:49"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
+          "field": "date",
+          "old_value": "2026-11-27",
+          "new_value": "2026-11-28",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-11-28T17:44:08"
+        },
         {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "field": "status",
+          "old_value": "Confirmado",
+          "new_value": "Reprogramado",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-11-28T17:44:08"
         }
       ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Radioteatro: Martín Rivas",
-      "description": null,
-      "date": "2026-11-27",
-      "end_date": "2026-11-28",
-      "time": "20:00",
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/espectaculos/radioteatro-martin-rivas-2026/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Teatro Municipal de Santiago",
-          "url": "https://municipal.cl/espectaculos/radioteatro-martin-rivas-2026/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:07:32"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Teatro Municipal de Iquique recibirá las finales nacionales del XXII Concurso de Composición Musical Luis Advis",
-      "description": null,
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": "20:00",
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Iquique",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Por confirmar",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/teatro-municipal-de-iquique-recibira-las-finales-nacionales-del-xxii-concurso-de-composicion-musical-luis-advis/",
-      "source_type": "aggregator",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/whatsapp-image-2026-11-23-at-15.45.07-450x300.jpeg",
-      "discovered_at": "2026-11-27T19:07:20",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Agenda Cultural del Ministerio de las Culturas",
-          "url": "https://www.cultura.gob.cl/agendacultural/teatro-municipal-de-iquique-recibira-las-finales-nacionales-del-xxii-concurso-de-composicion-musical-luis-advis/",
-          "type": "aggregator",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:07:20"
-        }
-      ],
-      "changes": [],
-      "region": "Tarapacá"
-    },
-    {
-      "title": "Noche de los teatros porteños",
-      "description": "En el marco de la Noche de los Teatros Porteños se exhibirá \"El Viaje de Mamadú, encuentro de gigantes al atardecer\" una obra de teatro de marionetas gigantes que invita a emprender un viaje por la memoria, las raíces familiares y los encuentros entre culturas. La obra es apta para todas las edades, se exhibirá…",
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": "21:00",
-      "end_time": "22:30",
-      "venue": "Explanada del Parque Cultural de Valparaíso",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/noche-de-los-teatros-portenos/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/El_viaje_de_mamadu_logos_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/noche-de-los-teatros-portenos/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:06:49"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Laboratorio de creación performática - NEXOLAB",
-      "description": null,
-      "date": "2026-11-28",
-      "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Centro Cultural La Moneda",
-      "source_url": "https://www.cclm.cl/actividades/laboratorio-de-creacion-performatica-nexolab/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://cdn.cclm.cl/web/wp-content/uploads/2026/10/nexolab.jpg",
-      "discovered_at": "2026-11-27T19:07:15",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Centro Cultural La Moneda",
-          "url": "https://www.cclm.cl/actividades/laboratorio-de-creacion-performatica-nexolab/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-27T19:07:15"
-        }
-      ],
-      "changes": [],
       "region": "Metropolitana"
     },
     {
@@ -2144,7 +2000,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2182,7 +2038,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2220,7 +2076,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2248,7 +2104,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/festival-multicultural-2-450x300.jpg",
-      "discovered_at": "2026-11-27T19:07:20",
+      "discovered_at": "2026-11-28T17:43:39",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -2260,11 +2116,51 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:20"
+          "seen_at": "2026-11-28T17:43:39"
         }
       ],
       "changes": [],
       "region": "Atacama"
+    },
+    {
+      "title": "Radioteatro: Martín Rivas",
+      "description": null,
+      "date": "2026-11-28",
+      "end_date": null,
+      "time": "18:00",
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/radioteatro-martin-rivas-2026/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2026-11-28T17:43:55",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/radioteatro-martin-rivas-2026/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "Enredaderas, mi vida entera",
@@ -2288,7 +2184,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://cdn.cclm.cl/web/wp-content/uploads/2026/11/conciwerto-noviembre-2-birimbao.jpg",
-      "discovered_at": "2026-11-27T19:07:15",
+      "discovered_at": "2026-11-28T17:43:35",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -2300,7 +2196,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:15"
+          "seen_at": "2026-11-28T17:43:35"
         }
       ],
       "changes": [],
@@ -2338,7 +2234,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2376,7 +2272,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2404,7 +2300,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -2416,7 +2312,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -2444,7 +2340,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Amor-festival_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-27T19:07:37",
+      "discovered_at": "2026-11-28T17:43:56",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -2456,7 +2352,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:37"
+          "seen_at": "2026-11-28T17:43:56"
         }
       ],
       "changes": [],
@@ -2494,7 +2390,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2532,7 +2428,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2570,7 +2466,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2608,7 +2504,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2646,7 +2542,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2684,7 +2580,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2722,7 +2618,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2760,7 +2656,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2798,7 +2694,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2836,7 +2732,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2874,7 +2770,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2912,7 +2808,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2950,7 +2846,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -2988,7 +2884,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3026,7 +2922,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3064,7 +2960,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3102,7 +2998,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3140,7 +3036,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3178,7 +3074,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3216,7 +3112,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3254,7 +3150,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3292,7 +3188,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3330,7 +3226,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3358,7 +3254,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3370,7 +3266,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -3398,7 +3294,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/1dscf0307-450x300.jpg",
-      "discovered_at": "2026-11-27T19:07:20",
+      "discovered_at": "2026-11-28T17:43:39",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3410,7 +3306,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:20"
+          "seen_at": "2026-11-28T17:43:39"
         }
       ],
       "changes": [],
@@ -3448,7 +3344,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3486,7 +3382,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3524,7 +3420,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:08:25"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3562,7 +3458,85 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:08:25"
+          "seen_at": "2026-11-28T17:43:12"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Concierto \"Queen sinfónico\"",
+      "description": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "time": "19:00",
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2026-11-28T17:43:55",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-09",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-28T17:44:37",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:44:37"
         }
       ],
       "changes": [],
@@ -3600,7 +3574,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3628,7 +3602,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://i0.wp.com/cclm.idastage.com/web/wp-content/uploads/2020/12/andaki.jpg?fit=2100%2C900&ssl=1",
-      "discovered_at": "2026-11-27T19:07:15",
+      "discovered_at": "2026-11-28T17:43:35",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3640,7 +3614,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:15"
+          "seen_at": "2026-11-28T17:43:35"
         }
       ],
       "changes": [],
@@ -3668,7 +3642,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Pulso-lirico_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-27T19:07:37",
+      "discovered_at": "2026-11-28T17:43:56",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3680,7 +3654,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:37"
+          "seen_at": "2026-11-28T17:43:56"
         }
       ],
       "changes": [],
@@ -3718,12 +3692,12 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         },
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
           "url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio-26/",
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3751,7 +3725,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3763,7 +3737,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -3791,7 +3765,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3803,7 +3777,47 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Concierto: \"El universo de John Williams\"",
+      "description": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "time": "20:00",
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2026-11-28T17:43:55",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -3831,7 +3845,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3843,7 +3857,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -3881,7 +3895,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -3909,7 +3923,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:08:06",
+      "discovered_at": "2026-11-28T17:44:27",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3921,11 +3935,51 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:08:06"
+          "seen_at": "2026-11-28T17:44:27"
         }
       ],
       "changes": [],
       "region": "Maule"
+    },
+    {
+      "title": "Cascanueces y Clarita en el Reino de los Confites",
+      "description": null,
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "time": "15:30",
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2026-11-28T17:43:55",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-11-28T17:43:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "Giselle",
@@ -3949,7 +4003,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3961,7 +4015,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -3989,7 +4043,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Teatro-a-mil_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-27T19:07:37",
+      "discovered_at": "2026-11-28T17:43:56",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4001,7 +4055,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:37"
+          "seen_at": "2026-11-28T17:43:56"
         }
       ],
       "changes": [],
@@ -4029,7 +4083,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-27T19:07:32",
+      "discovered_at": "2026-11-28T17:43:55",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4041,7 +4095,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:07:32"
+          "seen_at": "2026-11-28T17:43:55"
         }
       ],
       "changes": [],
@@ -4079,7 +4133,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-27T19:06:49"
+          "seen_at": "2026-11-28T17:43:12"
         }
       ],
       "changes": [],
@@ -4090,22 +4144,22 @@
     {
       "source_name": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:20",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:43:39",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 23,
-      "events_found": 7,
-      "events_inserted": 7,
+      "pages_fetched": 24,
+      "events_found": 5,
+      "events_inserted": 5,
       "events_merged": 0,
-      "possible_found": 3,
+      "possible_found": 4,
       "error": null
     },
     {
       "source_name": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:52",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:44:08",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4118,8 +4172,8 @@
     {
       "source_name": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:15",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:43:35",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4132,8 +4186,8 @@
     {
       "source_name": "ChileCultura (Ministerio de las Culturas)",
       "source_url": "https://chilecultura.gob.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:06:54",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:43:15",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -4146,8 +4200,8 @@
     {
       "source_name": "Matucana 100",
       "source_url": "https://www.m100.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:37",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:43:56",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4160,13 +4214,13 @@
     {
       "source_name": "Parque Cultural de Valparaíso",
       "source_url": "https://parquecultural.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:08:25",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:44:37",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 36,
-      "events_inserted": 15,
+      "events_found": 35,
+      "events_inserted": 14,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -4174,41 +4228,41 @@
     {
       "source_name": "Teatro Municipal de Santiago",
       "source_url": "https://www.municipal.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:32",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:43:55",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 9,
-      "events_inserted": 9,
+      "events_found": 12,
+      "events_inserted": 12,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 4,
       "error": null
     },
     {
       "source_name": "Teatro Municipal de Temuco",
       "source_url": "https://www.teatromunicipaltemuco.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:07:49",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:44:09",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 1,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Teatro Regional del Maule",
       "source_url": "https://www.teatroregional.cl/",
-      "started_at": "2026-11-27T19:06:49",
-      "finished_at": "2026-11-27T19:08:06",
+      "started_at": "2026-11-28T17:43:12",
+      "finished_at": "2026-11-28T17:44:27",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 17,
-      "events_found": 2,
-      "events_inserted": 2,
+      "pages_fetched": 16,
+      "events_found": 1,
+      "events_inserted": 1,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -4216,64 +4270,64 @@
   ],
   "source_state": {
     "Agenda Cultural del Ministerio de las Culturas": {
-      "last_checked_at": "2026-11-27T19:07:20",
-      "last_success_at": "2026-11-27T19:07:20",
+      "last_checked_at": "2026-11-28T17:43:39",
+      "last_success_at": "2026-11-28T17:43:39",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Centro Cultural Gabriela Mistral (GAM)": {
-      "last_checked_at": "2026-11-27T19:07:52",
-      "last_success_at": "2026-11-27T19:07:52",
+      "last_checked_at": "2026-11-28T17:44:08",
+      "last_success_at": "2026-11-28T17:44:08",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Centro Cultural La Moneda": {
-      "last_checked_at": "2026-11-27T19:07:15",
-      "last_success_at": "2026-11-27T19:07:15",
+      "last_checked_at": "2026-11-28T17:43:35",
+      "last_success_at": "2026-11-28T17:43:35",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "ChileCultura (Ministerio de las Culturas)": {
-      "last_checked_at": "2026-11-27T19:06:54",
+      "last_checked_at": "2026-11-28T17:43:15",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 25,
+      "consecutive_failures": 26,
       "refresh_interval_hours": 24
     },
     "Matucana 100": {
-      "last_checked_at": "2026-11-27T19:07:37",
-      "last_success_at": "2026-11-27T19:07:37",
+      "last_checked_at": "2026-11-28T17:43:56",
+      "last_success_at": "2026-11-28T17:43:56",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Parque Cultural de Valparaíso": {
-      "last_checked_at": "2026-11-27T19:08:25",
-      "last_success_at": "2026-11-27T19:08:25",
+      "last_checked_at": "2026-11-28T17:44:37",
+      "last_success_at": "2026-11-28T17:44:37",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Santiago": {
-      "last_checked_at": "2026-11-27T19:07:32",
-      "last_success_at": "2026-11-27T19:07:32",
+      "last_checked_at": "2026-11-28T17:43:55",
+      "last_success_at": "2026-11-28T17:43:55",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Temuco": {
-      "last_checked_at": "2026-11-27T19:07:49",
-      "last_success_at": "2026-11-27T19:07:49",
+      "last_checked_at": "2026-11-28T17:44:09",
+      "last_success_at": "2026-11-28T17:44:09",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Regional del Maule": {
-      "last_checked_at": "2026-11-27T19:08:06",
-      "last_success_at": "2026-11-27T19:08:06",
+      "last_checked_at": "2026-11-28T17:44:27",
+      "last_success_at": "2026-11-28T17:44:27",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -4281,126 +4335,6 @@
   },
   "skipped_by_cadence": [],
   "possible_events": [
-    {
-      "title": "27.11.2026 / La Araucanía",
-      "raw_text": "27.11.2026 / La Araucanía",
-      "date": "2026-11-27",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "El plazo de de postulación es hasta el 27 de noviembre de 2026 a las 15:00 horas de Santiago de Chile.",
-      "raw_text": "El plazo de de postulación es hasta el 27 de noviembre de 2026 a las 15:00 horas de Santiago de Chile.",
-      "date": "2026-11-27",
-      "commune": "Santiago",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/paocc/ingreso-y-continuidad-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
-      "raw_text": "El perímetro de cortes de tránsito informado contempla restricciones desde el viernes 27 de noviembre a las 18:00 horas hasta el lunes 30 a las 05:00: Brasil con Matta y Los Carrera; Pedro Pablo Muñoz con Prat y Cordovez; Balmaceda con Prat y Cordovez; y Eduardo de la Barra con Matta y Los Carrera. Los desvíos y accesos deberán corroborarse con el plano oficial.",
-      "date": "2026-11-27",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/arc-2026-revela-su-parrilla-nacional-con-historica-inversion-ministerial-y-apuesta-por-revitalizar-la-serena/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
-      "raw_text": "Las presentaciones se desarrollarán el miércoles 25, jueves 26 y viernes 27 de noviembre, a partir de las 20:00 horas, en el Teatro Municipal de Iquique, con entrada gratuita y liberada, sujeta a la capacidad del recinto y por orden de llegada.",
-      "date": "2026-11-27",
-      "commune": "Iquique",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/teatro-municipal-de-iquique-recibira-las-finales-nacionales-del-xxii-concurso-de-composicion-musical-luis-advis/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Tarapacá"
-    },
-    {
-      "title": "PUBLICADO EL 27 NOVIEMBRE, 2026",
-      "raw_text": "PUBLICADO EL 27 NOVIEMBRE, 2026",
-      "date": "2026-11-27",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/seremi-de-las-culturas-y-universidad-de-la-frontera-invitan-a-exhibicion-de-el-gringuito-y-a-encuentro-con-su-director/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "Laboratorio de apreciación fotográfica: En movimiento",
-      "raw_text": "El programa contempla 9 sesiones distribuidas durante tres semanas, de martes a jueves, y culmina con una exposición colectiva el jueves 27 de noviembre, donde se compartirán los resultados del proceso.",
-      "date": "2026-11-27",
-      "commune": "Santiago",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/laboratorio-de-apreciacion-fotografica-en-movimiento/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Mis tickets",
-      "raw_text": "Este encuentro forma parte de las actividades vinculadas a Lo que la noche le cuenta al día, exposición que reúne a 21 destacados artistas argentinos bajo la curaduría de Andrés Duprat y Diego Sileo. La muestra, que podrá visitarse entre el 27 de noviembre de 2026 y el 7 de marzo de 2027, propone un recorrido por más de cinco décadas de creación artística, abordando las transformaciones, contradicciones y acontecimientos que han marcado la historia contemporánea de Argentina.",
-      "date": "2026-11-27",
-      "commune": "Santiago",
-      "source": "Centro Cultural La Moneda",
-      "source_url": "https://www.cclm.cl/actividades/lo-que-el-libro-le-cuenta-a-la-noche/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Viernes 27 de noviembre – 20:00 horas",
-      "raw_text": "Viernes 27 de noviembre – 20:00 horas",
-      "date": "2026-11-27",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/espectaculos/radioteatro-martin-rivas-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Concierto IX – Haydn: Los Adioses, 27 Noviembre 20:00 hrs.",
-      "raw_text": "Concierto IX – Haydn: Los Adioses, 27 Noviembre 20:00 hrs.",
-      "date": "2026-11-27",
-      "commune": "Temuco",
-      "source": "Teatro Municipal de Temuco",
-      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "La Araucanía"
-    },
-    {
-      "title": "Detrás de cada nota – 27 de noviembre a las 11:30 horas",
-      "raw_text": "Detrás de cada nota – 27 de noviembre a las 11:30 horas",
-      "date": "2026-11-27",
-      "commune": "Temuco",
-      "source": "Teatro Municipal de Temuco",
-      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "La Araucanía"
-    },
-    {
-      "title": "Orquesta Infantil y Juvenil del TRM es seleccionada por segunda vez para participar en el Festival Fernando Rosas",
-      "raw_text": "La agrupación formativa del Teatro Regional del Maule regresará al Teatro Municipal de Santiago el próximo 27 de noviembre, luego de ser seleccionada entre 25 orquestas postulantes de distintas partes del país. Será su segunda participación en este importante encuentro, tras haber formado parte de la edición 2024.",
-      "date": "2026-11-27",
-      "commune": "Santiago",
-      "source": "Teatro Regional del Maule",
-      "source_url": "https://www.teatroregional.cl/archivo/28463",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "VIERNES 27 DE NOVIEMBRE 2026",
-      "raw_text": "VIERNES 27 DE NOVIEMBRE 2026",
-      "date": "2026-11-27",
-      "commune": "Talca",
-      "source": "Teatro Regional del Maule",
-      "source_url": "https://www.teatroregional.cl/archivo/28546",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Maule"
-    },
     {
       "title": "La cita gratuita será el 28 y 29 de noviembre, entre las 15:00 y las 00:00 horas, en el casco histórico de La Serena.",
       "raw_text": "La cita gratuita será el 28 y 29 de noviembre, entre las 15:00 y las 00:00 horas, en el casco histórico de La Serena.",
@@ -4482,6 +4416,26 @@
       "region": "La Araucanía"
     },
     {
+      "title": "4, 5 y 6 de diciembre · 20:00 horas· Carpa Teatro Trashumantes, Temuco. Estreno oficial.",
+      "raw_text": "4, 5 y 6 de diciembre · 20:00 horas· Carpa Teatro Trashumantes, Temuco. Estreno oficial.",
+      "date": "2026-12-05",
+      "commune": "Temuco",
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
+    },
+    {
+      "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
+      "raw_text": "La compañía presenta su segunda obra el 4, 5 y 6 de diciembre, a las 20:00 hrs, en Carpa Teatro Trashumantes. Cinco actantes llevan a escena una investigación sobre el cuerpo y la mirada que comenzó en 2024 con el apoyo de Iberescena",
+      "date": "2026-12-05",
+      "commune": null,
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": null
+    },
+    {
       "title": "5 y 6 de diciembre",
       "raw_text": "5 y 6 de diciembre",
       "date": "2026-12-05",
@@ -4552,6 +4506,16 @@
       "region": "Metropolitana"
     },
     {
+      "title": "8 de diciembre",
+      "raw_text": "8 de diciembre",
+      "date": "2026-12-08",
+      "commune": "Santiago",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "Metropolitana"
+    },
+    {
       "title": "9 al 19 de diciembre | 2020",
       "raw_text": "9 al 19 de diciembre | 2020",
       "date": "2026-12-09",
@@ -4590,6 +4554,16 @@
       "source_url": "https://www.cclm.cl/actividades/14-muestra-de-cine-iberoamericano/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
+    },
+    {
+      "title": "11 de diciembre · Espacio Cultural Galo Sepúlveda, Temuco. Fecha por ratificar con la sala. Horario por anunciar.",
+      "raw_text": "11 de diciembre · Espacio Cultural Galo Sepúlveda, Temuco. Fecha por ratificar con la sala. Horario por anunciar.",
+      "date": "2026-12-11",
+      "commune": "Temuco",
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
     },
     {
       "title": "Viernes 11 de diciembre",
@@ -4642,6 +4616,16 @@
       "region": "Metropolitana"
     },
     {
+      "title": "Sábado 12 de diciembre",
+      "raw_text": "Sábado 12 de diciembre",
+      "date": "2026-12-12",
+      "commune": "Santiago",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "Metropolitana"
+    },
+    {
       "title": "Sábado 12 de diciembre – 12:00 horas / Función familiar",
       "raw_text": "Sábado 12 de diciembre – 12:00 horas / Función familiar",
       "date": "2026-12-12",
@@ -4668,6 +4652,16 @@
       "commune": "Santiago",
       "source": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/actividades/14-muestra-de-cine-iberoamericano/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Domingo 13 de diciembre de 2026",
+      "raw_text": "Domingo 13 de diciembre de 2026",
+      "date": "2026-12-13",
+      "commune": "Santiago",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
     },
@@ -4782,6 +4776,16 @@
       "region": "Metropolitana"
     },
     {
+      "title": "18 de diciembre · Centro Cultural de Lautaro, comuna de Lautaro. Horario por anunciar.",
+      "raw_text": "18 de diciembre · Centro Cultural de Lautaro, comuna de Lautaro. Horario por anunciar.",
+      "date": "2026-12-18",
+      "commune": "Lautaro",
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
+    },
+    {
       "title": "18 al 31 de diciembre | 2020",
       "raw_text": "18 al 31 de diciembre | 2020",
       "date": "2026-12-18",
@@ -4828,6 +4832,16 @@
       "commune": "Santiago",
       "source": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/actividades/14-muestra-de-cine-iberoamericano/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Del 18 hasta 19 de diciembre",
+      "raw_text": "Del 18 hasta 19 de diciembre",
+      "date": "2026-12-19",
+      "commune": "Santiago",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
     },
@@ -6493,6 +6507,24 @@
       "url": "https://ww2.teatromunicipaltemuco.cl/product/concierto-x-voces-del-barroco-18-diciembre-2000-hrs/",
       "domain": "ww2.teatromunicipaltemuco.cl",
       "found_on": "https://www.teatromunicipaltemuco.cl/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ticketera.municipal.cl/2026-C-SIND-QUEENSINFONICO?funcion=2026-C-SIND-QUEENSINF-20261208-19H",
+      "domain": "ticketera.municipal.cl",
+      "found_on": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ticketera.municipal.cl/2026-C-WILLIAMS?funcion=2026--C-WILLIAMS-20261213-20H",
+      "domain": "ticketera.municipal.cl",
+      "found_on": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ticketera.municipal.cl/2026-B-SIND-CASCANUECES?funcion=20261218-1530H-SIND-CASCANUECES",
+      "domain": "ticketera.municipal.cl",
+      "found_on": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
       "reason": "Enlace externo con pinta de agenda/eventos"
     }
   ]
