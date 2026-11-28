@@ -12,6 +12,7 @@ from scripts.agenda import load_agenda, render_agenda, render_filters, upcoming_
 NOW = datetime(2026, 10, 24, 12, tzinfo=timezone.utc)
 TODAY = date(2026, 10, 24)
 ROOT = Path(__file__).resolve().parents[1]
+WEEKEND_FIXTURE = ROOT / "tests" / "fixtures" / "agenda_manual_2026-10-31.json"
 
 
 def event(**changes):
@@ -217,6 +218,17 @@ class ManualAgendaFileTests(unittest.TestCase):
                 self.assertEqual(upcoming_events({"events": [item]}, date(1970, 1, 1))[0]["title"],
                                  item["title"])
 
+    def test_fixture_entries_pass_the_same_publication_checks(self):
+        # La copia retirada sigue validando el formato que deben cumplir las fichas nuevas.
+        import json
+        payload = json.loads(WEEKEND_FIXTURE.read_text(encoding="utf-8"))
+        self.assertEqual(len(payload["events"]), 3)
+        for item in payload["events"]:
+            with self.subTest(item.get("title")):
+                for field in ("title", "date", "commune", "region", "source_url", "source"):
+                    self.assertTrue(item.get(field), field)
+                self.assertTrue(item["source_url"].startswith("https://"))
+
 
 class LocalSnapshotTests(unittest.TestCase):
     def test_reads_local_files_and_skips_missing_ones(self):
@@ -232,10 +244,10 @@ class LocalSnapshotTests(unittest.TestCase):
 
 
 class ConfirmedWeekendEventsTests(unittest.TestCase):
-    """Regresión: la agenda no debe ignorar eventos concretos verificados."""
+    """Regresión: la agenda no debe ignorar eventos concretos verificados (copia fija del fin de semana 30-10/01-11-2026)."""
     def test_biobio_festivals_and_national_concert_keep_correct_regions(self):
         import json
-        payload = json.loads((ROOT / "eventos" / "agenda_manual.json").read_text(encoding="utf-8"))
+        payload = json.loads(WEEKEND_FIXTURE.read_text(encoding="utf-8"))
         events = upcoming_events(payload, date(2026, 10, 31))
         by_title = {item["title"]: item for item in events}
         self.assertIn("Oktoberfest Concepción 2026", by_title)
@@ -248,7 +260,7 @@ class ConfirmedWeekendEventsTests(unittest.TestCase):
 
     def test_multiday_festivals_remain_visible_on_november_first_then_expire(self):
         import json
-        payload = json.loads((ROOT / "eventos" / "agenda_manual.json").read_text(encoding="utf-8"))
+        payload = json.loads(WEEKEND_FIXTURE.read_text(encoding="utf-8"))
         on_sunday = upcoming_events(payload, date(2026, 11, 1))
         self.assertEqual(len(on_sunday), 3)
         self.assertEqual(len(upcoming_events(payload, date(2026, 11, 2))), 0)
@@ -257,7 +269,7 @@ class ConfirmedWeekendEventsTests(unittest.TestCase):
 
     def test_manual_events_coexist_with_other_snapshots(self):
         import json
-        payload = json.loads((ROOT / "eventos" / "agenda_manual.json").read_text(encoding="utf-8"))
+        payload = json.loads(WEEKEND_FIXTURE.read_text(encoding="utf-8"))
         with patch.dict(os.environ, {}, clear=True):
             items = load_agenda(
                 datetime(2026, 11, 1, 13, tzinfo=timezone.utc),
