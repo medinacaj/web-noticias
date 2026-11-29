@@ -1,0 +1,67 @@
+name: Actualización para Codex
+description: Registrar una mejora, error, funcionalidad o decisión del producto sin iniciar su implementación.
+title: "[ACTUALIZACIÓN] "
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de solicitud
+      options:
+        - Mejora funcional
+        - Nueva funcionalidad
+        - Corrección de error
+        - Diseño y accesibilidad
+        - Seguridad y rendimiento
+        - Contenido o documentación
+        - Infraestructura
+        - Decisión del propietario
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      options:
+        - Por evaluar
+        - P0 - Crítica
+        - P1 - Alta
+        - P2 - Normal
+        - P3 - Futura
+    validations:
+      required: true
+  - type: dropdown
+    id: estado
+    attributes:
+      label: Modalidad
+      options:
+        - Registrar para evaluación
+        - Solicitud autorizada para preparar implementación
+        - Decisión confirmada del propietario
+    validations:
+      required: true
+  - type: textarea
+    id: solicitud
+    attributes:
+      label: Qué debe cambiar
+      description: Describe el resultado esperado con tus propias palabras.
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto y referencias
+      description: Módulo, pantalla, issue, PR o decisión relacionada. No incluyas secretos ni datos personales.
+  - type: textarea
+    id: aceptacion
+    attributes:
+      label: Criterios de aceptación
+      description: Qué debe funcionar o comprobarse. Si no están definidos, Codex debe precisarlos antes de programar.
+  - type: textarea
+    id: restricciones
+    attributes:
+      label: Restricciones y autorizaciones
+      description: Indica qué debe conservarse, entornos permitidos y decisiones expresas. Registrar no autoriza desplegar, cobrar ni modificar datos reales.
+  - type: markdown
+    attributes:
+      value: |
+        **Continuidad:** el agente debe leer las instrucciones y memoria de este repositorio, verificar issues/PR existentes, evitar duplicados, comprobar el SHA y respetar decisiones confirmadas. Al ejecutar, registrar rama, PR, SHA, pruebas, entorno realmente verificado, bloqueos y siguiente acción. Cerrar solo con criterios de aceptación satisfechos. No publicar credenciales, datos privados ni evidencia sensible.
