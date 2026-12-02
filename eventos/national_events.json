@@ -1,18 +1,18 @@
 {
   "_notes": "Generado por actualizar.py --nacional. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-11-30T22:47:47",
+  "generated_at": "2026-12-02T07:06:49",
   "summary": {
     "sources_attempted": 9,
     "sources_ok": 8,
     "sources_failed": 1,
-    "events_found": 59,
-    "events_inserted": 36,
+    "events_found": 75,
+    "events_inserted": 43,
     "events_merged": 1,
-    "possible_events": 3,
+    "possible_events": 2,
     "quarantined_candidates": 0,
-    "candidates": 0,
-    "revalidation_attempts": 19,
-    "revalidated_ok": 19,
+    "candidates": 2,
+    "revalidation_attempts": 20,
+    "revalidated_ok": 20,
     "errors": [
       {
         "source": "ChileCultura (Ministerio de las Culturas)",
@@ -22,44 +22,6 @@
     "skipped_by_cadence": 0
   },
   "events": [
-    {
-      "title": "Día de los Difuntos",
-      "description": "Música, arte y tradición mexicana se tomarán Barrio Lastarria en una celebración gratuita.",
-      "date": "2026-11-01",
-      "end_date": null,
-      "time": "14:00",
-      "end_time": "14:00",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Central",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/dia-de-muertos-en-barrio-lastarria/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/vecteezy_day-of-the-dead-skulls-a.253aee8a.fill-1200x630.jpg",
-      "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/dia-de-muertos-en-barrio-lastarria/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:46:35"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
     {
       "title": "35º Festival de Música Contemporánea UC",
       "description": "GAM será sede de las tres primeras jornadas de la edición aniversario del Festival de Música Contemporánea UC, un encuentro que reunirá a destacados ensamble...",
@@ -92,7 +54,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -195,7 +157,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -233,7 +195,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -271,7 +233,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -309,7 +271,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -356,7 +318,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -475,7 +437,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -513,7 +475,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -551,7 +513,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -734,7 +696,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -772,7 +734,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -859,7 +821,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -897,7 +859,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -935,7 +897,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -973,7 +935,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1011,7 +973,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1049,7 +1011,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1087,7 +1049,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1125,7 +1087,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1163,7 +1125,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1201,7 +1163,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1239,7 +1201,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1277,7 +1239,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1315,7 +1277,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1353,7 +1315,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1391,7 +1353,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1429,7 +1391,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1467,7 +1429,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -1505,7 +1467,199 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "9no Amor Festival Internacional de Cine LGBT+",
+      "description": null,
+      "date": "2026-12-01",
+      "end_date": "2026-12-05",
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Estación Central",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Matucana 100",
+      "source_url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Amor-festival_slidehome_1920x1488.jpg",
+      "discovered_at": "2026-12-02T07:05:56",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Matucana 100",
+          "url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:56"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-01",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Matta: Memorias de Guerra\"",
+      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
+      "date": "2026-12-01",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Galería de Artes Visuales",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Lanzamiento Creative Bureaucracy Festival LATAM",
+      "description": "Una instancia para reflexionar sobre el futuro de la innovación pública en América Latina y conocer una iniciativa que busca impulsar nuevas formas de colabo...",
+      "date": "2026-12-01",
+      "end_date": null,
+      "time": "10:30",
+      "end_time": "10:30",
+      "venue": "Centro Gabriela Mistral - GAM - Sala A1 (Edificio A, piso 1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Empresarial",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Latam.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2026-11-18T18:16:30",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Música Master Class: recursos de estudio e interpretación del piano cubano y latin jazz",
+      "description": "Les invitamos a la clase magistral “Recursos para la interpretación y el estudio del piano cubano y latin jazz” impartido por la pianista Gabriela Cáceres, en sus estudios con la pianista cubana Ariacne Trujillo, como parte de la actividad de cierre y transferencia de conocimientos del proyecto de beca de especialización, financiado por el fondo…",
+      "date": "2026-12-01",
+      "end_date": null,
+      "time": "18:00",
+      "end_time": "19:30",
+      "venue": "Sala de Lectura del Parque Cultural de Valparaíso",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/musica-master-class-recursos-de-estudio-e-interpretacion-del-piano-cubano-y-latin-jazz/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Mastejazz_PCdV_Web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/musica-master-class-recursos-de-estudio-e-interpretacion-del-piano-cubano-y-latin-jazz/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
         }
       ],
       "changes": [],
@@ -1514,18 +1668,18 @@
     {
       "title": "Cuatro películas y un homenaje a Sebastián Lelio: Biobío celebra el Día del Cine Chileno",
       "description": null,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "end_date": "2026-12-04",
       "time": null,
       "end_time": null,
       "venue": null,
       "address": null,
       "commune": "Concepción",
-      "category": "Comunidad",
+      "category": "Cultura",
       "audience": null,
       "access": null,
-      "price_value": 0,
-      "price_status": "free",
+      "price_value": null,
+      "price_status": "pending",
       "status": "Por confirmar",
       "source": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/eventos-actividades/cuatro-peliculas-y-un-homenaje-a-sebastian-lelio-biobio-celebra-el-dia-del-cine-chileno/",
@@ -1533,7 +1687,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/el-deshielo-514x300.jpeg",
-      "discovered_at": "2026-11-30T22:46:56",
+      "discovered_at": "2026-12-02T07:05:49",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -1545,7 +1699,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:56"
+          "seen_at": "2026-12-02T07:05:49"
         }
       ],
       "changes": [],
@@ -1554,7 +1708,7 @@
     {
       "title": "El sonido de los polinizadores: Instalación sonora multiespecie",
       "description": "Las nuevas áreas verdes de GAM se abren a la escucha. Dirigido por Paula Aros Gho y con textos de Nona Fernández, un recorrido sonoro invita a caminar el jar...",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "end_date": "2026-12-13",
       "time": "09:00",
       "end_time": null,
@@ -1566,7 +1720,7 @@
       "access": null,
       "price_value": 0,
       "price_status": "free",
-      "status": "Reprogramado",
+      "status": "Confirmado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
       "source_type": "venue",
@@ -1574,7 +1728,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/PortadaPolizinadores.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": "2026-11-30T22:47:22",
+      "changed_at": "2026-12-02T07:06:14",
       "tags": [],
       "sources": [
         {
@@ -1583,7 +1737,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [
@@ -2066,54 +2220,30 @@
           "source": "Centro Cultural Gabriela Mistral (GAM)",
           "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
           "changed_at": "2026-11-30T22:47:22"
-        }
-      ],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "9no Amor Festival Internacional de Cine LGBT+",
-      "description": null,
-      "date": "2026-12-01",
-      "end_date": "2026-12-05",
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Estación Central",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Matucana 100",
-      "source_url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Amor-festival_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-30T22:47:02",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
+        },
         {
-          "name": "Matucana 100",
-          "url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:47:02"
+          "field": "date",
+          "old_value": "2026-11-30",
+          "new_value": "2026-12-02",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-02T07:06:14"
+        },
+        {
+          "field": "status",
+          "old_value": "Reprogramado",
+          "new_value": "Confirmado",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-02T07:06:14"
         }
       ],
-      "changes": [],
       "region": "Metropolitana"
     },
     {
       "title": "Exposición \"Arte en fuga\"",
       "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "end_date": null,
       "time": "10:00",
       "end_time": "19:30",
@@ -2142,7 +2272,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2151,7 +2281,7 @@
     {
       "title": "Exposición \"Matta: Memorias de Guerra\"",
       "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "end_date": null,
       "time": "10:00",
       "end_time": "18:30",
@@ -2180,45 +2310,121 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
     },
     {
-      "title": "Lanzamiento Creative Bureaucracy Festival LATAM",
-      "description": "Una instancia para reflexionar sobre el futuro de la innovación pública en América Latina y conocer una iniciativa que busca impulsar nuevas formas de colabo...",
-      "date": "2026-12-01",
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-03",
       "end_date": null,
-      "time": "10:30",
-      "end_time": "10:30",
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Matta: Memorias de Guerra\"",
+      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
+      "date": "2026-12-03",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Galería de Artes Visuales",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:05:17"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Cortos en grande 2026",
+      "description": "El festival regresa a GAM para celebrar 10 años con lo mejor del cortometraje nacional e internacional, homenajes a cineastas y actividades para conectar a n...",
+      "date": "2026-12-03",
+      "end_date": "2026-12-06",
+      "time": "17:00",
+      "end_time": null,
       "venue": "Centro Gabriela Mistral - GAM - Sala A1 (Edificio A, piso 1)",
       "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
       "commune": "Santiago",
-      "category": "Empresarial",
+      "category": "Cultura",
       "audience": null,
       "access": null,
       "price_value": 0,
       "price_status": "free",
       "status": "Confirmado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
       "source_type": "venue",
       "source_priority": 1,
       "official": true,
-      "image_url": "https://gam.cl/media/images/Latam.2e16d0ba.fill-1200x630.png",
-      "discovered_at": "2026-11-18T18:16:30",
+      "image_url": "https://gam.cl/media/images/CortosEnGrande_1.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2026-12-02T07:06:14",
       "changed_at": null,
       "tags": [],
       "sources": [
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:06:14"
         }
       ],
       "changes": [],
@@ -2227,158 +2433,6 @@
     {
       "title": "Exposición \"Arte en fuga\"",
       "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-02",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:46:35"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-02",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:46:35"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-03",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:46:35"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-03",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-11-30T22:46:35"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
       "date": "2026-12-04",
       "end_date": null,
       "time": "10:00",
@@ -2408,7 +2462,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2446,7 +2500,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2484,7 +2538,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2522,7 +2576,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2560,7 +2614,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2598,7 +2652,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2636,7 +2690,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2674,7 +2728,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2712,7 +2766,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2750,7 +2804,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2788,7 +2842,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2826,7 +2880,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2864,7 +2918,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2902,7 +2956,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2940,7 +2994,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -2978,7 +3032,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3006,7 +3060,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3018,7 +3072,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
@@ -3046,7 +3100,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/1dscf0307-450x300.jpg",
-      "discovered_at": "2026-11-30T22:46:56",
+      "discovered_at": "2026-12-02T07:05:49",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3058,7 +3112,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:56"
+          "seen_at": "2026-12-02T07:05:49"
         }
       ],
       "changes": [],
@@ -3096,7 +3150,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3134,7 +3188,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3172,7 +3226,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3210,7 +3264,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3238,7 +3292,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3250,7 +3304,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
@@ -3288,7 +3342,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3326,7 +3380,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3354,7 +3408,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://i0.wp.com/cclm.idastage.com/web/wp-content/uploads/2020/12/andaki.jpg?fit=2100%2C900&ssl=1",
-      "discovered_at": "2026-11-30T22:46:45",
+      "discovered_at": "2026-12-02T07:05:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3366,7 +3420,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:45"
+          "seen_at": "2026-12-02T07:05:33"
         }
       ],
       "changes": [],
@@ -3404,7 +3458,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3442,7 +3496,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:46"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3480,7 +3534,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:46"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3508,7 +3562,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/foto-2-450x300.jpeg",
-      "discovered_at": "2026-11-30T22:46:56",
+      "discovered_at": "2026-12-02T07:05:49",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3520,7 +3574,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:56"
+          "seen_at": "2026-12-02T07:05:49"
         }
       ],
       "changes": [],
@@ -3548,7 +3602,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Pulso-lirico_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-30T22:47:02",
+      "discovered_at": "2026-12-02T07:05:56",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3560,11 +3614,87 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:02"
+          "seen_at": "2026-12-02T07:05:56"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-12",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-12",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Festival Periscopio",
@@ -3598,12 +3728,12 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         },
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
           "url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio-26/",
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3641,7 +3771,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:46"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3669,7 +3799,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3681,7 +3811,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
@@ -3709,7 +3839,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3721,11 +3851,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-13",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Literatura \"Feria Internacional del Libro de Valparaíso\"",
@@ -3759,7 +3927,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:46"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3787,7 +3955,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3799,7 +3967,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
@@ -3827,7 +3995,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3839,11 +4007,125 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-15",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-16",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-17",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "La furia del libro 2026",
@@ -3877,7 +4159,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -3905,7 +4187,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:30",
+      "discovered_at": "2026-12-02T07:06:21",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3917,11 +4199,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:30"
+          "seen_at": "2026-12-02T07:06:21"
         }
       ],
       "changes": [],
       "region": "Maule"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Cascanueces y Clarita en el Reino de los Confites",
@@ -3945,7 +4265,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3957,11 +4277,125 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-19",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-20",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-22",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Giselle",
@@ -3985,7 +4419,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3997,11 +4431,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Hasta que la muerte no nos separe\"",
+      "description": "es un proyecto de investigación y creación artística desarrollado por Mauricio Toro-Goya y Daniela Bertolini O’Ryan, que tensiona la institución del matrimonio para abordar críticamente las distintas formas de control institucional sobre los cuerpos y los afectos, así como la producción de imágenes e imaginarios sociales mediados por las tecnologías contemporáneas, particularmente la inteligencia artificial…",
+      "date": "2026-12-23",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Sala Laboratorio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Hasta_que_la_muerte_no_no_separe_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-02T07:06:49",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-hasta-que-la-muerte-no-nos-separe/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-02T07:06:49"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Festival Teatro a Mil 2027",
@@ -4025,7 +4497,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Teatro-a-mil_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-11-30T22:47:02",
+      "discovered_at": "2026-12-02T07:05:56",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4037,7 +4509,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:02"
+          "seen_at": "2026-12-02T07:05:56"
         }
       ],
       "changes": [],
@@ -4065,7 +4537,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-11-30T22:47:15",
+      "discovered_at": "2026-12-02T07:05:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4077,7 +4549,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:47:15"
+          "seen_at": "2026-12-02T07:05:50"
         }
       ],
       "changes": [],
@@ -4115,7 +4587,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-11-30T22:46:35"
+          "seen_at": "2026-12-02T07:05:17"
         }
       ],
       "changes": [],
@@ -4126,36 +4598,36 @@
     {
       "source_name": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:46:56",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:05:49",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 23,
       "events_found": 3,
       "events_inserted": 3,
       "events_merged": 0,
-      "possible_found": 2,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:22",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:06:14",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 4,
-      "events_inserted": 0,
+      "events_found": 13,
+      "events_inserted": 1,
       "events_merged": 1,
-      "possible_found": 1,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:46:45",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:05:33",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4168,8 +4640,8 @@
     {
       "source_name": "ChileCultura (Ministerio de las Culturas)",
       "source_url": "https://chilecultura.gob.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:46:41",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:05:20",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -4182,12 +4654,12 @@
     {
       "source_name": "Matucana 100",
       "source_url": "https://www.m100.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:02",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:05:56",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 4,
+      "events_found": 3,
       "events_inserted": 3,
       "events_merged": 0,
       "possible_found": 0,
@@ -4196,13 +4668,13 @@
     {
       "source_name": "Parque Cultural de Valparaíso",
       "source_url": "https://parquecultural.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:46",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:06:49",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 36,
-      "events_inserted": 18,
+      "events_found": 44,
+      "events_inserted": 24,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -4210,8 +4682,8 @@
     {
       "source_name": "Teatro Municipal de Santiago",
       "source_url": "https://www.municipal.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:15",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:05:50",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4224,22 +4696,22 @@
     {
       "source_name": "Teatro Municipal de Temuco",
       "source_url": "https://www.teatromunicipaltemuco.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:26",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:06:07",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 2,
       "error": null
     },
     {
       "source_name": "Teatro Regional del Maule",
       "source_url": "https://www.teatroregional.cl/",
-      "started_at": "2026-11-30T22:46:35",
-      "finished_at": "2026-11-30T22:47:30",
+      "started_at": "2026-12-02T07:05:17",
+      "finished_at": "2026-12-02T07:06:21",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 16,
@@ -4252,64 +4724,64 @@
   ],
   "source_state": {
     "Agenda Cultural del Ministerio de las Culturas": {
-      "last_checked_at": "2026-11-30T22:46:56",
-      "last_success_at": "2026-11-30T22:46:56",
+      "last_checked_at": "2026-12-02T07:05:49",
+      "last_success_at": "2026-12-02T07:05:49",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Centro Cultural Gabriela Mistral (GAM)": {
-      "last_checked_at": "2026-11-30T22:47:22",
-      "last_success_at": "2026-11-30T22:47:22",
+      "last_checked_at": "2026-12-02T07:06:14",
+      "last_success_at": "2026-12-02T07:06:14",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Centro Cultural La Moneda": {
-      "last_checked_at": "2026-11-30T22:46:45",
-      "last_success_at": "2026-11-30T22:46:45",
+      "last_checked_at": "2026-12-02T07:05:33",
+      "last_success_at": "2026-12-02T07:05:33",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "ChileCultura (Ministerio de las Culturas)": {
-      "last_checked_at": "2026-11-30T22:46:41",
+      "last_checked_at": "2026-12-02T07:05:20",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 28,
+      "consecutive_failures": 29,
       "refresh_interval_hours": 24
     },
     "Matucana 100": {
-      "last_checked_at": "2026-11-30T22:47:02",
-      "last_success_at": "2026-11-30T22:47:02",
+      "last_checked_at": "2026-12-02T07:05:56",
+      "last_success_at": "2026-12-02T07:05:56",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Parque Cultural de Valparaíso": {
-      "last_checked_at": "2026-11-30T22:47:46",
-      "last_success_at": "2026-11-30T22:47:46",
+      "last_checked_at": "2026-12-02T07:06:49",
+      "last_success_at": "2026-12-02T07:06:49",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Santiago": {
-      "last_checked_at": "2026-11-30T22:47:15",
-      "last_success_at": "2026-11-30T22:47:15",
+      "last_checked_at": "2026-12-02T07:05:50",
+      "last_success_at": "2026-12-02T07:05:50",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Temuco": {
-      "last_checked_at": "2026-11-30T22:47:26",
-      "last_success_at": "2026-11-30T22:47:26",
+      "last_checked_at": "2026-12-02T07:06:07",
+      "last_success_at": "2026-12-02T07:06:07",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Regional del Maule": {
-      "last_checked_at": "2026-11-30T22:47:30",
-      "last_success_at": "2026-11-30T22:47:30",
+      "last_checked_at": "2026-12-02T07:06:21",
+      "last_success_at": "2026-12-02T07:06:21",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -4317,46 +4789,6 @@
   },
   "skipped_by_cadence": [],
   "possible_events": [
-    {
-      "title": "30.11.2026 / Biobío",
-      "raw_text": "30.11.2026 / Biobío",
-      "date": "2026-11-30",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "PUBLICADO EL 30 NOVIEMBRE, 2026",
-      "raw_text": "PUBLICADO EL 30 NOVIEMBRE, 2026",
-      "date": "2026-11-30",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/orquesta-camara/orquesta-de-camara-de-chile-realizo-exitosos-talleres-formativos-para-jovenes-musicos-de-la-region-del-biobio/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "Hasta el 30 de noviembre",
-      "raw_text": "Hasta el 30 de noviembre",
-      "date": "2026-11-30",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Big Band Bronces DoReMi – Martes 01 de diciembre de 2026 | 10:00 horas",
-      "raw_text": "Big Band Bronces DoReMi – Martes 01 de diciembre de 2026 | 10:00 horas",
-      "date": "2026-12-01",
-      "commune": "Temuco",
-      "source": "Teatro Municipal de Temuco",
-      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "La Araucanía"
-    },
     {
       "title": "3 al 6 Dic 2026",
       "raw_text": "3 al 6 Dic 2026",
@@ -4608,6 +5040,16 @@
       "region": "Metropolitana"
     },
     {
+      "title": "El Principito – 12 de diciembre 18:00 hrs.",
+      "raw_text": "El Principito – 12 de diciembre 18:00 hrs.",
+      "date": "2026-12-12",
+      "commune": "Temuco",
+      "source": "Teatro Municipal de Temuco",
+      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
+    },
+    {
       "title": "Domingo 13 de diciembre",
       "raw_text": "Domingo 13 de diciembre",
       "date": "2026-12-13",
@@ -4836,6 +5278,16 @@
       "source_url": "https://municipal.cl/espectaculos/cascanueces-2026/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
+    },
+    {
+      "title": "Aladin y la Lámpara Mágica – 19 Diciembre, 18:00 hrs.",
+      "raw_text": "Aladin y la Lámpara Mágica – 19 Diciembre, 18:00 hrs.",
+      "date": "2026-12-19",
+      "commune": "Temuco",
+      "source": "Teatro Municipal de Temuco",
+      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
     },
     {
       "title": "Lunes 21 de diciembre – 19:00 horas / Serie B4",
@@ -6487,6 +6939,18 @@
       "url": "https://ticketera.municipal.cl/2026-B-SIND-CASCANUECES?funcion=20261218-1530H-SIND-CASCANUECES",
       "domain": "ticketera.municipal.cl",
       "found_on": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ww2.teatromunicipaltemuco.cl/product/el-principito-12-de-diciembre-1800-hrs/",
+      "domain": "ww2.teatromunicipaltemuco.cl",
+      "found_on": "https://www.teatromunicipaltemuco.cl/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ww2.teatromunicipaltemuco.cl/product/aladin-y-la-lampara-magica-19-diciembre-1800-hrs/",
+      "domain": "ww2.teatromunicipaltemuco.cl",
+      "found_on": "https://www.teatromunicipaltemuco.cl/",
       "reason": "Enlace externo con pinta de agenda/eventos"
     }
   ]
