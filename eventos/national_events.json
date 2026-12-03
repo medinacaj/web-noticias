@@ -1,16 +1,16 @@
 {
   "_notes": "Generado por actualizar.py --nacional. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-02T07:06:49",
+  "generated_at": "2026-12-03T11:49:10",
   "summary": {
     "sources_attempted": 9,
     "sources_ok": 8,
     "sources_failed": 1,
-    "events_found": 75,
-    "events_inserted": 43,
+    "events_found": 74,
+    "events_inserted": 32,
     "events_merged": 1,
-    "possible_events": 2,
+    "possible_events": 1,
     "quarantined_candidates": 0,
-    "candidates": 2,
+    "candidates": 1,
     "revalidation_attempts": 20,
     "revalidated_ok": 20,
     "errors": [
@@ -54,7 +54,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -157,7 +157,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -195,7 +195,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -233,7 +233,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -271,7 +271,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -318,7 +318,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -437,7 +437,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -475,7 +475,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -513,7 +513,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -696,7 +696,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -734,7 +734,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -821,7 +821,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -859,7 +859,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -897,7 +897,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -935,7 +935,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -973,7 +973,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1011,7 +1011,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1049,7 +1049,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1087,7 +1087,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1125,7 +1125,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1163,7 +1163,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1201,7 +1201,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1239,7 +1239,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1277,7 +1277,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1315,7 +1315,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1353,7 +1353,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1391,7 +1391,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1429,7 +1429,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1467,7 +1467,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1495,7 +1495,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Amor-festival_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-02T07:05:56",
+      "discovered_at": "2026-12-03T11:48:47",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -1507,7 +1507,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:56"
+          "seen_at": "2026-12-03T11:48:47"
         }
       ],
       "changes": [],
@@ -1545,7 +1545,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1583,7 +1583,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1621,7 +1621,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1659,7 +1659,83 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-02",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-03T11:48:03"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Matta: Memorias de Guerra\"",
+      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
+      "date": "2026-12-02",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Galería de Artes Visuales",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -1668,13 +1744,13 @@
     {
       "title": "Cuatro películas y un homenaje a Sebastián Lelio: Biobío celebra el Día del Cine Chileno",
       "description": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "end_date": "2026-12-04",
       "time": null,
       "end_time": null,
       "venue": null,
       "address": null,
-      "commune": "Concepción",
+      "commune": "Mulchén",
       "category": "Cultura",
       "audience": null,
       "access": null,
@@ -1687,7 +1763,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/el-deshielo-514x300.jpeg",
-      "discovered_at": "2026-12-02T07:05:49",
+      "discovered_at": "2026-12-03T11:48:23",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -1699,7 +1775,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:49"
+          "seen_at": "2026-12-03T11:48:23"
         }
       ],
       "changes": [],
@@ -1708,7 +1784,7 @@
     {
       "title": "El sonido de los polinizadores: Instalación sonora multiespecie",
       "description": "Las nuevas áreas verdes de GAM se abren a la escucha. Dirigido por Paula Aros Gho y con textos de Nona Fernández, un recorrido sonoro invita a caminar el jar...",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "end_date": "2026-12-13",
       "time": "09:00",
       "end_time": null,
@@ -1720,7 +1796,7 @@
       "access": null,
       "price_value": 0,
       "price_status": "free",
-      "status": "Confirmado",
+      "status": "Reprogramado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
       "source_type": "venue",
@@ -1728,7 +1804,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/PortadaPolizinadores.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": "2026-12-02T07:06:14",
+      "changed_at": "2026-12-03T11:48:57",
       "tags": [],
       "sources": [
         {
@@ -1737,7 +1813,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [
@@ -2236,6 +2312,22 @@
           "source": "Centro Cultural Gabriela Mistral (GAM)",
           "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
           "changed_at": "2026-12-02T07:06:14"
+        },
+        {
+          "field": "date",
+          "old_value": "2026-12-02",
+          "new_value": "2026-12-03",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-03T11:48:57"
+        },
+        {
+          "field": "status",
+          "old_value": "Confirmado",
+          "new_value": "Reprogramado",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-03T11:48:57"
         }
       ],
       "region": "Metropolitana"
@@ -2243,82 +2335,6 @@
     {
       "title": "Exposición \"Arte en fuga\"",
       "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-02",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-02T07:05:17"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-02",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-02T07:05:17"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
       "date": "2026-12-03",
       "end_date": null,
       "time": "10:00",
@@ -2348,7 +2364,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2386,7 +2402,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2424,7 +2440,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:14"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2462,7 +2478,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2500,7 +2516,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2538,7 +2554,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2576,7 +2592,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2614,7 +2630,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2652,7 +2668,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2690,7 +2706,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2728,7 +2744,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2766,7 +2782,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2804,7 +2820,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2842,7 +2858,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2880,7 +2896,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2918,7 +2934,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2956,7 +2972,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -2994,7 +3010,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3032,7 +3048,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3060,7 +3076,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3072,7 +3088,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -3100,7 +3116,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/1dscf0307-450x300.jpg",
-      "discovered_at": "2026-12-02T07:05:49",
+      "discovered_at": "2026-12-03T11:48:23",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3112,7 +3128,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:49"
+          "seen_at": "2026-12-03T11:48:23"
         }
       ],
       "changes": [],
@@ -3150,7 +3166,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3188,7 +3204,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3226,7 +3242,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3264,7 +3280,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3292,7 +3308,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3304,7 +3320,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -3342,7 +3358,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3380,7 +3396,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3408,7 +3424,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://i0.wp.com/cclm.idastage.com/web/wp-content/uploads/2020/12/andaki.jpg?fit=2100%2C900&ssl=1",
-      "discovered_at": "2026-12-02T07:05:33",
+      "discovered_at": "2026-12-03T11:48:22",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3420,7 +3436,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:33"
+          "seen_at": "2026-12-03T11:48:22"
         }
       ],
       "changes": [],
@@ -3458,7 +3474,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3496,7 +3512,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3534,7 +3550,45 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Teatro \"Escenas de población en resistencia\"",
+      "description": "Más que reconstruir una historia acabada, la obra se acerca a fragmentos de esas experiencias a través de un entramado de archivos, documentos, testimonios, imágenes, sonoridades, ficciones e imaginarios que son trasladados desde la investigación y el archivo histórico hacia la escena. De este modo, el montaje va al rescate de una parte olvidada de…",
+      "date": "2026-12-11",
+      "end_date": null,
+      "time": "19:00",
+      "end_time": "20:30",
+      "venue": "Sala Estudio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/teatro-escenas-de-poblacion-en-resistencia/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Escenas_de_poblacion_en_resistencia_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-03T11:49:10",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/teatro-escenas-de-poblacion-en-resistencia/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-03T11:49:10"
         }
       ],
       "changes": [],
@@ -3562,7 +3616,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/foto-2-450x300.jpeg",
-      "discovered_at": "2026-12-02T07:05:49",
+      "discovered_at": "2026-12-03T11:48:23",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3574,7 +3628,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:49"
+          "seen_at": "2026-12-03T11:48:23"
         }
       ],
       "changes": [],
@@ -3602,7 +3656,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Pulso-lirico_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-02T07:05:56",
+      "discovered_at": "2026-12-03T11:48:47",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3614,7 +3668,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:56"
+          "seen_at": "2026-12-03T11:48:47"
         }
       ],
       "changes": [],
@@ -3652,7 +3706,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3690,7 +3744,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3728,12 +3782,12 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         },
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
           "url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio-26/",
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3771,7 +3825,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3799,7 +3853,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3811,7 +3865,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -3839,7 +3893,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3851,11 +3905,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
       "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-13",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-12-03T11:49:10",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-03T11:49:10"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
     },
     {
       "title": "Exposición \"Hasta que la muerte no nos separe\"",
@@ -3889,7 +3981,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3927,7 +4019,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -3955,7 +4047,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3967,7 +4059,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -3995,7 +4087,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4007,7 +4099,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -4045,7 +4137,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4083,7 +4175,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4121,7 +4213,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4159,7 +4251,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4187,7 +4279,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:06:21",
+      "discovered_at": "2026-12-03T11:49:01",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4199,7 +4291,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:21"
+          "seen_at": "2026-12-03T11:49:01"
         }
       ],
       "changes": [],
@@ -4237,7 +4329,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4265,7 +4357,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4277,7 +4369,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -4315,7 +4407,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4353,7 +4445,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4391,7 +4483,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4419,7 +4511,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4431,7 +4523,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -4469,7 +4561,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:06:49"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4497,7 +4589,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Teatro-a-mil_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-02T07:05:56",
+      "discovered_at": "2026-12-03T11:48:47",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4509,7 +4601,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:56"
+          "seen_at": "2026-12-03T11:48:47"
         }
       ],
       "changes": [],
@@ -4537,7 +4629,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-02T07:05:50",
+      "discovered_at": "2026-12-03T11:48:33",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4549,7 +4641,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:50"
+          "seen_at": "2026-12-03T11:48:33"
         }
       ],
       "changes": [],
@@ -4587,7 +4679,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-02T07:05:17"
+          "seen_at": "2026-12-03T11:48:03"
         }
       ],
       "changes": [],
@@ -4598,8 +4690,8 @@
     {
       "source_name": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:05:49",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:23",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 23,
@@ -4612,13 +4704,13 @@
     {
       "source_name": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:06:14",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:57",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
       "events_found": 13,
-      "events_inserted": 1,
+      "events_inserted": 0,
       "events_merged": 1,
       "possible_found": 0,
       "error": null
@@ -4626,8 +4718,8 @@
     {
       "source_name": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:05:33",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:22",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4640,8 +4732,8 @@
     {
       "source_name": "ChileCultura (Ministerio de las Culturas)",
       "source_url": "https://chilecultura.gob.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:05:20",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:08",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -4654,8 +4746,8 @@
     {
       "source_name": "Matucana 100",
       "source_url": "https://www.m100.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:05:56",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:47",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4668,13 +4760,13 @@
     {
       "source_name": "Parque Cultural de Valparaíso",
       "source_url": "https://parquecultural.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:06:49",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:49:10",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 44,
-      "events_inserted": 24,
+      "events_found": 43,
+      "events_inserted": 14,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -4682,8 +4774,8 @@
     {
       "source_name": "Teatro Municipal de Santiago",
       "source_url": "https://www.municipal.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:05:50",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:33",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -4696,22 +4788,22 @@
     {
       "source_name": "Teatro Municipal de Temuco",
       "source_url": "https://www.teatromunicipaltemuco.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:06:07",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:48:56",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 2,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Teatro Regional del Maule",
       "source_url": "https://www.teatroregional.cl/",
-      "started_at": "2026-12-02T07:05:17",
-      "finished_at": "2026-12-02T07:06:21",
+      "started_at": "2026-12-03T11:48:03",
+      "finished_at": "2026-12-03T11:49:01",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 16,
@@ -4724,64 +4816,64 @@
   ],
   "source_state": {
     "Agenda Cultural del Ministerio de las Culturas": {
-      "last_checked_at": "2026-12-02T07:05:49",
-      "last_success_at": "2026-12-02T07:05:49",
+      "last_checked_at": "2026-12-03T11:48:23",
+      "last_success_at": "2026-12-03T11:48:23",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Centro Cultural Gabriela Mistral (GAM)": {
-      "last_checked_at": "2026-12-02T07:06:14",
-      "last_success_at": "2026-12-02T07:06:14",
+      "last_checked_at": "2026-12-03T11:48:57",
+      "last_success_at": "2026-12-03T11:48:57",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Centro Cultural La Moneda": {
-      "last_checked_at": "2026-12-02T07:05:33",
-      "last_success_at": "2026-12-02T07:05:33",
+      "last_checked_at": "2026-12-03T11:48:22",
+      "last_success_at": "2026-12-03T11:48:22",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "ChileCultura (Ministerio de las Culturas)": {
-      "last_checked_at": "2026-12-02T07:05:20",
+      "last_checked_at": "2026-12-03T11:48:08",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 29,
+      "consecutive_failures": 30,
       "refresh_interval_hours": 24
     },
     "Matucana 100": {
-      "last_checked_at": "2026-12-02T07:05:56",
-      "last_success_at": "2026-12-02T07:05:56",
+      "last_checked_at": "2026-12-03T11:48:47",
+      "last_success_at": "2026-12-03T11:48:47",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Parque Cultural de Valparaíso": {
-      "last_checked_at": "2026-12-02T07:06:49",
-      "last_success_at": "2026-12-02T07:06:49",
+      "last_checked_at": "2026-12-03T11:49:10",
+      "last_success_at": "2026-12-03T11:49:10",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Santiago": {
-      "last_checked_at": "2026-12-02T07:05:50",
-      "last_success_at": "2026-12-02T07:05:50",
+      "last_checked_at": "2026-12-03T11:48:33",
+      "last_success_at": "2026-12-03T11:48:33",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Temuco": {
-      "last_checked_at": "2026-12-02T07:06:07",
-      "last_success_at": "2026-12-02T07:06:07",
+      "last_checked_at": "2026-12-03T11:48:56",
+      "last_success_at": "2026-12-03T11:48:56",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Regional del Maule": {
-      "last_checked_at": "2026-12-02T07:06:21",
-      "last_success_at": "2026-12-02T07:06:21",
+      "last_checked_at": "2026-12-03T11:49:01",
+      "last_success_at": "2026-12-03T11:49:01",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -5378,6 +5470,16 @@
       "source_url": "https://municipal.cl/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
+    },
+    {
+      "title": "Sinfonía con Marcos Llunas – 15 Enero, 20:00 hrs.",
+      "raw_text": "Sinfonía con Marcos Llunas – 15 Enero, 20:00 hrs.",
+      "date": "2027-01-15",
+      "commune": "Temuco",
+      "source": "Teatro Municipal de Temuco",
+      "source_url": "https://ww2.teatromunicipaltemuco.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "La Araucanía"
     },
     {
       "title": "Mis tickets",
@@ -6949,6 +7051,12 @@
     },
     {
       "url": "https://ww2.teatromunicipaltemuco.cl/product/aladin-y-la-lampara-magica-19-diciembre-1800-hrs/",
+      "domain": "ww2.teatromunicipaltemuco.cl",
+      "found_on": "https://www.teatromunicipaltemuco.cl/",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://ww2.teatromunicipaltemuco.cl/product/sinfonia-con-marcos-llunas-15-enero-2000-hrs/",
       "domain": "ww2.teatromunicipaltemuco.cl",
       "found_on": "https://www.teatromunicipaltemuco.cl/",
       "reason": "Enlace externo con pinta de agenda/eventos"
