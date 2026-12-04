@@ -35,3 +35,18 @@
   --card-shadow:0 6px 20px rgba(0,0,0,.36);
   --card-shadow-hover:0 11px 30px rgba(0,0,0,.48);
 }
+
+/* Portada: distinguir titular principal, secciones y fichas sin reducir
+   extractos ni controles. La escala normal también rige antes de activar JS. */
+#contenido:not([data-text-size="small"]):not([data-text-size="large"]) .lead-title{
+  font-size:clamp(22px,2vw,26px);
+}
+#contenido:not([data-text-size="small"]):not([data-text-size="large"]) .section-head h2{
+  font-size:clamp(20px,1.8vw,23px);
+}
+#contenido:not([data-text-size="small"]):not([data-text-size="large"]) :is(.feature-title,.compact h3){
+  font-size:clamp(16px,1.25vw,17px);
+}
+#contenido[data-text-size="small"] .section-head h2{
+  font-size:clamp(19px,1.6vw,21px);
+}
