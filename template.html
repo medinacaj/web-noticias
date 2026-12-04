@@ -129,18 +129,19 @@
     .nav-tools .view-option-extra{gap:8px;margin-top:9px;padding-top:9px;}
   }
   .nav-tools .library-toggle{margin-top:8px;}
-  .site-nav{background:var(--surface);color:var(--ink);padding:20px 12px;overflow-y:auto;overscroll-behavior:contain;}
+  .site-nav{background:var(--nav-surface);color:var(--ink);padding:20px 12px;overflow-y:auto;overscroll-behavior:contain;}
   .nav-heading{font:700 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin:0 12px 12px;}
   .site-nav ul{display:grid;gap:3px;list-style:none;margin:0;padding:0;}
   .site-nav a{display:flex;align-items:center;min-height:44px;padding:9px 12px;border-radius:var(--pill);font:500 13px/1.4 var(--sans);overflow-wrap:anywhere;border:1px solid transparent;}
-  .site-nav a:hover,.site-nav a:focus-visible{background:color-mix(in srgb,var(--cat,var(--action-view)) 8%,var(--surface));border-color:color-mix(in srgb,var(--cat,var(--action-view)) 25%,var(--surface));color:var(--ink);}
-  .site-nav a.is-active,.site-nav a.is-current{background:color-mix(in srgb,var(--cat,var(--navy)) 10%,var(--surface));border-color:color-mix(in srgb,var(--cat,var(--navy)) 25%,var(--surface));color:var(--ink);}
+  .site-nav a:hover,.site-nav a:focus-visible{background:var(--nav-hover);}
+  .site-nav a[aria-current]{background:var(--nav-current);font-weight:730;}
   .site-nav a[class^="cat-"]::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;margin-right:10px;background:var(--cat);}
-  .sidebar-edge{--edge-height:48px;display:none;position:fixed;z-index:95;align-items:center;justify-content:center;left:calc(var(--sidebar-width) - 20px);top:calc((100vh + var(--chrome-height) - var(--edge-height)) / 2);top:calc((100dvh + var(--chrome-height) - var(--edge-height)) / 2);width:40px;height:var(--edge-height);border:2px solid var(--callout-rule);border-radius:var(--pill);background:var(--callout-bg);color:var(--callout-ink);box-shadow:0 3px 10px rgba(25,30,27,.12);cursor:pointer;}
+  .sidebar-edge{--edge-height:48px;display:none;position:fixed;z-index:95;align-items:center;justify-content:center;left:calc(var(--sidebar-width) - 20px);top:calc((100vh + var(--chrome-height) - var(--edge-height)) / 2);top:calc((100dvh + var(--chrome-height) - var(--edge-height)) / 2);width:40px;height:var(--edge-height);border:2px solid var(--rule);border-radius:var(--pill);background:var(--nav-surface);color:var(--ink);box-shadow:0 3px 10px rgba(25,30,27,.12);cursor:pointer;}
   .sidebar-edge svg{width:20px;height:20px;}
   /* Centrada en el espacio bajo la cabecera; área táctil de 44 px aunque se vea más angosta. */
   .sidebar-edge::before{content:"";position:absolute;inset:-2px -4px;}
-  .sidebar-edge:hover{border-color:var(--callout-ink);background:var(--callout-bg);}
+  .sidebar-edge:hover{border-color:var(--muted);background:var(--nav-hover);}
+  .site-nav a:focus-visible,.sidebar-edge:focus-visible{outline-color:var(--nav-marker);}
   @media (min-width:1024px){.js .sidebar-edge{display:flex;}:root[data-sidebar="hidden"] .sidebar-edge{left:0;border-radius:0 10px 10px 0;}:root[data-sidebar="hidden"] .sidebar-edge::before{left:-2px;right:-6px;}}
   @media (max-width:1023px){:root[data-menu-open="true"] .sidebar-edge{--edge-height:44px;display:flex;left:min(278px,calc(100vw - 54px));width:44px;height:44px;}}
   .nav-backdrop{position:fixed;inset:var(--chrome-height) 0 0;border:0;background:rgba(6,20,36,.35);z-index:85;}
@@ -671,8 +672,6 @@
   .density-switch[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);}
 
   /* Editorial Mineral: tinta y acento petróleo sobre superficies neutras. */
-  .site-nav a:hover,.site-nav a:focus-visible{background:var(--wash);border-color:var(--callout-rule);}
-  .site-nav a.is-active,.site-nav a.is-current{background:var(--wash);border-color:var(--callout-rule);font-weight:600;}
   .section-num{padding:3px 8px;border-radius:var(--pill);background:var(--wash);color:var(--card-link);letter-spacing:normal;}
   .section-note{margin:-5px 0 16px;font:400 13px/1.5 var(--sans);color:var(--muted);}
   /* Transparencia de fuentes: desplegable compacto, sin competir con noticias. */
