@@ -15,6 +15,7 @@ class HomeTypeScaleTests(unittest.TestCase):
             normal + " .section-head h2": "font-size:clamp(20px,1.8vw,23px);",
             normal + " :is(.feature-title,.compact h3)": "font-size:clamp(16px,1.25vw,17px);",
             '#contenido[data-text-size="small"] .section-head h2': "font-size:clamp(19px,1.6vw,21px);",
+            '#contenido[data-text-size="small"] .lead .lead-title': "font-size:clamp(20px,1.8vw,24px);",
         })
         self.assertIn('<link rel="stylesheet" href="editorial.css">',
                       (root / "template.html").read_text(encoding="utf-8"))
