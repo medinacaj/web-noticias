@@ -148,7 +148,7 @@ async def check_shared_alignment(page, width):
       const layoutBox=el=>{
         let x=0,y=0,node=el;
         while(node){x+=node.offsetLeft;y+=node.offsetTop;node=node.offsetParent;}
-        return {left:x,right:x+el.offsetWidth,y};
+        return {left:x,right:x+el.offsetWidth,y,bottom:y+el.offsetHeight};
       };
       return [[rail,'li'],[grid,'.feature,.compact-list > li']].every(([container,selector])=>{
         const bounds=layoutBox(container),rows=[];
@@ -156,6 +156,16 @@ async def check_shared_alignment(page, width):
           const rect=layoutBox(el);let row=rows.find(r=>Math.abs(r[0].y-rect.y)<2);
           if(!row){row=[];rows.push(row);}row.push(rect);
         });
+        if (container.classList.contains('pulse-desk-grid') && getComputedStyle(container).display === 'grid'){
+          const all=rows.flat(), leading=all[0], side=all.slice(1);
+          if (!leading) return true;
+          // The first story occupies the left column; the headlines use one
+          // shared right edge. A deliberate open area beneath the feature is
+          // not a stray card or horizontal overflow.
+          return Math.abs(leading.left-bounds.left)<=1 && side.every(rect=>
+            rect.left>=leading.right-1 && Math.abs(rect.right-bounds.right)<=1 &&
+            Math.abs(rect.left-side[0].left)<=1);
+        }
         return rows.every(row=>Math.abs(row[0].left-bounds.left)<=1 &&
           Math.abs(row[row.length-1].right-bounds.right)<=1);
       });
