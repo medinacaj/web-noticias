@@ -522,6 +522,10 @@
   #noticias-agenda .dek{font:500 13px/1.45 var(--sans);color:var(--card-muted);margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
   .agenda-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
   .agenda-filters[hidden]{display:none;}
+  .agenda-empty{margin:0 0 16px;color:var(--muted);font:500 14px/1.55 var(--sans);}
+  .agenda-empty[hidden],.agenda-empty button[hidden]{display:none;}
+  .agenda-empty p{margin:0 0 8px;}
+  .agenda-empty button{margin:0 4px 6px 0;}
   #noticias-agenda li[data-filtered]{display:none !important;}
 
   /* ---------- Pie compacto, sin fechas ni bloques repetidos ---------- */
@@ -1233,6 +1237,9 @@
       if (count <= limit) button.hidden = true;
       else button.hidden = false;
     }
+    if (grid.id === "noticias-agenda") {
+      grid.dispatchEvent(new CustomEvent("agenda:matches", {detail: count}));
+    }
   }
 
   // V5: favoritos voluntarios y preferencias editoriales.
@@ -1570,36 +1577,65 @@
     if (!restoringView()) reveal(window.location.hash);
   })();
 
-  // Agenda: filtros por región y gratuidad. Sin JavaScript se ve la lista completa.
+  // Agenda: filtros propios y preferencias globales usan el mismo conteo.
   (function () {
-    var box = d.querySelector("[data-agenda-filters]");
-    if (!box) return;
     var grid = d.getElementById("noticias-agenda");
+    if (!grid) return;
+    var section = grid.closest("section"), box = section.querySelector("[data-agenda-filters]");
     var items = grid.querySelectorAll(".compact-list > li");
-    var count = d.querySelector("[data-agenda-count]"), total = count ? count.textContent : "";
+    var count = section.querySelector("[data-agenda-count]");
+    var empty = section.querySelector("[data-agenda-empty]");
+    var localReset = section.querySelector("[data-agenda-reset]");
+    var globalReset = section.querySelector("[data-agenda-reset-preferences]");
+    var resetPreferences = d.getElementById("preferences-reset");
     var region = "", free = false;
+    function sync(shown) {
+      var phrase = shown + (shown === 1 ? " evento" : " eventos");
+      if (shown === 0 && items.length) phrase = "Sin eventos para los filtros activos";
+      else if (shown < items.length) phrase += " de " + items.length;
+      if (count.textContent.trim() !== phrase) count.textContent = phrase;
+      if (empty) empty.hidden = shown !== 0;
+      if (localReset) localReset.hidden = !region && !free;
+      if (globalReset) globalReset.hidden = !resetPreferences || resetPreferences.hidden;
+    }
+    grid.addEventListener("agenda:matches", function (event) {sync(event.detail);});
     function apply() {
-      var shown = 0;
       items.forEach(function (li) {
         var ok = (!region || li.getAttribute("data-region") === region) && (!free || li.hasAttribute("data-free"));
-        if (ok) { li.removeAttribute("data-filtered"); shown++; } else li.setAttribute("data-filtered", "");
+        li.toggleAttribute("data-filtered", !ok);
       });
-      box.querySelectorAll("[data-agenda-region]").forEach(function (b) {
-        b.setAttribute("aria-pressed", String(b.getAttribute("data-agenda-region") === region));
+      box?.querySelectorAll("[data-agenda-region]").forEach(function (button) {
+        button.setAttribute("aria-pressed", String(button.getAttribute("data-agenda-region") === region));
       });
-      if (count) count.textContent = shown === items.length ? total : shown + " de " + items.length + " eventos";
-      // Las coincidencias ocultas tras «Ver más» deben volver a la vista al filtrar.
-      refreshSection(grid, 6);
+      box?.querySelector("[data-agenda-free]")?.setAttribute("aria-pressed", String(free));
+      refreshSection(grid, sectionPageSize());
     }
-    box.addEventListener("click", function (event) {
-      var button = event.target.closest("button");
-      if (!button) return;
-      if (button.hasAttribute("data-agenda-free")) {
-        free = !free; button.setAttribute("aria-pressed", String(free));
-      } else region = button.getAttribute("data-agenda-region");
-      apply();
+    if (box) {
+      box.addEventListener("click", function (event) {
+        var button = event.target.closest("button");
+        if (!button) return;
+        if (button.hasAttribute("data-agenda-free")) free = !free;
+        else if (button.hasAttribute("data-agenda-region")) region = button.getAttribute("data-agenda-region");
+        else return;
+        apply();
+      });
+      box.hidden = false;
+    }
+    function returnFocus() {
+      var next = box?.querySelector('button[aria-pressed="true"]') || box?.querySelector('button');
+      if (!next) {
+        next = section.querySelector("h2");
+        next.tabIndex = -1;
+      }
+      next.focus({preventScroll: true});
+    }
+    localReset?.addEventListener("click", function () {
+      region = ""; free = false; apply(); returnFocus();
     });
-    box.hidden = false;
+    globalReset?.addEventListener("click", function () {
+      resetPreferences?.click(); returnFocus();
+    });
+    apply();
   })();
 
   // Comparación bajo demanda: mantiene las tarjetas del mismo tamaño en ambos modos.
