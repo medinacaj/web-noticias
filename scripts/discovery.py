@@ -77,10 +77,16 @@ def discover_stories(stories, now, limit=6):
 
 def render_shortcuts(stories, now):
     arrow='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>'
-    links=['<a class="shortcut-primary" href="hoy.html"><span>Hoy</span> El día en 2 minutos '+arrow+'</a>']
-    if useful_stories(stories,now,limit=1):links.append('<a class="shortcut-secondary" href="hoy.html#para-ti">Qué cambia para ti</a>')
-    if discover_stories(stories,now,limit=1):links.append('<a href="hoy.html#descubre">Descubre '+arrow+'</a>')
-    return '<nav class="discovery-shortcuts" aria-label="Lecturas de la edición">'+''.join(links)+'</nav>'
+    links=['<a class="shortcut-primary" href="hoy.html"><span>El día en 2 minutos</span>'+arrow+'</a>']
+    if useful_stories(stories,now,limit=1):links.append('<a class="shortcut-secondary" href="hoy.html#para-ti"><span>Qué cambia para ti</span>'+arrow+'</a>')
+    if discover_stories(stories,now,limit=1):links.append('<a href="hoy.html#descubre"><span>Descubre</span>'+arrow+'</a>')
+    date=now.astimezone(ZoneInfo('America/Santiago'))
+    date_label=f"{date.day} {MONTHS[date.month-1]} {date.year}"
+    return (f'<nav class="discovery-shortcuts pulse-edition-strip" aria-label="Lecturas de la edición">'
+            f'<div class="pulse-edition-label"><strong>Hoy</strong>'
+            f'<time datetime="{date:%Y-%m-%d}">{date_label}</time></div>'
+            f'<div class="pulse-edition-links">{"".join(links)}</div></nav>')
+
 
 
 def build_topics(stories, archive, now):

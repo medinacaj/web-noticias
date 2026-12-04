@@ -2,6 +2,7 @@
 
 from base64 import b64encode
 from html import escape
+from hashlib import sha256
 from pathlib import Path
 
 _STATIC = Path(__file__).resolve().parents[1] / "static"
@@ -24,14 +25,21 @@ _THEME_BOOT = """<meta name="theme-color" content="#E9E8E2">
 </script>"""
 
 
+def _asset_version(name):
+    try:
+        return sha256((_STATIC / name).read_bytes()).hexdigest()[:12]
+    except OSError:
+        return "editorial"
+
+
 def page_assets(prefix=""):
     """Resuelve los recursos desde la raíz de publicación o desde una vista anidada."""
     assets = escape(prefix, quote=True)
     return (
         _THEME_BOOT
         + f'<link rel="icon" href="{assets}favicon.svg?v=editorial" type="image/svg+xml">'
-        + f'<link rel="stylesheet" href="{assets}editorial.css">'
-        + f'<link rel="stylesheet" href="{assets}reading-pages.css">'
+        + f'<link rel="stylesheet" href="{assets}editorial.css?v={_asset_version("editorial.css")}">'
+        + f'<link rel="stylesheet" href="{assets}reading-pages.css?v={_asset_version("reading-pages.css")}">'
         + f'<script src="{assets}reading-pages.js" defer></script>'
     )
 
@@ -42,7 +50,8 @@ def reading_header(home, prefix="", theme_id="reading-theme", *, logo=None):
         '<a class="skip-link" href="#contenido">Saltar al contenido</a>'
         '<header class="reading-header"><div class="reading-wrap reading-header-inner">'
         f'<a class="reading-brand" href="{escape(home, quote=True)}">'
-        f'<img src="{logo}" width="32" height="32" alt="">Noticias del Momento</a>'
+        f'<img src="{logo}" width="32" height="32" alt="">'
+        '<span class="reading-brand-wordmark">Noticias del Momento</span></a>'
         '<div class="reading-controls"><label for="reading-size">Texto'
         '<select id="reading-size"><option value="small">Pequeño</option>'
         '<option value="normal" selected>Normal</option>'

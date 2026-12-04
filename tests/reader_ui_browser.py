@@ -504,7 +504,7 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         for width in (320,768,1440):
             await self.page.set_viewport_size({'width':width,'height':900})
             grid=await self.page.locator('.section-grid').first.evaluate('e=>getComputedStyle(e).gap')
-            rail=await self.page.locator('.rail-list').evaluate('e=>getComputedStyle(e).gap')
+            rail=await self.page.locator('.pulse-followup').evaluate('e=>getComputedStyle(e).gap')
             self.assertEqual(grid,rail,width)
 
     async def test_visual_alignment_checks_layout_while_a_card_is_hovered(self):
@@ -1702,7 +1702,6 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         await self.page.route('https://fixture.example/photo.png',lambda route:route.fulfill(status=200,content_type='image/png',body=(ROOT/'static/og-image.png').read_bytes()))
         await self.page.goto(self.url+'?photo-alignment=1')
         await self.page.wait_for_function('document.querySelector(".lead .media > img").naturalWidth>0')
-        await self.page.wait_for_function('[...document.querySelectorAll(".rail-item .media > img")].every(img=>img.naturalWidth>0)')
         for width in (1280,1440,1920,2560):
             await self.page.set_viewport_size({'width':width,'height':1100})
             for collapsed in (False,True):
@@ -1713,18 +1712,18 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
                     # También cubre el rótulo que gana altura al mostrar las novedades de una visita.
                     await self.page.locator('#visit-updates').evaluate('el=>{el.hidden=false;el.textContent="12 nuevas · Ver";}')
                     lead=await self.page.locator('.lead').bounding_box()
-                    cards=await self.page.locator('.rail-list > li').all()
-                    first, second, last = [await card.bounding_box() for card in cards]
+                    followup=await self.page.locator('.pulse-followup > li').bounding_box()
+                    panel=await self.page.locator('.pulse-panel').bounding_box()
                     title=await self.page.locator('.lead-title').bounding_box()
                     rail_heading=await self.page.locator('#front-destacadas').bounding_box()
                     image=await self.page.locator('.lead > .media').bounding_box()
-                    self.assertGreaterEqual(first['y'],lead['y']+lead['height']-2,(width,collapsed,text_size))
-                    self.assertAlmostEqual(lead['x'],first['x'],delta=1)
-                    self.assertAlmostEqual(lead['x']+lead['width'],last['x']+last['width'],delta=1)
-                    self.assertLessEqual(first['x']+first['width'],second['x'])
-                    self.assertGreater(last['y'],second['y'])
+                    self.assertGreaterEqual(followup['y'],lead['y']+lead['height']-2,(width,collapsed,text_size))
+                    self.assertGreaterEqual(followup['x'],lead['x'])
+                    self.assertLessEqual(panel['x']+panel['width'],lead['x']+lead['width']+1)
+                    self.assertLessEqual(followup['x']+followup['width'],panel['x'])
                     self.assertGreaterEqual(rail_heading['x'],title['x']+title['width'])
-                    self.assertLess(rail_heading['y'],lead['y']+lead['height'])
+                    self.assertLess(rail_heading['y'],lead['y']+lead['height']-55)
+                    self.assertEqual(await self.page.locator('.pulse-panel li').count(),2)
                     self.assertAlmostEqual(image['width'], lead['width'], delta=2)
                     self.assertGreater(image['height'],200)
                     footer=await self.page.locator('.lead > .card-footer').bounding_box()
@@ -1736,9 +1735,10 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         for remaining in (2,1):
             await self.page.locator('.rail-list > li').last.evaluate('el=>el.remove()')
             self.assertEqual(await self.page.locator('.rail-list > li').count(),remaining)
+            panel=await self.page.locator('.pulse-panel').bounding_box()
             lead=await self.page.locator('.lead').bounding_box()
-            last=await self.page.locator('.rail-list > li').last.bounding_box()
-            self.assertAlmostEqual(lead['x']+lead['width'],last['x']+last['width'],delta=1,msg=remaining)
+            self.assertLessEqual(panel['x']+panel['width'],lead['x']+lead['width']+1)
+            self.assertLessEqual(panel['y'],lead['y']+lead['height']-55)
         await self.page.locator('.lead .media > img').evaluate('el=>el.src="https://fixture.example/missing.jpg"')
         await self.page.wait_for_function('document.querySelector(".lead > .media").classList.contains("media--source")')
         self.assertFalse(await self.page.locator('.lead-heading').is_visible())

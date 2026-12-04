@@ -23,7 +23,14 @@ class DiscoveryIntegrationTests(unittest.TestCase):
             root=Path(folder);index=(root/'index.html').read_text()
             self.assertTrue((root/'hoy.html').exists())
             self.assertIn('href="hoy.html"',index)
-            self.assertIn('class="discovery-shortcuts"',index)
+            self.assertIn('class="discovery-shortcuts pulse-edition-strip"',index)
+            self.assertLess(index.index('class="top-grid'), index.index('class="discovery-shortcuts pulse-edition-strip"'))
+            self.assertIn('class="pulse-edition-label"',index)
+            self.assertIn('<time datetime="2026-11-02">',index)
+            reading=(root/'hoy.html').read_text()
+            self.assertIn('class="reading-brand-wordmark"',reading)
+            self.assertRegex(reading,r'reading-pages\.css\?v=[0-9a-f]{12}')
+            self.assertRegex(reading,r'editorial\.css\?v=[0-9a-f]{12}')
             class RadarLinks(HTMLParser):
                 def __init__(self):super().__init__();self.links=[]
                 def handle_starttag(self,tag,attrs):

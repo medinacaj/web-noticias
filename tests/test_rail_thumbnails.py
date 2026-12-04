@@ -26,10 +26,13 @@ class RailThumbnailTests(unittest.TestCase):
         html = self.render([story("Con foto", "https://medio.cl/foto.jpg"), story("Sin foto")])
         items = re.findall(r'<article class="rail-item">(.*?)</article>', html)
         self.assertEqual(len(items), 2)
-        self.assertIn('<figure class="media"><img src="https://medio.cl/foto.jpg"', items[0])
-        self.assertIn('loading="lazy"', items[0])
-        self.assertIn('class="media media--source"', items[1])
-        self.assertIn('aria-label="Medio de origen: Mi Medio"', items[1])
+        by_link = {re.search(r'<h3.*?href="([^"]+)"', item).group(1):item for item in items}
+        photo = by_link["https://medio.cl/con-foto"]
+        fallback = by_link["https://medio.cl/sin-foto"]
+        self.assertIn('<figure class="media"><img src="https://medio.cl/foto.jpg"', photo)
+        self.assertIn('loading="lazy"', photo)
+        self.assertIn('class="media media--source"', fallback)
+        self.assertIn('aria-label="Medio de origen: Mi Medio"', fallback)
 
     def test_thumbnail_comes_before_text_and_headline_stays_linked(self):
         html = self.render([story("Con foto", "https://medio.cl/foto.jpg")])
