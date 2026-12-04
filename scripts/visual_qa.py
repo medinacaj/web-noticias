@@ -106,7 +106,16 @@ async def check_search(page, width, no_overflow):
         query = max(sorted(characters), key=lambda char: sum(char in story["key"] for story in stories))
         await field.fill(query)
         await verify([story for story in stories if query in story["key"]], f"texto {query!r}")
-    await field.fill("")
+    await field.fill("qa_sin_coincidencias_9876")
+    await category_filter.select_option(largest_category)
+    clear = page.locator("#search-clear")
+    assert await clear.is_visible()
+    await clear.press("Enter")
+    assert await clear.is_hidden() and await field.input_value() == ""
+    assert await category_filter.input_value() == "" and await source_filter.input_value() == ""
+    assert await page.locator("#search-date").input_value() == ""
+    assert await field.evaluate("element => element === document.activeElement")
+    await no_overflow("limpiar búsqueda")
     await page.keyboard.press("Escape")
     assert not await panel.is_visible(), f"Buscador abierto tras Escape a {width}px"
     assert await toggle.get_attribute("aria-expanded") == "false"
