@@ -1,12 +1,12 @@
 # Cobertura verificada · Eventos Región del Biobío
 
-Snapshot: `2026-12-03T11:48:03`
+Snapshot: `2026-12-04T18:09:36`
 
 La cobertura vigente cuenta solo eventos de `events` con fecha final igual o posterior al día de revisión en Chile y no cancelados. El snapshot puede conservar hasta 30 días de eventos históricos. HTTP 2xx y candidatos no acreditan eventos verificados.
 
 | Comuna | Fuentes locales habilitadas | Fuentes HTTP 2xx | Eventos publicados | Candidatos por revisar |
 |---|---:|---:|---:|---:|
-| Concepción | 8 | 8 | 1 | 59 |
+| Concepción | 8 | 6 | 1 | 59 |
 | Talcahuano | 1 | 0 | 0 | 1 |
 | Hualpén | 1 | 1 | 0 | 0 |
 | San Pedro de la Paz | 1 | 0 | 0 | 0 |
@@ -16,7 +16,7 @@ La cobertura vigente cuenta solo eventos de `events` con fecha final igual o pos
 | Coronel | 1 | 1 | 0 | 0 |
 | Lota | 1 | 1 | 0 | 1 |
 | Hualqui | 1 | 0 | 0 | 5 |
-| Santa Juana | 1 | 1 | 0 | 4 |
+| Santa Juana | 1 | 1 | 0 | 5 |
 | Florida | 1 | 1 | 0 | 1 |
 | Arauco | 1 | 1 | 0 | 6 |
 | Cañete | 1 | 1 | 0 | 0 |
@@ -25,15 +25,15 @@ La cobertura vigente cuenta solo eventos de `events` con fecha final igual o pos
 | Lebu | 1 | 0 | 0 | 0 |
 | Los Álamos | 1 | 0 | 0 | 0 |
 | Tirúa | 1 | 0 | 0 | 0 |
-| Los Ángeles | 2 | 2 | 0 | 3 |
+| Los Ángeles | 2 | 1 | 0 | 3 |
 | Antuco | 1 | 0 | 0 | 0 |
 | Cabrero | 1 | 1 | 0 | 0 |
-| Laja | 1 | 1 | 0 | 2 |
+| Laja | 1 | 1 | 0 | 1 |
 | Mulchén | 1 | 1 | 0 | 1 |
 | Nacimiento | 1 | 1 | 0 | 8 |
 | Negrete | 1 | 1 | 0 | 2 |
 | Quilaco | 1 | 0 | 0 | 0 |
-| Quilleco | 1 | 1 | 0 | 0 |
+| Quilleco | 1 | 1 | 0 | 1 |
 | San Rosendo | 1 | 1 | 0 | 22 |
 | Santa Bárbara | 1 | 1 | 0 | 1 |
 | Tucapel | 1 | 1 | 0 | 0 |
@@ -50,21 +50,23 @@ La tabla prioriza fuentes con candidatos por revisar. Las fuentes omitidas por c
 
 | Fuente | Candidatos acumulados | HTTP esta ejecución | Páginas consultadas | Eventos aceptados |
 |---|---:|---|---:|---:|
-| Sabes.cl | 75 | 200 | 20 | 0 |
-| Diario Concepción — Cultura | 42 | 200 | 25 | 0 |
-| TVU Prensa | 40 | 200 | 25 | 0 |
-| PuntoTicket — todos los eventos | 32 | 200 | 30 | 0 |
-| G5 Noticias | 26 | 200 | 12 | 0 |
+| Diario Concepción — Cultura | 40 | No consultada | 0 | 0 |
+| TVU Prensa | 38 | No consultada | 0 | 0 |
+| PuntoTicket — todos los eventos | 30 | 200 | 30 | 0 |
 | Festival Internacional de Teatro del Biobío (FTB) | 26 | 200 | 15 | 0 |
-| Municipalidad de San Rosendo | 22 | 200 | 17 | 0 |
-| Noticias UdeC | 22 | 200 | 8 | 0 |
-| Radio UdeC | 16 | 200 | 13 | 0 |
-| Ministerio de las Culturas — Agenda cultural | 9 | 200 | 22 | 0 |
+| G5 Noticias | 22 | No consultada | 0 | 0 |
+| Municipalidad de San Rosendo | 22 | 200 | 15 | 0 |
+| Noticias UdeC | 22 | No consultada | 0 | 0 |
+| Sabes.cl | 17 | No consultada | 0 | 0 |
+| Radio UdeC | 14 | No consultada | 0 | 0 |
+| Ministerio de las Culturas — Agenda cultural | 8 | No consultada | 0 | 0 |
 | Municipalidad de Nacimiento | 8 | 200 | 25 | 0 |
-| BioBioChile — Región del Biobío | 6 | 200 | 25 | 0 |
-| La Tribuna (Los Ángeles) | 6 | 200 | 16 | 0 |
 | Municipalidad de Arauco | 6 | 200 | 25 | 1 |
-| Municipalidad de Hualqui | 5 | 200 | 0 | 0 |
+| La Tribuna (Los Ángeles) | 5 | No consultada | 0 | 0 |
+| Municipalidad de Santa Juana | 5 | 200 | 4 | 0 |
+| BioBioChile — Región del Biobío | 5 | No consultada | 0 | 0 |
+
+**Fuentes omitidas por cadencia:** 15 (sin petición nueva).
 
 **Revalidación de fichas vigentes:** 1/1 respuestas satisfactorias.
 
@@ -74,8 +76,8 @@ Estos registros están en cuarentena; no son eventos publicados ni se verifican 
 
 | Motivo registrado | Candidatos |
 |---|---:|
-| Texto con fecha futura sin datos estructurados | 324 |
-| Evento estructurado sin comuna del Biobío identificable | 33 |
+| Texto con fecha futura sin datos estructurados | 254 |
+| Evento estructurado sin comuna del Biobío identificable | 31 |
 | Proceso electoral/administrativo interno: verificar acceso público antes de difundir | 6 |
 | Ticketera nacional: falta coincidencia explícita de comuna y región del Biobío en los datos estructurados del recinto | 2 |
 
@@ -85,13 +87,13 @@ Se informa desde 3 fallos consecutivos **registrados** en fuentes habilitadas. N
 
 | Fuente | Fallos consecutivos | Último HTTP | Última comprobación |
 |---|---:|---|---|
-| Municipalidad de Antuco | 30 | 200 | 2026-12-03T11:44:31 |
-| Municipalidad de Curanilahue | 30 | Sin respuesta | 2026-12-03T11:46:46 |
-| Municipalidad de Lebu | 30 | 403 | 2026-12-03T11:44:13 |
-| Municipalidad de Los Álamos | 30 | 403 | 2026-12-03T11:44:14 |
-| Municipalidad de Quilaco | 30 | Sin respuesta | 2026-12-03T11:45:01 |
-| Municipalidad de San Pedro de la Paz | 30 | Sin respuesta | 2026-12-03T11:41:47 |
-| Municipalidad de Talcahuano | 30 | Sin respuesta | 2026-12-03T11:41:53 |
-| Municipalidad de Tirúa | 30 | 200 | 2026-12-03T11:44:25 |
-| Municipalidad de Tomé | 30 | 403 | 2026-12-03T11:41:57 |
-| Municipalidad de Chiguayante | 8 | Sin respuesta | 2026-12-03T11:44:33 |
+| Municipalidad de Antuco | 31 | 200 | 2026-12-04T18:07:02 |
+| Municipalidad de Curanilahue | 31 | Sin respuesta | 2026-12-04T18:09:00 |
+| Municipalidad de Lebu | 31 | 403 | 2026-12-04T18:06:43 |
+| Municipalidad de Los Álamos | 31 | 403 | 2026-12-04T18:06:45 |
+| Municipalidad de Quilaco | 31 | Sin respuesta | 2026-12-04T18:07:38 |
+| Municipalidad de San Pedro de la Paz | 31 | Sin respuesta | 2026-12-04T18:04:09 |
+| Municipalidad de Talcahuano | 31 | Sin respuesta | 2026-12-04T18:04:15 |
+| Municipalidad de Tirúa | 31 | 200 | 2026-12-04T18:07:01 |
+| Municipalidad de Tomé | 31 | 403 | 2026-12-04T18:04:31 |
+| Municipalidad de Chiguayante | 9 | Sin respuesta | 2026-12-04T18:06:56 |

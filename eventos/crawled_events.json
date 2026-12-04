@@ -1,16 +1,16 @@
 {
   "_notes": "Generado por actualizar.py. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-03T11:48:03",
+  "generated_at": "2026-12-04T18:09:36",
   "summary": {
-    "sources_attempted": 55,
-    "sources_ok": 44,
+    "sources_attempted": 40,
+    "sources_ok": 29,
     "sources_failed": 11,
     "events_found": 2,
     "events_inserted": 1,
     "events_merged": 0,
-    "possible_events": 168,
+    "possible_events": 3,
     "quarantined_candidates": 36,
-    "candidates": 1,
+    "candidates": 0,
     "revalidation_attempts": 1,
     "revalidated_ok": 1,
     "errors": [
@@ -27,10 +27,6 @@
         "error": "HTTP 403"
       },
       {
-        "source": "Municipalidad de Hualqui",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
-      },
-      {
         "source": "Municipalidad de Lebu",
         "error": "HTTP 403"
       },
@@ -39,16 +35,20 @@
         "error": "HTTP 403"
       },
       {
+        "source": "Municipalidad de Hualqui",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
+      },
+      {
+        "source": "Municipalidad de Chiguayante",
+        "error": "URLError: <urlopen error timed out>"
+      },
+      {
         "source": "Municipalidad de Tirúa",
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
       },
       {
         "source": "Municipalidad de Antuco",
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
-      },
-      {
-        "source": "Municipalidad de Chiguayante",
-        "error": "URLError: <urlopen error timed out>"
       },
       {
         "source": "Municipalidad de Quilaco",
@@ -69,7 +69,7 @@
         ]
       }
     ],
-    "skipped_by_cadence": 0
+    "skipped_by_cadence": 15
   },
   "events": [
     {
@@ -104,7 +104,7 @@
           "type": "ticketing",
           "priority": 2,
           "official": false,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -141,7 +141,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -178,7 +178,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -215,7 +215,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -252,7 +252,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -289,7 +289,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -326,7 +326,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -363,7 +363,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -400,7 +400,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -437,7 +437,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -474,7 +474,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-03T11:41:43"
+          "seen_at": "2026-12-04T18:04:04"
         }
       ],
       "changes": []
@@ -482,38 +482,10 @@
   ],
   "runs": [
     {
-      "source_name": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:43",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 5,
-      "error": null
-    },
-    {
-      "source_name": "Biobío Cultura (Seremi) — RSS",
-      "source_url": "https://www.cultura.gob.cl/feed/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:33",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "Corcudec (Teatro UdeC)",
       "source_url": "https://www.corcudec.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:08",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:54",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -526,8 +498,8 @@
     {
       "source_name": "Corcudec / Teatro Universidad de Concepción — Ticketplus",
       "source_url": "https://ticketplus.cl/c/corporacion-cultural-universidad-de-concepcion",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:59",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:43",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -538,52 +510,10 @@
       "error": null
     },
     {
-      "source_name": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/cultura",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:22",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 13,
-      "error": null
-    },
-    {
-      "source_name": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/los_angeles/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:31",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 1,
-      "error": null
-    },
-    {
-      "source_name": "Extensión Universidad del Bío-Bío",
-      "source_url": "https://extension.ubiobio.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:13",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 2,
-      "error": null
-    },
-    {
       "source_name": "Festival Internacional de Teatro del Biobío (FTB)",
       "source_url": "https://ftb.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:16",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:57",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 15,
@@ -594,52 +524,10 @@
       "error": null
     },
     {
-      "source_name": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:31",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 12,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 17,
-      "error": null
-    },
-    {
-      "source_name": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:28",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 16,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 5,
-      "error": null
-    },
-    {
-      "source_name": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:25",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 22,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "Municipalidad de Alto Biobío",
       "source_url": "https://munialtobiobio.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:48",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:09:36",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 21,
@@ -652,8 +540,8 @@
     {
       "source_name": "Municipalidad de Antuco",
       "source_url": "https://www.antuco.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:31",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:02",
       "ok": 0,
       "http_status": 200,
       "pages_fetched": 0,
@@ -666,8 +554,8 @@
     {
       "source_name": "Municipalidad de Arauco",
       "source_url": "https://muniarauco.cl/cultura/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:17",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:06:42",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -680,8 +568,8 @@
     {
       "source_name": "Municipalidad de Cabrero",
       "source_url": "https://www.cabrero.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:28",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:04",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -694,8 +582,8 @@
     {
       "source_name": "Municipalidad de Cañete",
       "source_url": "https://municanete.cl/v2/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:43:26",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:05:36",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 9,
@@ -708,8 +596,8 @@
     {
       "source_name": "Municipalidad de Chiguayante",
       "source_url": "https://chiguayante.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:33",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:06:56",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -722,8 +610,8 @@
     {
       "source_name": "Municipalidad de Concepción",
       "source_url": "https://www.concepcion.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:13",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:37",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 3,
@@ -736,22 +624,22 @@
     {
       "source_name": "Municipalidad de Contulmo",
       "source_url": "https://www.contulmo.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:43:42",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:05:52",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 4,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 4,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Municipalidad de Coronel",
       "source_url": "https://www.coronel.cl/noticias/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:07",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:39",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 5,
@@ -764,8 +652,8 @@
     {
       "source_name": "Municipalidad de Curanilahue",
       "source_url": "https://www.curanilahue.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:46",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:09:00",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -778,8 +666,8 @@
     {
       "source_name": "Municipalidad de Florida",
       "source_url": "https://muniflorida.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:45",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:05:14",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 4,
@@ -792,8 +680,8 @@
     {
       "source_name": "Municipalidad de Hualpén",
       "source_url": "http://www.hualpenciudad.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:19",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:41",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 18,
@@ -806,8 +694,8 @@
     {
       "source_name": "Municipalidad de Hualqui",
       "source_url": "https://www.munihualqui.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:13",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:06:55",
       "ok": 0,
       "http_status": 200,
       "pages_fetched": 0,
@@ -820,8 +708,8 @@
     {
       "source_name": "Municipalidad de Laja",
       "source_url": "https://www.munilaja.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:53",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:32",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 10,
@@ -834,8 +722,8 @@
     {
       "source_name": "Municipalidad de Lebu",
       "source_url": "https://lebu.cl/eventos/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:13",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:06:43",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -848,8 +736,8 @@
     {
       "source_name": "Municipalidad de Los Álamos",
       "source_url": "https://munilosalamos.cl/categoria/noticias/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:14",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:06:45",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -862,8 +750,8 @@
     {
       "source_name": "Municipalidad de Los Ángeles",
       "source_url": "https://www.losangeles.cl/category/noticias/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:26",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:05",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -876,8 +764,8 @@
     {
       "source_name": "Municipalidad de Lota",
       "source_url": "https://lota.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:28",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:05:00",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -890,8 +778,8 @@
     {
       "source_name": "Municipalidad de Mulchén",
       "source_url": "https://www.munimulchen.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:48",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:24",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 6,
@@ -904,8 +792,8 @@
     {
       "source_name": "Municipalidad de Nacimiento",
       "source_url": "https://www.nacimiento.cl/actividades",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:47",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:20",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -918,8 +806,8 @@
     {
       "source_name": "Municipalidad de Negrete",
       "source_url": "https://www.muninegrete.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:31",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:07",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 13,
@@ -932,8 +820,8 @@
     {
       "source_name": "Municipalidad de Penco",
       "source_url": "https://penco.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:41:57",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:29",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -946,8 +834,8 @@
     {
       "source_name": "Municipalidad de Quilaco",
       "source_url": "https://www.quilaco.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:01",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:38",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -960,22 +848,22 @@
     {
       "source_name": "Municipalidad de Quilleco",
       "source_url": "https://municipalidadquilleco.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:58",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:42",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 1,
+      "pages_fetched": 2,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Municipalidad de San Pedro de la Paz",
       "source_url": "https://www.sanpedrodelapaz.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:41:47",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:09",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -988,25 +876,39 @@
     {
       "source_name": "Municipalidad de San Rosendo",
       "source_url": "https://www.municipalidadsanrosendo.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:49",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:27",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 17,
+      "pages_fetched": 15,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 16,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Municipalidad de Santa Bárbara",
       "source_url": "https://www.santabarbara.cl/noticias/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:33",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:13",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 13,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Santa Juana",
+      "source_url": "https://www.santajuana.cl/",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:55",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 4,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -1014,24 +916,10 @@
       "error": null
     },
     {
-      "source_name": "Municipalidad de Santa Juana",
-      "source_url": "https://www.santajuana.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:42:52",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 2,
-      "error": null
-    },
-    {
       "source_name": "Municipalidad de Talcahuano",
       "source_url": "https://www.talcahuano.cl/actividades",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:41:53",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:15",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -1044,8 +932,8 @@
     {
       "source_name": "Municipalidad de Tirúa",
       "source_url": "https://www.tirua.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:44:25",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:07:01",
       "ok": 0,
       "http_status": 200,
       "pages_fetched": 0,
@@ -1058,8 +946,8 @@
     {
       "source_name": "Municipalidad de Tomé",
       "source_url": "https://www.tome.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:41:57",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:04:31",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -1072,8 +960,8 @@
     {
       "source_name": "Municipalidad de Tucapel",
       "source_url": "https://www.munitucapel.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:40",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:17",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -1086,8 +974,8 @@
     {
       "source_name": "Municipalidad de Yumbel",
       "source_url": "https://yumbel.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:58",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:39",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 4,
@@ -1098,108 +986,24 @@
       "error": null
     },
     {
-      "source_name": "Noticias UdeC",
-      "source_url": "https://noticias.udec.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:57",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 8,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 20,
-      "error": null
-    },
-    {
-      "source_name": "Passline",
-      "source_url": "https://www.passline.com/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:44",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "PrimeTicket",
-      "source_url": "https://www.primeticket.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:54",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 17,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "PuntoTicket — todos los eventos",
       "source_url": "https://www.puntoticket.com/todos",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:02",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:09:21",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 2,
-      "error": null
-    },
-    {
-      "source_name": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:48:03",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 3,
-      "error": null
-    },
-    {
-      "source_name": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:20",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 20,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 66,
-      "error": null
-    },
-    {
-      "source_name": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:47:39",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 10,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Teatro Biobío",
       "source_url": "https://teatrobiobio.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:08",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:47",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -1212,8 +1016,8 @@
     {
       "source_name": "Teatro Biobío — Ticketplus",
       "source_url": "https://ticketplus.cl/en/companies/teatro-biobio",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:45:59",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:08:41",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -1226,8 +1030,8 @@
     {
       "source_name": "Ticketplus — Región del Biobío",
       "source_url": "https://ticketplus.cl/en/states/region-del-bio-bio",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:32",
+      "started_at": "2026-12-04T18:04:04",
+      "finished_at": "2026-12-04T18:09:36",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
@@ -1235,20 +1039,6 @@
       "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "TuAcceso",
-      "source_url": "https://www.tuacceso.cl/",
-      "started_at": "2026-12-03T11:41:43",
-      "finished_at": "2026-12-03T11:46:59",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 1,
       "error": null
     }
   ],
@@ -1268,15 +1058,15 @@
       "refresh_interval_hours": 48
     },
     "Corcudec (Teatro UdeC)": {
-      "last_checked_at": "2026-12-03T11:46:08",
-      "last_success_at": "2026-12-03T11:46:08",
+      "last_checked_at": "2026-12-04T18:08:54",
+      "last_success_at": "2026-12-04T18:08:54",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Corcudec / Teatro Universidad de Concepción — Ticketplus": {
-      "last_checked_at": "2026-12-03T11:45:59",
-      "last_success_at": "2026-12-03T11:45:59",
+      "last_checked_at": "2026-12-04T18:08:43",
+      "last_success_at": "2026-12-04T18:08:43",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1303,8 +1093,8 @@
       "refresh_interval_hours": 48
     },
     "Festival Internacional de Teatro del Biobío (FTB)": {
-      "last_checked_at": "2026-12-03T11:46:16",
-      "last_success_at": "2026-12-03T11:46:16",
+      "last_checked_at": "2026-12-04T18:08:57",
+      "last_success_at": "2026-12-04T18:08:57",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1331,232 +1121,232 @@
       "refresh_interval_hours": 48
     },
     "Municipalidad de Alto Biobío": {
-      "last_checked_at": "2026-12-03T11:46:48",
-      "last_success_at": "2026-12-03T11:46:48",
+      "last_checked_at": "2026-12-04T18:09:36",
+      "last_success_at": "2026-12-04T18:09:36",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Antuco": {
-      "last_checked_at": "2026-12-03T11:44:31",
+      "last_checked_at": "2026-12-04T18:07:02",
       "last_success_at": null,
       "last_http_status": 200,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Arauco": {
-      "last_checked_at": "2026-12-03T11:44:17",
-      "last_success_at": "2026-12-03T11:44:17",
+      "last_checked_at": "2026-12-04T18:06:42",
+      "last_success_at": "2026-12-04T18:06:42",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cabrero": {
-      "last_checked_at": "2026-12-03T11:44:28",
-      "last_success_at": "2026-12-03T11:44:28",
+      "last_checked_at": "2026-12-04T18:07:04",
+      "last_success_at": "2026-12-04T18:07:04",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cañete": {
-      "last_checked_at": "2026-12-03T11:43:26",
-      "last_success_at": "2026-12-03T11:43:26",
+      "last_checked_at": "2026-12-04T18:05:36",
+      "last_success_at": "2026-12-04T18:05:36",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Chiguayante": {
-      "last_checked_at": "2026-12-03T11:44:33",
+      "last_checked_at": "2026-12-04T18:06:56",
       "last_success_at": "2026-11-24T20:12:49",
       "last_http_status": null,
-      "consecutive_failures": 8,
+      "consecutive_failures": 9,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Concepción": {
-      "last_checked_at": "2026-12-03T11:42:13",
-      "last_success_at": "2026-12-03T11:42:13",
+      "last_checked_at": "2026-12-04T18:04:37",
+      "last_success_at": "2026-12-04T18:04:37",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Contulmo": {
-      "last_checked_at": "2026-12-03T11:43:42",
-      "last_success_at": "2026-12-03T11:43:42",
+      "last_checked_at": "2026-12-04T18:05:52",
+      "last_success_at": "2026-12-04T18:05:52",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Coronel": {
-      "last_checked_at": "2026-12-03T11:42:07",
-      "last_success_at": "2026-12-03T11:42:07",
+      "last_checked_at": "2026-12-04T18:04:39",
+      "last_success_at": "2026-12-04T18:04:39",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Curanilahue": {
-      "last_checked_at": "2026-12-03T11:46:46",
+      "last_checked_at": "2026-12-04T18:09:00",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Florida": {
-      "last_checked_at": "2026-12-03T11:42:45",
-      "last_success_at": "2026-12-03T11:42:45",
+      "last_checked_at": "2026-12-04T18:05:14",
+      "last_success_at": "2026-12-04T18:05:14",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualpén": {
-      "last_checked_at": "2026-12-03T11:42:19",
-      "last_success_at": "2026-12-03T11:42:19",
+      "last_checked_at": "2026-12-04T18:04:41",
+      "last_success_at": "2026-12-04T18:04:41",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualqui": {
-      "last_checked_at": "2026-12-03T11:44:13",
+      "last_checked_at": "2026-12-04T18:06:55",
       "last_success_at": "2026-12-02T07:02:39",
       "last_http_status": 200,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Laja": {
-      "last_checked_at": "2026-12-03T11:44:53",
-      "last_success_at": "2026-12-03T11:44:53",
+      "last_checked_at": "2026-12-04T18:07:32",
+      "last_success_at": "2026-12-04T18:07:32",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lebu": {
-      "last_checked_at": "2026-12-03T11:44:13",
+      "last_checked_at": "2026-12-04T18:06:43",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Álamos": {
-      "last_checked_at": "2026-12-03T11:44:14",
+      "last_checked_at": "2026-12-04T18:06:45",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Ángeles": {
-      "last_checked_at": "2026-12-03T11:44:26",
-      "last_success_at": "2026-12-03T11:44:26",
+      "last_checked_at": "2026-12-04T18:07:05",
+      "last_success_at": "2026-12-04T18:07:05",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lota": {
-      "last_checked_at": "2026-12-03T11:42:28",
-      "last_success_at": "2026-12-03T11:42:28",
+      "last_checked_at": "2026-12-04T18:05:00",
+      "last_success_at": "2026-12-04T18:05:00",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Mulchén": {
-      "last_checked_at": "2026-12-03T11:44:48",
-      "last_success_at": "2026-12-03T11:44:48",
+      "last_checked_at": "2026-12-04T18:07:24",
+      "last_success_at": "2026-12-04T18:07:24",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Nacimiento": {
-      "last_checked_at": "2026-12-03T11:44:47",
-      "last_success_at": "2026-12-03T11:44:47",
+      "last_checked_at": "2026-12-04T18:07:20",
+      "last_success_at": "2026-12-04T18:07:20",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Negrete": {
-      "last_checked_at": "2026-12-03T11:45:31",
-      "last_success_at": "2026-12-03T11:45:31",
+      "last_checked_at": "2026-12-04T18:08:07",
+      "last_success_at": "2026-12-04T18:08:07",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Penco": {
-      "last_checked_at": "2026-12-03T11:41:57",
-      "last_success_at": "2026-12-03T11:41:57",
+      "last_checked_at": "2026-12-04T18:04:29",
+      "last_success_at": "2026-12-04T18:04:29",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilaco": {
-      "last_checked_at": "2026-12-03T11:45:01",
+      "last_checked_at": "2026-12-04T18:07:38",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilleco": {
-      "last_checked_at": "2026-12-03T11:44:58",
-      "last_success_at": "2026-12-03T11:44:58",
+      "last_checked_at": "2026-12-04T18:07:42",
+      "last_success_at": "2026-12-04T18:07:42",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Pedro de la Paz": {
-      "last_checked_at": "2026-12-03T11:41:47",
+      "last_checked_at": "2026-12-04T18:04:09",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Rosendo": {
-      "last_checked_at": "2026-12-03T11:45:49",
-      "last_success_at": "2026-12-03T11:45:49",
+      "last_checked_at": "2026-12-04T18:08:27",
+      "last_success_at": "2026-12-04T18:08:27",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Bárbara": {
-      "last_checked_at": "2026-12-03T11:45:33",
-      "last_success_at": "2026-12-03T11:45:33",
+      "last_checked_at": "2026-12-04T18:08:13",
+      "last_success_at": "2026-12-04T18:08:13",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Juana": {
-      "last_checked_at": "2026-12-03T11:42:52",
-      "last_success_at": "2026-12-03T11:42:52",
+      "last_checked_at": "2026-12-04T18:04:55",
+      "last_success_at": "2026-12-04T18:04:55",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Talcahuano": {
-      "last_checked_at": "2026-12-03T11:41:53",
+      "last_checked_at": "2026-12-04T18:04:15",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tirúa": {
-      "last_checked_at": "2026-12-03T11:44:25",
+      "last_checked_at": "2026-12-04T18:07:01",
       "last_success_at": null,
       "last_http_status": 200,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tomé": {
-      "last_checked_at": "2026-12-03T11:41:57",
+      "last_checked_at": "2026-12-04T18:04:31",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tucapel": {
-      "last_checked_at": "2026-12-03T11:45:40",
-      "last_success_at": "2026-12-03T11:45:40",
+      "last_checked_at": "2026-12-04T18:08:17",
+      "last_success_at": "2026-12-04T18:08:17",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Yumbel": {
-      "last_checked_at": "2026-12-03T11:45:58",
-      "last_success_at": "2026-12-03T11:45:58",
+      "last_checked_at": "2026-12-04T18:08:39",
+      "last_success_at": "2026-12-04T18:08:39",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
@@ -1583,8 +1373,8 @@
       "refresh_interval_hours": 48
     },
     "PuntoTicket — todos los eventos": {
-      "last_checked_at": "2026-12-03T11:47:02",
-      "last_success_at": "2026-12-03T11:47:02",
+      "last_checked_at": "2026-12-04T18:09:21",
+      "last_success_at": "2026-12-04T18:09:21",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1611,22 +1401,22 @@
       "refresh_interval_hours": 48
     },
     "Teatro Biobío": {
-      "last_checked_at": "2026-12-03T11:46:08",
-      "last_success_at": "2026-12-03T11:46:08",
+      "last_checked_at": "2026-12-04T18:08:47",
+      "last_success_at": "2026-12-04T18:08:47",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Biobío — Ticketplus": {
-      "last_checked_at": "2026-12-03T11:45:59",
-      "last_success_at": "2026-12-03T11:45:59",
+      "last_checked_at": "2026-12-04T18:08:41",
+      "last_success_at": "2026-12-04T18:08:41",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Ticketplus — Región del Biobío": {
-      "last_checked_at": "2026-12-03T11:46:32",
-      "last_success_at": "2026-12-03T11:46:32",
+      "last_checked_at": "2026-12-04T18:09:36",
+      "last_success_at": "2026-12-04T18:09:36",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1639,683 +1429,24 @@
       "refresh_interval_hours": 48
     }
   },
-  "skipped_by_cadence": [],
+  "skipped_by_cadence": [
+    "Passline",
+    "TuAcceso",
+    "PrimeTicket",
+    "Noticias UdeC",
+    "Extensión Universidad del Bío-Bío",
+    "Ministerio de las Culturas — Agenda cultural",
+    "BioBioChile — Región del Biobío",
+    "Diario Concepción — Cultura",
+    "Sabes.cl",
+    "G5 Noticias",
+    "TVU Prensa",
+    "La Tribuna (Los Ángeles)",
+    "El Contraste (Los Ángeles)",
+    "Radio UdeC",
+    "Biobío Cultura (Seremi) — RSS"
+  ],
   "possible_events": [
-    {
-      "title": "Jueves 03 Diciembre, 2026 | 07:41",
-      "raw_text": "Jueves 03 Diciembre, 2026 | 07:41",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "03 de Diciembre 2026",
-      "raw_text": "03 de Diciembre 2026",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/cultura/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Altas temperaturas y viento puelche de hasta 70 km/h: declaran Alerta Temprana Preventiva en el Biobío",
-      "raw_text": "• La decisión responde a la Alerta Técnica de Conaf (09:27 horas) y a los avisos meteorológicos por altas temperaturas durante el miércoles 2 y jueves 3 de diciembre en valle y cordillera, además de viento puelche con velocidades de 60 km/h y ráfagas de hasta 70 km/h.",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/alerta-preventiva-biobio-incendios-forestales.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 diciembre 2026",
-      "raw_text": "3 diciembre 2026",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 diciembre 2026",
-      "raw_text": "3 diciembre 2026",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/03/pucv-amplia-su-oferta-de-postgrados-con-cinco-programas-nuevos/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 diciembre 2026",
-      "raw_text": "3 diciembre 2026",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/03/festival-de-la-serena-2027-confirma-su-parrilla-de-artistas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Venta general, en tanto, comienza el jueves 3 de diciembre desde las 12.00 pm por",
-      "raw_text": "Venta general, en tanto, comienza el jueves 3 de diciembre desde las 12.00 pm por",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/11/27/festival-de-vina-2027-revela-line-up-laura-pausini-reik-la-ley-pablo-alboran-jihyo-arcangel-y-damas-gratis-entre-lo-mas-llamativo-aunque-falta-una-noche-por-definir/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Calor y viento puelche motivan alerta preventiva por incendios forestales en Biobío",
-      "raw_text": "citado en la resolución, las altas temperaturas afectarán al Biobío durante este miércoles y se extenderán hasta el jueves 3 de diciembre en sectores del valle y de la cordillera de los Andes.",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/medio-ambiente/2026/12/02/calor-y-viento-puelche-motivan-alerta-preventiva-por-incendios-forestales-en-biobio.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Jueves 3 de diciembre",
-      "raw_text": "Jueves 3 de diciembre",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/eventos-actividades/cuatro-peliculas-y-un-homenaje-a-sebastian-lelio-biobio-celebra-el-dia-del-cine-chileno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Laja conmemoró el Día Internacional de las Personas con Discapacidad con marcha y actividades inclusivas",
-      "raw_text": "Con una marcha por las principales calles de la comuna y una jornada de actividades en la Plaza Cívica, Laja conmemoró anticipadamente el Día Internacional de las Personas con Discapacidad, fecha que se recuerda cada 3 de diciembre.",
-      "date": "2026-12-03",
-      "commune": "Laja",
-      "source": "Municipalidad de Laja",
-      "source_url": "https://munilaja.cl/w/laja-conmemoro-el-dia-internacional-de-las-personas-con-discapacidad-con-marcha-y-actividades-inclusivas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Atarashii Gakko en Caupolicán en Teatro Caupolicán",
-      "raw_text": "Teatro Caupolicán San Diego 850, Santiago Centro Santiago Centro",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "PuntoTicket — todos los eventos",
-      "source_url": "https://www.puntoticket.com/evento/atarashii-gakko-teatro-caupolican?utm_medium=organic&utm_source=microformat",
-      "reason": "Evento estructurado sin comuna del Biobío identificable"
-    },
-    {
-      "title": "Bombo Fica en Casa Comedia",
-      "raw_text": "Casa Comedia Constitución 97, Providencia Providencia",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "PuntoTicket — todos los eventos",
-      "source_url": "https://www.puntoticket.com/evento/40-anos-y-no-me-di-ni-cuenta?utm_medium=organic&utm_source=microformat",
-      "reason": "Evento estructurado sin comuna del Biobío identificable"
-    },
-    {
-      "title": "Piare con Pe en La Diabla Bar",
-      "raw_text": "La Diabla Bar Carlos Condell 1121, San Felipe San Felipe",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "PuntoTicket — todos los eventos",
-      "source_url": "https://www.puntoticket.com/evento/piare-con-pe-en-la-diabla?utm_medium=organic&utm_source=microformat",
-      "reason": "Evento estructurado sin comuna del Biobío identificable"
-    },
-    {
-      "title": "Jueves 03 de diciembre",
-      "raw_text": "Jueves 03 de diciembre",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/musica-a-la-carta/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Jueves 03 de diciembre",
-      "raw_text": "Jueves 03 de diciembre",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/un-paseo-por-la-musica/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/estos-son-los-feriados-que-quedan-este-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/romanticismo-ranchera-y-cumbia-confirman-a-los-artistas-que-se-presentaran-en-el-festival-de-la-serena/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/30/biobio-le-rinde-homenaje-a-sebastian-lelio-con-funciones-gratuitas-por-el-dia-del-cine-chileno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/27/festival-nacional-del-guaton-loyola-los-artistas-que-se-presentaran-este-viernes-27-y-sabado-28-de-noviembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/06/conoce-los-panoramas-culturales-de-este-fin-de-semana-en-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/10/01/parte-la-venta-de-entradas-para-viajafest-el-festival-de-viajes-que-tendra-destinos-musica-y-sorteos/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/Festival",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-nacional-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/panoramas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/actividades/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/cartelera-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 00:02",
-      "raw_text": "3 de diciembre de 2026, 00:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/02/como-funcionara-el-comercio-de-concepcion-durante-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/estos-son-los-feriados-que-quedan-este-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/romanticismo-ranchera-y-cumbia-confirman-a-los-artistas-que-se-presentaran-en-el-festival-de-la-serena/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/30/biobio-le-rinde-homenaje-a-sebastian-lelio-con-funciones-gratuitas-por-el-dia-del-cine-chileno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/27/festival-nacional-del-guaton-loyola-los-artistas-que-se-presentaran-este-viernes-27-y-sabado-28-de-noviembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/06/conoce-los-panoramas-culturales-de-este-fin-de-semana-en-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/10/01/parte-la-venta-de-entradas-para-viajafest-el-festival-de-viajes-que-tendra-destinos-musica-y-sorteos/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/Festival",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-nacional-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/panoramas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/actividades/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/cartelera-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:02",
-      "raw_text": "3 de diciembre de 2026, 07:02",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/02/como-funcionara-el-comercio-de-concepcion-durante-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/estos-son-los-feriados-que-quedan-este-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/01/romanticismo-ranchera-y-cumbia-confirman-a-los-artistas-que-se-presentaran-en-el-festival-de-la-serena/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/30/biobio-le-rinde-homenaje-a-sebastian-lelio-con-funciones-gratuitas-por-el-dia-del-cine-chileno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/27/festival-nacional-del-guaton-loyola-los-artistas-que-se-presentaran-este-viernes-27-y-sabado-28-de-noviembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/06/conoce-los-panoramas-culturales-de-este-fin-de-semana-en-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/10/01/parte-la-venta-de-entradas-para-viajafest-el-festival-de-viajes-que-tendra-destinos-musica-y-sorteos/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/feriados-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/Festival",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-nacional-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-del-guaton-loyola/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/panoramas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/actividades/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/cartelera-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "3 de diciembre de 2026, 07:19",
-      "raw_text": "3 de diciembre de 2026, 07:19",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/02/como-funcionara-el-comercio-de-concepcion-durante-diciembre/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Jueves 3 de diciembre",
-      "raw_text": "Jueves 3 de diciembre",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/30/biobio-le-rinde-homenaje-a-sebastian-lelio-con-funciones-gratuitas-por-el-dia-del-cine-chileno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "03 de Diciembre 2026",
-      "raw_text": "03 de Diciembre 2026",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Desarrolla Biobío por licitación trianual del Festival REC: “Permite proyectarte y negociar buenos artistas”",
-      "raw_text": "• Las bases exigen experiencia en eventos masivos, artistas internacionales y certámenes televisados; las propuestas se reciben hasta el 3 de diciembre y la adjudicación será el 28 de diciembre.",
-      "date": "2026-12-03",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/11/05/desarrolla-biobio-por-licitacion-trianual-del-festival-rec-permite-proyectarte-y-negociar-buenos-artistas.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
     {
       "title": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
       "raw_text": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada liberada. Agendado del 4 al 6 de diciembre.",
@@ -2373,6 +1504,15 @@
     {
       "title": "Este VIERNES 4 DE DICIEMBRE, nuestra comuna será protagonista del mejor ciclismo internacional. ¡Ven a alentar a los competidores en...",
       "raw_text": "Este VIERNES 4 DE DICIEMBRE, nuestra comuna será protagonista del mejor ciclismo internacional. ¡Ven a alentar a los competidores en...",
+      "date": "2026-12-04",
+      "commune": "Santa Juana",
+      "source": "Municipalidad de Santa Juana",
+      "source_url": "https://santajuana.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Este VIERNES 4 DE DICIEMBRE, nuestra comuna será protagonista del...",
+      "raw_text": "Este VIERNES 4 DE DICIEMBRE, nuestra comuna será protagonista del...",
       "date": "2026-12-04",
       "commune": "Santa Juana",
       "source": "Municipalidad de Santa Juana",
@@ -3739,6 +2879,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "Navegación por las entradas",
+      "raw_text": "La Ilustre Municipalidad de Quilleco, a través de su Dirección de Desarrollo Comunitario (DIDECO), invita a emprendedores, artesanos y comerciantes locales a participar en las actividades denominada GRAN CABALGATA PROVINCIAL: “QUILLECO, TIERRA DE TRADICIONES” a realizarse durante el sábado 12 de diciembre la localidad de Quilleco.",
+      "date": "2026-12-12",
+      "commune": "Quilleco",
+      "source": "Municipalidad de Quilleco",
+      "source_url": "https://municipalidadquilleco.cl/bases-de-postulacion-para-emprendedores-actividad-gran-cabalgata-provincial-quilleco-tierra-de-tradiciones/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
       "title": "🗓 ¿Cuándo comenzamos? Este sábado 12 de diciembre",
       "raw_text": "🗓 ¿Cuándo comenzamos? Este sábado 12 de diciembre",
       "date": "2026-12-12",
@@ -4385,6 +3534,15 @@
       "source": "Diario Concepción — Cultura",
       "source_url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/retrasan-vacaciones-de-invierno-por-modificacion-de-calendario-escolar-2027-revisa-los-detalles.html",
       "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Festival Fauna Otoño 2027 en Parque Ciudad Empresarial",
+      "raw_text": "Parque Ciudad Empresarial Avenida del parque 420, Huechuraba Huechuraba",
+      "date": "2027-03-24",
+      "commune": null,
+      "source": "PuntoTicket — todos los eventos",
+      "source_url": "https://www.puntoticket.com/evento/festival-otono-fauna-2027?utm_medium=organic&utm_source=microformat",
+      "reason": "Evento estructurado sin comuna del Biobío identificable"
     },
     {
       "title": "Viernes 26 de marzo: Viernes Santo",
