@@ -129,7 +129,7 @@
   --pulse-accent:#F3D5CD;
 }
 :root[data-theme="dark"] #contenido{
-  --pulse-ink:#1B2224;
+  --pulse-ink:#343A43;
   --pulse-red:color-mix(in srgb,#C8102E 64%,#252C2C);
 }
 #contenido .top-grid .lead{
