@@ -58,18 +58,18 @@ function simple(node, s) {
   }
   return !s.includes('>');
 }
-function fixture({contextPosition, contextSources=['24horas'], contextOnly=false, recent=false, latam=false} = {}) {
+function fixture({contextPosition, contextSources=['24horas'], contextOnly=false, recent=false, latam=false, contextCountries=''} = {}) {
   let d = new Element('document'); d.body = d;
   d.getElementById = id => d.querySelectorAll('[id]').find(x => x.attrs.id === id) || null;
   d.createElement = tag => new Element(tag); d.createTextNode = text => new Element('#text', {}, text);
   const add = (tag, attrs, text, parent=d) => parent.appendChild(new Element(tag, attrs, text));
   const ids = ['search-toggle','search-panel','search-input','search-status','search-results','search-category',
-    'search-source','search-date','source-preference','category-preference','source-sort','library-panel','library-toggle','saved-stories'];
+    'search-source','search-date','search-clear','source-preference','category-preference','source-sort','library-panel','library-toggle','saved-stories'];
   ids.forEach(id => add('div', {id}));
   const main = add('main', {id:'contenido'});
   const addContext = () => {
     const context = add('section', {class:'context'}, '', main);
-    add('a', {'data-cat':latam ? 'Latinoamérica' : 'Chile','data-key':latam ? 'latinoamerica' : 'chile','data-sources':JSON.stringify(contextSources),
+    add('a', {'data-cat':latam ? 'Latinoamérica' : 'Chile','data-key':latam ? 'latinoamerica' : 'chile','data-countries':contextCountries,'data-sources':JSON.stringify(contextSources),
       href:'https://example.com/25'}, 'Noticia común 25', context);
     if (contextOnly) add('a', {'data-cat':'Chile','data-key':'chile','data-sources':'["Contextual"]',
       href:'https://example.com/context-only'}, 'Sólo contexto', context);
@@ -177,4 +177,38 @@ test('Latam filters and labels survive a context-first duplicate', () => {
   const results = f.d.getElementById('search-results').children;
   assert.equal(results.length, 1);
   assert.equal(results[0].querySelector('.search-result-meta').textContent,'24horas, Teletrece · Brasil');
+});
+
+test('country metadata can match queries even outside titles; duplicate country labels are preserved once', () => {
+  for (const contextPosition of ['before','after']) {
+    const f=fixture({latam:true, contextPosition, contextCountries:'Brasil, Perú', recent:true});
+    f.change('search-input','brasil comun','input');
+    assert.equal(f.d.getElementById('search-results').children.length,26);
+    f.change('search-input','peru comun 25','input');
+    f.change('search-category','latinoamerica');
+    f.change('search-source','Oculto');
+    const results=f.d.getElementById('search-results').children;
+    assert.equal(results.length,1);
+    assert.match(results[0].querySelector('.search-result-meta').textContent,/Brasil, Perú$/);
+  }
+});
+test('clear search resets all filters only inside search, announces prompt and returns focus', () => {
+  const f=fixture({latam:true, recent:true});
+  let focused=false;
+  const el=id=>f.d.getElementById(id);
+  el('search-input').focus=()=>{focused=true;};
+  assert.equal(el('search-clear').hidden,true);
+  f.change('search-input','brasil','input');
+  f.change('search-category','latinoamerica');
+  f.change('search-source','Oculto');
+  f.change('search-date','24');
+  f.change('source-preference','Otro');
+  assert.equal(el('search-clear').hidden,false);
+  el('search-clear').fire('click');
+  for (const field of ['search-input','search-category','search-source','search-date']) assert.equal(el(field).value,'');
+  assert.equal(el('source-preference').value,'Otro');
+  assert.equal(el('search-results').children.length,0);
+  assert.equal(el('search-clear').hidden,true);
+  assert.equal(el('search-status').textContent,'Escribe un término o selecciona un filtro para buscar.');
+  assert.equal(focused,true);
 });
