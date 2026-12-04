@@ -490,6 +490,8 @@ async def check(html, output):
             try:
                 await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
                 await check_keyboard_page_shortcuts(shortcuts, width)
+                await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
+                await check_index_active_sections(shortcuts, width)
             finally:
                 await shortcuts.close()
             page = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
@@ -513,7 +515,6 @@ async def check(html, output):
             await check_back_to_top_clear(page, width)
             await check_category_badges(page, width)
             await check_compact_navigation(page, width, no_overflow)
-            await check_index_active_sections(page, width)
             # Fotos estables; la ficha de país puede crecer para mostrar su texto.
             thumbnails = await page.evaluate("""() => Array.from(document.querySelectorAll(
                 ".section-grid .feature, .section-grid .compact"))
