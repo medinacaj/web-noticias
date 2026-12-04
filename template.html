@@ -39,7 +39,7 @@
 <meta property="og:image" content="%%OG_IMAGE%%">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Noticias del Momento: noticias de Chile y el mundo actualizadas cada hora">
+<meta property="og:image:alt" content="Noticias del Momento: noticias de Chile y el mundo con ediciones periódicas">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="%%TITLE%%">
 <meta name="twitter:description" content="%%DESCRIPTION%%">
@@ -123,6 +123,7 @@
   .refresh-now:hover{background:var(--paper);border-color:var(--muted);}
   .refresh-now:disabled{cursor:wait;opacity:.65;}
   .refresh-notice,.refresh-help{position:absolute;z-index:160;top:calc(100% + 8px);right:0;width:260px;max-width:calc(100vw - 24px);padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);box-shadow:var(--card-shadow);font:500 12px/1.5 var(--sans);text-align:left;}
+  .edition-freshness{font:600 12px/1.45 var(--sans);color:var(--ink);margin-block:0;padding-block:5px 9px;overflow-wrap:anywhere;}
   .edition-count{order:-1;font:600 11px/1.4 var(--sans);color:var(--ink);margin:0;white-space:nowrap;}
   .nav-tools{padding-top:12px;margin-top:12px;border-top:1px solid var(--rule);}
   .nav-tools .view-options-wrap{position:static;width:100%;}
@@ -971,6 +972,7 @@
 %%BREAKING%%
 
 <main id="contenido" class="container">
+  <div role="status"><p class="edition-freshness" id="edition-freshness" data-stale-hours="13" hidden></p></div>
 <div class="reader-panel" id="library-panel" hidden aria-label="Noticias guardadas">
   <div class="reader-panel-head"><h2>Mi biblioteca</h2><button type="button" class="reader-close" data-close-panel="library-panel" aria-label="Cerrar biblioteca">Cerrar</button></div>
   <div class="library-columns"><section><h3>Guardadas</h3><ul id="saved-stories" class="reader-library-list"></ul></section></div>
