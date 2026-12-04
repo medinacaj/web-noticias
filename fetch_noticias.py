@@ -872,10 +872,17 @@ def meta_html(story, now, read_link=False):
 
 def dek_html(story):
     raw = story.get("summary")
-    if story.get("metadata_only") or not isinstance(raw, str):
+    sources = story.get("sources") or ()
+    if story.get("metadata_only") or not isinstance(raw, str) or len(sources) != 1:
+        return ""
+    source = sources[0].strip()
+    if source.casefold() in {"", "fuente", "gnews", "google noticias", "google news"}:
         return ""
     excerpt = clean_summary(story.get("title", ""), raw)
-    return f'<p class="dek news-excerpt">{esc(excerpt)}</p>' if excerpt else ""
+    if not excerpt:
+        return ""
+    return (f'<p class="dek news-excerpt"><span class="excerpt-source">Extracto de {esc(source)}</span> '
+            f'{esc(excerpt)}</p>')
 
 
 def render_breaking(sel, now):

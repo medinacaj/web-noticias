@@ -58,16 +58,27 @@ class ReadingExperienceTests(unittest.TestCase):
     def test_source_excerpt_is_bounded_and_respects_metadata_policy(self):
         story = {
             "title": "Gremio anuncia una nueva mesa de trabajo",
+            "sources": ["Medio & Región"],
             "summary": "<p>El grupo revisará los plazos y las propuestas.</p> " + "Más detalles. " * 25,
         }
         excerpt = dek_html(story)
         self.assertIn("El grupo revisará los plazos y las propuestas.", excerpt)
         self.assertNotIn("&lt;p&gt;", excerpt)
+        self.assertIn("Extracto de Medio &amp; Región", excerpt)
         self.assertTrue(excerpt.endswith("…</p>"))
-        self.assertLessEqual(len(excerpt.split(">", 1)[1].removesuffix("</p>")), 220)
+        self.assertLessEqual(len(excerpt.split("</span> ", 1)[1].removesuffix("</p>")), 220)
         self.assertEqual(dek_html({**story, "metadata_only": True}), "")
         self.assertEqual(dek_html({**story, "summary": ""}), "")
         self.assertEqual(dek_html({**story, "summary": story["title"]}), "")
+
+    def test_excerpt_requires_an_identified_single_source(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "summary": "El grupo revisará los plazos y las propuestas.",
+        }
+        for sources in ([], ["Medio A", "Medio B"], ["Fuente"], ["GNews"]):
+            with self.subTest(sources=sources):
+                self.assertEqual(dek_html({**story, "sources": sources}), "")
 
     def test_colors_and_motion_remain_accessible(self):
         for marker in ('--paper:#E9E8E2', '--card-bg:#FFFFFF',
