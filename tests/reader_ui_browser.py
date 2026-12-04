@@ -1175,6 +1175,34 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             if width < 1024:
                 await self.page.locator('#menu-toggle').click()
 
+    async def test_sidebar_colors_distinguish_active_section_from_hover(self):
+        nav = self.page.locator('#site-nav')
+        home = nav.locator('a[href="#portada"]')
+        chile = nav.locator('a[href="#cat-nacional"]')
+        edge = self.page.locator('#sidebar-edge')
+        for theme, width, surface, active, hover, marker in (
+            ('light', 1440, 'rgb(250, 249, 246)', 'rgb(233, 228, 218)', 'rgb(242, 239, 233)', 'rgb(180, 71, 56)'),
+            ('dark', 390, 'rgb(28, 31, 35)', 'rgb(52, 58, 67)', 'rgb(40, 44, 48)', 'rgb(255, 144, 127)'),
+        ):
+            await self.page.set_viewport_size({'width': width, 'height': 900})
+            await self.page.evaluate("theme => localStorage.setItem('noticias:theme:v1', theme)", theme)
+            await self.page.reload()
+            if width < 1024:
+                await self.page.locator('#menu-toggle').click()
+            await nav.wait_for(state='visible')
+            await self.page.wait_for_function(
+                'document.querySelector(\'#site-nav a[href="#portada"]\').getAttribute("aria-current") === "location"'
+            )
+            self.assertEqual(await nav.evaluate('el => getComputedStyle(el).backgroundColor'), surface)
+            self.assertEqual(await edge.evaluate('el => getComputedStyle(el).backgroundColor'), surface)
+            self.assertEqual(await home.evaluate('el => getComputedStyle(el).backgroundColor'), active)
+            self.assertEqual(await home.evaluate('el => getComputedStyle(el).borderInlineStartColor'), marker)
+            await chile.hover()
+            self.assertEqual(await chile.evaluate('el => getComputedStyle(el).backgroundColor'), hover)
+            self.assertEqual(await home.evaluate('el => getComputedStyle(el).backgroundColor'), active)
+            self.assertIsNone(await chile.get_attribute('aria-current'))
+            self.assertGreater(await chile.evaluate("el => parseFloat(getComputedStyle(el, '::before').width)"), 0)
+
     async def test_archive_preserves_manual_theme_and_has_no_mobile_overflow(self):
         await self.page.locator('#theme-toggle').click()
         self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'dark')

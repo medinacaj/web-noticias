@@ -11,6 +11,7 @@
   --signature-bg:#252C2C; --signature-ink:#F1F4F2; --signature-muted:#BCC5C5;
   --header-bg:var(--surface);--header-rule:var(--rule);
   --action-theme:var(--brand);--action-search:var(--brand);--action-view:var(--brand);--action-saved:var(--brand);--action-menu:var(--brand);
+  --nav-surface:#FAF9F6; --nav-current:#E9E4DA; --nav-hover:#F2EFE9; --nav-marker:#B44738;
   --space-section:32px; --radius-card:17px; --motion-card:.2s;
   --card-shadow:0 4px 16px rgba(16,15,18,.105);
   --card-shadow-hover:0 10px 27px rgba(16,15,18,.16);
@@ -27,6 +28,7 @@
   --c-deportes:#F2BE86; --c-cultura:#E7ACD1; --c-agenda:#E6C773; --callout-bg:#27362F;
   --callout-ink:#DEEDDE; --callout-muted:#CCD1D6; --callout-rule:#526257; --signature-bg:#F7F6F2;
   --signature-ink:#282C30; --signature-muted:#626970; --wash:#27362F; color-scheme:dark;
+  --nav-surface:var(--surface); --nav-current:var(--card-bg); --nav-hover:#282C30; --nav-marker:var(--red);
 }
 
 /* En superficies oscuras, una sombra negra tenue desaparece: aumentar
@@ -300,11 +302,11 @@
 }
 .pulse-home #site-nav li > a{
   border-radius:0;border-color:transparent;
+  border-inline-start-width:3px;
   border-bottom:1px solid var(--rule);
 }
 .pulse-home #site-nav li > a[aria-current]{
-  border-inline-start:3px solid var(--pulse-mark);
-  background:var(--wash);font-weight:730;
+  border-inline-start-color:var(--nav-marker);
 }
 .pulse-home .site-nav li:last-child > a{border-bottom-color:transparent}
 .pulse-home .breaking-label{letter-spacing:.045em}
