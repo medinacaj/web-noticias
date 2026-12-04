@@ -334,7 +334,7 @@ def render_agenda(events, now, number=None, source_mark=None, coverage=None):
         dek = " · ".join(esc(v) for v in (event["venue"], event["price"]) if v)
         cards.append(
             f'<li class="cat-agenda" data-region="{esc(event["region"])}"{" data-free" if event["free"] else ""}'
-            f'{" data-extra" if i >= 5 else ""}><article class="compact">'
+            f'{" data-extra" if i >= 6 else ""}><article class="compact">'
             f'{_figure(event, shown)}'
             f'<div class="news-body"><p class="kicker">{esc(label)} · {esc(event["commune"])}</p>'
             f'<h3><a href="{esc(event["link"])}" rel="noopener" data-countries="" '
@@ -349,9 +349,19 @@ def render_agenda(events, now, number=None, source_mark=None, coverage=None):
     more = (f'<button type="button" class="show-more" data-show-more aria-controls="noticias-agenda" '
             f'data-step="6">Ver más eventos <span aria-hidden="true">↓</span></button>' if count > 6 else "")
     num = f'<span class="section-num">{number:02d}</span>' if number else ""
+    empty = (
+        '<div class="agenda-empty" data-agenda-empty hidden>'
+        '<p>No hay eventos que coincidan con los filtros activos.</p>'
+        '<button type="button" class="density-switch" data-agenda-reset hidden>Quitar filtros de Agenda</button> '
+        '<button type="button" class="density-switch" data-agenda-reset-preferences hidden>'
+        'Quitar preferencias de medio y sección</button></div>'
+        if count else '<p class="agenda-empty">No hay eventos disponibles para mostrar en esta edición.</p>'
+    )
     return (f'<section class="section cat-agenda" id="cat-agenda" aria-labelledby="titulo-agenda">'
             f'<div class="section-head">{num}<h2 id="titulo-agenda">Agenda</h2>'
-            f'<span class="section-count" data-agenda-count>{count} {"evento" if count == 1 else "eventos"}</span></div>'
+            f'<span class="section-count" data-agenda-count role="status" aria-atomic="true">'
+            f'{count} {"evento" if count == 1 else "eventos"}</span></div>'
             f'{render_filters(events)}'
+            f'{empty}'
             f'<div class="section-grid" id="noticias-agenda"><ul class="compact-list">{"".join(cards)}</ul></div>'
             f'{more}{render_coverage(coverage)}</section>')
