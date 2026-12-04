@@ -64,7 +64,26 @@
       if (!desktop.matches) menu.focus();
     });
     nav.addEventListener("click", function (event) {
-      if (event.target.closest("a")) setMenu(false);
+      var link = event.target.closest("a");
+      if (!link || desktop.matches || !nav.classList.contains("open")
+          || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      setMenu(false);
+      // Un toque no altera el foco. Con teclado o tecnología asistiva,
+      // anunciar la sección de destino después de cerrar el panel.
+      var href = link.getAttribute("href");
+      if (event.detail !== 0 || !href || href.charAt(0) !== "#" || href.length < 2) return;
+      var fragment;
+      try { fragment = decodeURIComponent(href.slice(1)); }
+      catch (error) { return; }
+      var target = d.getElementById(fragment);
+      if (!target) return;
+      window.requestAnimationFrame(function () {
+        if (!target.isConnected || window.location.hash !== href) return;
+        var heading = target.matches("h1,h2,h3") ? target : target.querySelector("h1,h2,h3");
+        var destination = heading || target;
+        if (!destination.hasAttribute("tabindex")) destination.setAttribute("tabindex", "-1");
+        destination.focus({preventScroll:true});
+      });
     });
     if (backdrop) backdrop.addEventListener("click", function () { setMenu(false); menu.focus(); });
     d.addEventListener("keydown", function (event) {
