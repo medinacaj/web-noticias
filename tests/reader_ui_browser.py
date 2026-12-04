@@ -56,7 +56,7 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             await self.page.locator('#menu-toggle').click()
         await button.click()
 
-    async def dense_reading_fixture(self, with_images=False, count=40, radar=False):
+    async def dense_reading_fixture(self, with_images=False, count=40, radar=False, with_excerpts=False):
         import tempfile
         from datetime import datetime, timedelta, timezone
         import fetch_noticias as news
@@ -69,6 +69,9 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
                    for i in range(count)]
         if radar:
             for story in stories:story['sources'] += ['QA Dos','QA Tres','QA Cuatro']
+        if with_excerpts:
+            for story in stories:
+                story['summary'] = 'La organización detalló los plazos y el alcance de la medida durante la mañana.'
         if with_images:
             import base64
             pixel = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
@@ -374,6 +377,27 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertLess(fallback['width'], card['width'] / 2)
         await choose('headlines')
         self.assertFalse(await grid.locator('.feature .media').first.is_visible())
+
+    async def test_editorial_shows_source_excerpts_with_normal_text(self):
+        await self.dense_reading_fixture(with_excerpts=True)
+        descriptions = [
+            self.page.locator(selector) for selector in (
+                '.lead .dek', '.rail-item .dek', '.section-grid .feature .dek',
+                '.section-grid .compact .dek',
+            )
+        ]
+        for width in (320, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 900})
+            for mode in ('editorial', 'compact', 'headlines'):
+                await self.toggle_view_options()
+                await self.page.locator('#density-switch').select_option(mode)
+                self.assertEqual(await self.page.locator('#text-size').input_value(), 'normal')
+                await self.page.keyboard.press('Escape')
+                for description in descriptions:
+                    self.assertGreater(await description.count(), 0)
+                    self.assertEqual(await description.first.is_visible(), mode == 'editorial', (width, mode))
+                    self.assertIn('los plazos y el alcance', await description.first.inner_text())
+                self.assertFalse(await self.page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'))
 
     async def test_columns_adapt_to_width_and_last_row_uses_the_space(self):
         await self.dense_reading_fixture()

@@ -1,7 +1,7 @@
 """Pruebas de regresión de experiencia de lectura editorial."""
 import unittest
 from datetime import datetime, timezone
-from fetch_noticias import figure_html, render_top, meta_html
+from fetch_noticias import dek_html, figure_html, render_top, meta_html
 
 from editorial_style import home_template_with_styles
 
@@ -54,6 +54,20 @@ class ReadingExperienceTests(unittest.TestCase):
         self.assertIn("lead--text", top)
         self.assertIn('class="media media--source"', top)
         self.assertIn('data-fresh="true"', meta_html(story, now))
+
+    def test_source_excerpt_is_bounded_and_respects_metadata_policy(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "summary": "<p>El grupo revisará los plazos y las propuestas.</p> " + "Más detalles. " * 25,
+        }
+        excerpt = dek_html(story)
+        self.assertIn("El grupo revisará los plazos y las propuestas.", excerpt)
+        self.assertNotIn("&lt;p&gt;", excerpt)
+        self.assertTrue(excerpt.endswith("…</p>"))
+        self.assertLessEqual(len(excerpt.split(">", 1)[1].removesuffix("</p>")), 220)
+        self.assertEqual(dek_html({**story, "metadata_only": True}), "")
+        self.assertEqual(dek_html({**story, "summary": ""}), "")
+        self.assertEqual(dek_html({**story, "summary": story["title"]}), "")
 
     def test_colors_and_motion_remain_accessible(self):
         for marker in ('--paper:#E9E8E2', '--card-bg:#FFFFFF',

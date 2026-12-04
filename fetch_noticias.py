@@ -871,7 +871,11 @@ def meta_html(story, now, read_link=False):
 
 
 def dek_html(story):
-    return f'<p class="dek">{esc(story["summary"])}</p>' if story.get("summary") else ""
+    raw = story.get("summary")
+    if story.get("metadata_only") or not isinstance(raw, str):
+        return ""
+    excerpt = clean_summary(story.get("title", ""), raw)
+    return f'<p class="dek news-excerpt">{esc(excerpt)}</p>' if excerpt else ""
 
 
 def render_breaking(sel, now):
@@ -932,7 +936,7 @@ def render_top(sel, now):
     items = "".join(
         f'<li class="cat-{s["category"]}"><article class="rail-item">{figure_html(s)}'
         f'<p class="kicker"{parent_topic_anchor(s, reserved)}>{esc(category_label(s))}</p>'
-        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{meta_html(s, now)}</article></li>'
+        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{dek_html(s)}{meta_html(s, now)}</article></li>'
         for s in sel["secondary"]
     )
     if not items:
@@ -1002,7 +1006,7 @@ def _section_grid_html(stories, identifier, now, editorial_order, reserved, more
     compact = ''.join(
         f'<li{attributes(s)} data-original-order="{editorial_order[id(s)]}"{" data-extra" if i >= 5 else ""}><article class="compact">{figure_html(s)}'
         f'<div class="news-body"><p class="kicker">{esc(card_label(s) or category_label(s))}</p>'
-        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{meta_html(s, now)}</div></article></li>'
+        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{dek_html(s)}{meta_html(s, now)}</div></article></li>'
         for i,s in enumerate(rest))
     grid_class = 'section-grid' if compact else 'section-grid section-grid--single'
     if len(stories) in (2,4):grid_class += ' section-grid--balanced'
