@@ -177,6 +177,7 @@ async def check_pulse_panel(page, width):
       const coloredItems=[...panel.querySelectorAll('.rail-list > li')].filter(
         el=>getComputedStyle(el).backgroundColor!=='rgba(0, 0, 0, 0)').length;
       return {hasImage:!!image?.getClientRects().length, overlap:L.bottom-P.top,
+        compact:lead.closest("#contenido").classList.contains("is-compact"),
         panelFits:P.right<=L.right+1 && P.left>=L.left-1,
         titleFits:title.right<=P.left+1 || title.bottom<=P.top+1,
         followupFits:!F || (F.top>=L.bottom-1 &&
@@ -188,7 +189,7 @@ async def check_pulse_panel(page, width):
     assert all(boxes[key] for key in ("panelFits", "titleFits", "followupFits")), (width, boxes)
     assert boxes["coloredItems"] == 0 and boxes["name"] == "Al momento", (width, boxes)
     if width >= 1100 and boxes["hasImage"]:
-        assert boxes["overlap"] >= 100, (width, boxes)
+        assert boxes["overlap"] >= (55 if boxes["compact"] else 100), (width, boxes)
     else:
         assert boxes["overlap"] <= 0, (width, boxes)
 
