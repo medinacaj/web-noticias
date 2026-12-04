@@ -955,19 +955,21 @@ def render_top(sel, now):
         f'<p class="kicker"{parent_anchor}>Portada · {esc(category_label(lead))}</p>'
         f'<h2 class="lead-title"{lead_anchor}>{title_link(lead)}</h2>{dek_html(lead)}{meta_html(lead, now, True)}</article>'
     )
-    items = "".join(
+    items = [
         f'<li class="cat-{s["category"]}"><article class="rail-item">{figure_html(s)}'
         f'<p class="kicker"{parent_topic_anchor(s, reserved)}>{esc(category_label(s))}</p>'
         f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{dek_html(s)}{meta_html(s, now)}</article></li>'
         for s in sel["secondary"]
-    )
+    ]
     if not items:
         return f'<div class="top-grid top-grid--single pulse-front">{lead_html}</div>'
+    panel_items = "".join(items[1:] if len(items) > 1 else items)
+    followup = f'<ol class="rail-list pulse-followup" role="list">{items[0]}</ol>' if len(items) > 1 else ""
     return (f'<div class="top-grid pulse-front"><p class="lead-heading" aria-hidden="true">En portada</p>{lead_html}'
-            f'<section class="top-aside pulse-desk" aria-labelledby="front-destacadas">'
-            f'<h2 id="front-destacadas" class="rail-title"><span>Destacadas</span><button type="button" '
+            f'<div class="top-aside pulse-desk"><section class="pulse-panel" aria-labelledby="front-destacadas">'
+            f'<h2 id="front-destacadas" class="rail-title"><span>Al momento</span><button type="button" '
             f'id="visit-updates" class="visit-updates" hidden></button></h2>'
-            f'<ol class="rail-list pulse-desk-grid">{items}</ol></section></div>')
+            f'<ol class="rail-list pulse-desk-grid" role="list">{panel_items}</ol></section>{followup}</div></div>')
 
 
 def render_edition_count(sel):
