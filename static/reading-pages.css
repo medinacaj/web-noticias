@@ -166,3 +166,28 @@ main:is(.reading-document,.reading-archive) {
   gap: 8px;
   max-width: 860px;
 }
+
+/* Las páginas de lectura comparten la misma cabecera, reglas y jerarquía
+   editorial de Pulso, sin cambiar preferencias ni destino de sus enlaces. */
+.reading-header{border-top:2px solid var(--pulse-mark)}
+.reading-brand{font-family:var(--sans);font-weight:780;letter-spacing:-.045em}
+.reading-brand-wordmark{min-width:0}
+.reading-controls select,.reading-controls button,.reading-button,.reading-tabs a{border-radius:var(--pulse-radius)}
+.reading-wrap h1,.reading-wrap h2{font-family:var(--sans);font-weight:770;letter-spacing:-.035em}
+.reading-wrap .eyebrow{
+  display:flex;align-items:center;gap:7px;
+  color:var(--ink);font-weight:760;margin-bottom:10px;
+}
+.reading-wrap .eyebrow::before{content:"";width:3px;height:1em;background:var(--pulse-mark);flex:none}
+.reading-section-head{padding:10px 0;border-block:1px solid var(--pulse-divider);border-top:2px solid var(--pulse-mark)}
+.reading-section-head h2{font-size:1.33em}
+.reading-card,.editorial-list > li{border-radius:var(--pulse-radius);box-shadow:none}
+.reading-card h3,.editorial-list > li > a{font-family:var(--sans);font-weight:710}
+.brief-list,.editorial-list{gap:0;background:var(--surface);border-block:1px solid var(--pulse-divider)}
+.brief-list .reading-card,.editorial-list > li{
+  background:var(--surface);border:0;border-bottom:1px solid var(--rule);border-radius:0;
+}
+.brief-list .reading-card:last-child,.editorial-list > li:last-child{border-bottom:0}
+.brief-list .reading-card::before{color:var(--pulse-mark);font-family:var(--sans);font-weight:740}
+.reading-document section{border-top:1px solid var(--pulse-divider)}
+.reading-footer{border-top:2px solid var(--pulse-mark)}
