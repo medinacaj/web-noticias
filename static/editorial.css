@@ -259,3 +259,6 @@
   }
   #contenido.is-compact .pulse-front .lead > .media:not(.media--source){max-height:150px}
 }
+@media(min-width:1100px){
+  #contenido.is-compact .pulse-front .lead:has(> .media:not(.media--source)){min-height:clamp(218px,16vw,242px)}
+}
