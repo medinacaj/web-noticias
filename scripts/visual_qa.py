@@ -501,6 +501,14 @@ async def check(html, output):
             page = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
+            # Verificar recorte y geometría sin depender de que un medio
+            # responda a tiempo o conserve la foto del fixture histórico.
+            async def fixture_photo(route):
+                if route.request.resource_type == "image":
+                    await route.fulfill(path=html.parent / "og-image.png", content_type="image/png")
+                else:
+                    await route.continue_()
+            await page.route("https://**/*", fixture_photo)
             await page.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
             async def no_overflow(stage):
                 overflowing = await page.evaluate("document.documentElement.scrollWidth > window.innerWidth + 2")
