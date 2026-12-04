@@ -172,9 +172,26 @@ class RenderAgendaTests(unittest.TestCase):
 
     def test_template_script_reveals_and_applies_filters(self):
         page = (ROOT / "template.html").read_text(encoding="utf-8")
-        self.assertIn('d.querySelector("[data-agenda-filters]")', page)
+        self.assertIn('section.querySelector("[data-agenda-filters]")', page)
         self.assertIn("box.hidden = false;", page)
         self.assertIn("#noticias-agenda li[data-filtered]{display:none !important;}", page)
+
+    def test_agenda_includes_status_and_filter_recovery(self):
+        html = render_agenda(self.sample(), NOW)
+        self.assertIn('data-agenda-count role="status" aria-atomic="true"', html)
+        self.assertIn('data-agenda-empty hidden', html)
+        self.assertIn('data-agenda-reset hidden', html)
+        self.assertIn('data-agenda-reset-preferences hidden', html)
+        self.assertIn('No hay eventos disponibles para mostrar en esta edición.', render_agenda([], NOW, coverage=dict.fromkeys(("attempted", "responded", "events", "pending"), 0)))
+
+    def test_six_results_not_hidden_when_there_is_no_more_button(self):
+        items = [dict(self.sample()[0], title=f"Evento {i}", link=f"https://a.cl/{i}") for i in range(7)]
+        first_page = render_agenda(items[:6], NOW)
+        second_page = render_agenda(items, NOW)
+        self.assertNotIn("data-extra", first_page)
+        self.assertNotIn("data-show-more", first_page)
+        self.assertEqual(second_page.count("data-extra"), 1)
+        self.assertIn("data-show-more", second_page)
 
     def test_site_numbers_agenda_after_news_sections(self):
         stories = [{"category": cat, "title": f"Nota {i} de {cat}", "summary": "",
