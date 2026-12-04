@@ -504,7 +504,7 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         for width in (320,768,1440):
             await self.page.set_viewport_size({'width':width,'height':900})
             grid=await self.page.locator('.section-grid').first.evaluate('e=>getComputedStyle(e).gap')
-            rail=await self.page.locator('.rail-list').evaluate('e=>getComputedStyle(e).gap')
+            rail=await self.page.locator('.pulse-followup').evaluate('e=>getComputedStyle(e).gap')
             self.assertEqual(grid,rail,width)
 
     async def test_visual_alignment_checks_layout_while_a_card_is_hovered(self):
