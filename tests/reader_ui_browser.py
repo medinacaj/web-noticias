@@ -218,6 +218,48 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
                 ready.set()
                 await self.page.wait_for_load_state('domcontentloaded')
 
+    async def test_public_pages_share_editorial_theme_and_text_scale(self):
+        files = await self.reading_pages_fixture()
+        topic = next(name for name in files if name.startswith('temas/') and name.endswith('.html'))
+        routes = ('hoy.html', topic, 'archivo/index.html', 'sobre-el-portal.html',
+                  'boletin-diario.html', '404.html')
+        await self.page.set_viewport_size({'width': 320, 'height': 840})
+        for theme, size, color, font_size in (
+            ('light', 'small', 'rgb(233, 232, 226)', '14px'),
+            ('dark', 'large', 'rgb(17, 19, 21)', '18px'),
+        ):
+            await self.page.evaluate('''([theme, size]) => {
+                localStorage.setItem('noticias:theme:v1', theme);
+                localStorage.setItem('noticias:text-size:v1', size);
+            }''', [theme, size])
+            for route in routes:
+                await self.page.goto(self.url + route)
+                self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), theme, route)
+                body = self.page.locator('body')
+                self.assertEqual(await body.evaluate('el => getComputedStyle(el).backgroundColor'), color, route)
+                self.assertEqual(await body.evaluate('el => getComputedStyle(el).fontSize'), font_size, route)
+                button = self.page.get_by_role('button', name='Cambiar al modo ' + ('claro' if theme == 'dark' else 'oscuro'))
+                self.assertGreaterEqual((await button.bounding_box())['height'], 44, route)
+                self.assertFalse(await body.evaluate('el => el.scrollWidth > innerWidth + 1'), route)
+        await self.page.get_by_role('button', name='Cambiar al modo claro').click()
+        await self.page.goto(self.url)
+        self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'light')
+
+    async def test_missing_page_uses_local_branding_with_unavailable_canonical_origin(self):
+        from scripts.editorial_pages import render_not_found
+
+        missing = self.url + 'web-noticias/archivo/entrada-inexistente'
+        body = render_not_found('https://portal.example/web-noticias')
+        await self.page.route(missing, lambda route: route.fulfill(status=404, content_type='text/html', body=body))
+        await self.page.evaluate("localStorage.setItem('noticias:theme:v1','dark')")
+        response = await self.page.goto(missing)
+        self.assertEqual(response.status, 404)
+        self.assertEqual(await self.page.locator('body').evaluate('el => getComputedStyle(el).backgroundColor'),
+                         'rgb(17, 19, 21)')
+        self.assertTrue(await self.page.locator('.reading-brand img').evaluate('el => el.complete && el.naturalWidth > 0'))
+        await self.page.get_by_role('button', name='Cambiar al modo claro').click()
+        self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'light')
+
     async def test_reading_preferences_include_small_text_columns_and_section_limit(self):
         await self.dense_reading_fixture()
         await self.toggle_view_options()

@@ -1,9 +1,8 @@
 """Regresiones del sistema Editorial Mineral aprobado para Noticias del Momento."""
-from pathlib import Path
 import re
 import unittest
 
-from fetch_noticias import TEMPLATE_PATH
+from editorial_style import home_template_with_styles
 
 
 def palette(css, dark=False):
@@ -26,7 +25,7 @@ def contrast(a, b):
 class EditorialMineralTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.page = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.page = home_template_with_styles()
         cls.css = cls.page.split("<style>", 1)[1].split("</style>", 1)[0]
         cls.light, cls.dark = palette(cls.css), palette(cls.css, dark=True)
 

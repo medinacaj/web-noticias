@@ -1,14 +1,14 @@
 """Mantener sombras de tarjetas con elevación suave sin alterar geometría."""
-from pathlib import Path
 import re
 import unittest
-from fetch_noticias import TEMPLATE_PATH
+
+from editorial_style import home_template_with_styles
 
 
 class CardShadowTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.css = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.css = home_template_with_styles()
 
     def test_restrained_shadows_have_no_inset_or_heavy_layers(self):
         for token in ("--card-shadow", "--card-shadow-hover"):

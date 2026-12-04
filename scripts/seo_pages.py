@@ -6,6 +6,8 @@ import html
 import json
 from xml.sax.saxutils import escape as xml_escape
 
+from scripts.editorial_pages import page_assets, reading_header
+
 
 def render_about_page(site_url):
     """Página pública atemporal que explica el servicio y sus limitaciones."""
@@ -56,47 +58,16 @@ def render_about_page(site_url):
 <meta name="twitter:title" content="Sobre Noticias del Momento">
 <meta name="twitter:description" content="Cómo funciona el agregador y cómo se atribuyen las noticias a sus fuentes.">
 <meta name="twitter:image" content="{esc(base)}/og-image.png">
-<meta name="theme-color" content="#100F12">
-<link rel="icon" href="{esc(base)}/favicon.svg?v=editorial" type="image/svg+xml">
+{page_assets()}
 <link rel="apple-touch-icon" href="{esc(base)}/apple-touch-icon.png?v=editorial">
 <script type="application/ld+json">{jsonld}</script>
-<style>
-:root{{color-scheme:light}}
-*,*::before,*::after{{box-sizing:border-box}}
-body{{margin:0;background:#F3F1F8;color:#100F12;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}}
-a{{color:#4A3E8A;text-underline-offset:3px}}
-a:focus-visible{{outline:3px solid #C04C3E;outline-offset:4px}}
-header{{background:#FBFAFF;color:#100F12}}
-.wrap{{max-width:900px;margin:0 auto;padding:0 28px}}
-header .wrap{{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:17px;padding-bottom:17px;flex-wrap:wrap}}
-header p{{margin:0;font:700 18px/1.3 Inter,system-ui,sans-serif}}
-header a{{color:#4A3E8A;font-size:14px}}
-main{{max-width:900px;margin:0 auto;padding:50px 28px 56px}}
-.eyebrow{{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#65646E}}
-h1,h2{{font-family:Inter,system-ui,sans-serif;line-height:1.23;color:#100F12}}
-h1{{font-size:clamp(32px,5vw,46px);margin:9px 0 20px;letter-spacing:-.025em}}
-h2{{font-size:24px;margin:0 0 11px}}
-.intro{{max-width:720px;font-size:19px;line-height:1.55;color:#65646E;margin:0 0 36px}}
-section{{padding:23px 0;border-top:1px solid #DDD7E9;max-width:760px}}
-section p{{margin:0;color:#65646E}}
-.source-group{{margin-top:16px;padding:10px 0;border-top:1px solid #DDD7E9}}
-.source-group summary{{cursor:pointer;font-weight:600}}
-.source-group ul{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;list-style:none;margin:16px 0 0;padding:0}}
-.source-group li{{min-width:0;overflow-wrap:anywhere}}
-.source-group li span{{display:block;font-size:12px;color:#65646E}}
-@media(max-width:600px){{.source-group ul{{grid-template-columns:minmax(0,1fr)}}}}
-footer{{background:#100F12;color:#D0CCD9;padding:25px 0;font-size:13px}}
-footer a{{color:#FBFAFF}}
-footer .wrap{{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}}
-@media(max-width:600px){{main{{padding:32px 18px 42px}}.wrap{{padding-left:18px;padding-right:18px}}.intro{{font-size:17px}}}}
-</style>
 </head>
 <body>
-<header><div class="wrap"><p>Noticias del Momento</p><a href="{esc(base)}/">Volver a la portada</a></div></header>
-<main id="contenido">
+{reading_header(base + "/")}
+<main id="contenido" class="reading-wrap reading-document">
 <p class="eyebrow">Información del portal</p>
 <h1>Sobre Noticias del Momento</h1>
-<p class="intro">Reunimos titulares de actualidad de Chile y del mundo para facilitar su consulta y el acceso a los medios que publicaron cada noticia.</p>
+<p class="reading-intro">Reunimos titulares de actualidad de Chile y del mundo para facilitar su consulta y el acceso a los medios que publicaron cada noticia.</p>
 <section aria-labelledby="origen"><h2 id="origen">Origen de las noticias</h2>
 <p>El sitio consulta fuentes RSS de Google Noticias y algunos medios. Cuando está configurado, también utiliza GNews. Los titulares, fechas y enlaces proceden de esas fuentes: no son artículos escritos por este portal.</p></section>
 <section aria-labelledby="seleccion"><h2 id="seleccion">Selección y actualizaciones</h2>
@@ -111,7 +82,7 @@ footer .wrap{{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <p>Puedes cambiar la presentación y marcar noticias como favoritas en este navegador. Para señalar incorporaciones desde tu visita anterior, se recuerda localmente la fecha de la última edición visitada. No se guarda un historial de noticias abiertas ni se envía ese dato a un servidor. La posición, la búsqueda y las secciones desplegadas se conservan en la entrada de navegación de la pestaña para facilitar el botón Atrás, sin enviar ese estado al servidor. La página también ofrece una <a href="{esc(base)}/boletin-diario.html">vista previa del boletín diario</a>, pero la suscripción por correo solo estará disponible cuando se conecte un proveedor de envíos y bajas.</p></section>
 {directory}
 </main>
-<footer><div class="wrap"><span>Noticias del Momento · Agregador informativo</span><a href="{esc(base)}/">Portada</a></div></footer>
+<footer class="reading-footer"><div class="reading-wrap"><p>Noticias del Momento · Agregador informativo</p><a href="{esc(base)}/">Portada</a></div></footer>
 </body></html>"""
 
 

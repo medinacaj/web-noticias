@@ -159,22 +159,16 @@ def _section(identifier,title,description,items,labels,*,numbered=False):
 
 
 def _page(title,description,body,base,canonical_url):
-    return (f'<!doctype html><html lang="es" data-theme="light"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<meta name="robots" content="noindex,follow">'
+    from scripts.editorial_pages import page_assets, reading_header
+
+    assets = base + '/'
+    return ('<!doctype html><html lang="es-CL"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{esc(title)} · Noticias del Momento</title><meta name="description" content="{esc(description)}">'
-            '<script>(function(){try{var r=document.documentElement,t=localStorage.getItem("noticias:theme:v1"),s=localStorage.getItem("noticias:text-size:v1");'
-            'r.dataset.theme=t==="dark"||(t==="system"&&window.matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light";'
-            'r.dataset.textSize=["small","normal","large"].indexOf(s)>=0?s:"normal";}catch(e){}}());</script>'
-            f'<link rel="canonical" href="{esc(canonical_url)}"><link rel="icon" href="{esc(base)}/favicon.svg">'
-            f'<link rel="stylesheet" href="{esc(base)}/reading-pages.css">'
-            f'<script src="{esc(base)}/reading-pages.js" defer></script></head><body>'
-            '<a class="skip-link" href="#contenido">Saltar al contenido</a>'
-            '<header class="reading-header"><div class="reading-wrap reading-header-inner">'
-            f'<a class="reading-brand" href="{esc(base)}/"><img src="{esc(base)}/logo-simbolo.svg?v=editorial" width="32" height="32" alt="">Noticias del Momento</a>'
-            '<div class="reading-controls"><label for="reading-size">Texto<select id="reading-size"><option value="small">Pequeño</option><option value="normal" selected>Normal</option><option value="large">Grande</option></select></label>'
-            '<button id="reading-theme" type="button" aria-label="Cambiar al modo oscuro">◐</button></div></div></header>'
-            f'<main class="reading-wrap" id="contenido"><nav class="breadcrumb" aria-label="Ruta de navegación"><a href="{esc(base)}/">Portada</a><span aria-hidden="true">/</span><a href="{esc(base)}/hoy.html">Hoy</a></nav>'
+            '<meta name="robots" content="noindex,follow">'
+            f'<link rel="canonical" href="{esc(canonical_url)}">'
+            + page_assets(assets) + '</head><body>' + reading_header(base + '/', assets)
+            + f'<main class="reading-wrap" id="contenido"><nav class="breadcrumb" aria-label="Ruta de navegación"><a href="{esc(base)}/">Portada</a><span aria-hidden="true">/</span><a href="{esc(base)}/hoy.html">Hoy</a></nav>'
             +body+f'</main><footer class="reading-footer"><div class="reading-wrap"><p>Titulares y referencias con enlaces a los medios originales. Las fechas corresponden a su publicación, en hora de Santiago.</p>'
             f'<a href="{esc(base)}/">Volver a la portada</a>'
             '<a class="designer-signature" href="https://www.linkedin.com/in/medinacaj/" target="_blank" rel="noopener noreferrer"><span>Diseñado por</span> <strong>@medinacaj</strong> ✦ ↗</a></div></footer></body></html>')

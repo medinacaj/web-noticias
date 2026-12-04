@@ -1140,34 +1140,6 @@ def build_jsonld(sel, now):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
-PAGE_404 = """<!DOCTYPE html>
-<html lang="es-CL">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página no encontrada · Noticias del Momento</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="%%HOME%%favicon.svg?v=editorial" type="image/svg+xml">
-<style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
-    background:#FBFAF7;color:#07192E;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-  h1{font-family:Georgia,serif;font-size:34px;margin:0 0 10px;text-transform:uppercase}
-  p{color:#6D7480}
-  a{color:#C8102E;font-weight:600}
-  @media (prefers-color-scheme:dark){body{background:#0B1420;color:#E9EDF2}p{color:#9BA5B1}a{color:#FF5C70}}
-</style>
-</head>
-<body>
-<main>
-  <h1>Página no encontrada</h1>
-  <p>La dirección que buscas no existe o fue movida.</p>
-  <p><a href="%%HOME%%">Volver a Noticias del Momento</a></p>
-</main>
-</body>
-</html>
-"""
-
-
 def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
                signals_archive=None, signals_started="", agenda=None, satire_items=None, release_guides=None,
                premiere_items=None, premiere_news=None, agenda_quality=None):
@@ -1238,6 +1210,8 @@ def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
     from scripts.seo_pages import render_about_page, render_sitemap
     newsletter_html = render_newsletter(
         stories, now, SITE_URL, configuration=newsletter)
+    from scripts.editorial_pages import render_not_found
+
     about_html = render_about_page(SITE_URL)
     os.makedirs(out_dir, exist_ok=True)
     if os.path.isdir(STATIC_DIR):
@@ -1248,7 +1222,7 @@ def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
         "edition.json": json.dumps({"updated": to_iso(now)}, ensure_ascii=False),
         "sobre-el-portal.html": about_html,
         "boletin-diario.html": newsletter_html,
-        "404.html": PAGE_404.replace("%%HOME%%", esc(SITE_URL + "/")),
+        "404.html": render_not_found(SITE_URL),
         "robots.txt": f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n",
         "sitemap.xml": render_sitemap(SITE_URL, to_iso(now)),
     }

@@ -1,14 +1,15 @@
 """Pruebas de regresión de experiencia de lectura editorial."""
 import unittest
-from pathlib import Path
 from datetime import datetime, timezone
-from fetch_noticias import TEMPLATE_PATH, figure_html, render_top, meta_html
+from fetch_noticias import figure_html, render_top, meta_html
+
+from editorial_style import home_template_with_styles
 
 
 class ReadingExperienceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.html = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.html = home_template_with_styles()
 
     def test_density_is_accessible_and_persistent(self):
         for marker in ('<select id="density-switch">', '<option value="editorial">Tarjetas</option>',

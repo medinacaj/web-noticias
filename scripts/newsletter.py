@@ -73,6 +73,7 @@ def newsletter_stories(stories, now, limit=12):
 def render_newsletter(stories, now, site_url, subscribe_url="", unsubscribe_url="", *, configuration=None):
     """HTML público informativo (y base futura de email), no correo enviado."""
     from fetch_noticias import CATEGORY_LABELS, TZ_CHILE, story_time
+    from scripts.editorial_pages import page_assets, reading_header
     base_url = safe_external_url(site_url) or "https://medinacaj.github.io/web-noticias"
     # Las URLs de la firma antigua ya no autorizan el alta por sí solas.
     # Revalidar los campos evita confiar sólo en un enabled=True incompleto.
@@ -101,46 +102,43 @@ def render_newsletter(stories, now, site_url, subscribe_url="", unsubscribe_url=
             moment = story_time(item)
             day = moment.astimezone(TZ_CHILE).strftime("%d/%m/%Y") if moment else ""
             rows.append(
-                '<li style="padding:16px 0;border-bottom:1px solid #dbe1e8">'
-                f'<a href="{esc(item["link"])}" style="color:#122940;font-size:19px;font-weight:700;text-decoration:none">'
+                f'<li><a href="{esc(item["link"])}">'
                 f'{esc(item["title"])}</a>'
-                f'<p style="font-size:12px;color:#657386;margin:5px 0 0">{esc(sources)} · {esc(day)}</p></li>'
+                f'<p class="byline">{esc(sources)} · {esc(day)}</p></li>'
             )
         pieces.append(
-            f'<section aria-label="{esc(category)}"><h2 style="font-size:20px;color:#183147;border-bottom:2px solid #dbe1e8;padding-bottom:8px">'
-            f'{esc(category)}</h2><ul style="list-style:none;margin:0;padding:0">{"".join(rows)}</ul></section>'
+            f'<section aria-label="{esc(category)}"><h2>'
+            f'{esc(category)}</h2><ul class="editorial-list">{"".join(rows)}</ul></section>'
         )
     info = ("<p>No hay noticias suficientes de las últimas 24 horas para generar una edición."
             " Consulta la portada para ver las publicaciones disponibles.</p>" if not selected else "".join(pieces))
-    cta = (f'<a href="{esc(subscribe)}" style="display:inline-block;background:#182639;color:#fff;'
-           'padding:13px 20px;border-radius:6px;text-decoration:none;font-weight:700">'
+    cta = (f'<a href="{esc(subscribe)}" class="reading-button">'
            'Suscribirme al boletín</a>' if subscribe else
-           '<p role="status" style="color:#596677">Suscripciones próximamente. Todavía no se reciben direcciones de correo.</p>')
+           '<p role="status">Suscripciones próximamente. Todavía no se reciben direcciones de correo.</p>')
     footer = (f'<p><a href="{esc(unsubscribe)}">Gestionar o cancelar suscripción</a></p>'
               f'<p><a href="{esc(privacy)}">Privacidad y datos de suscripción</a></p>'
               if unsubscribe and subscribe else
               '<p>Cuando se active el servicio, cada correo incluirá un enlace para cancelar la suscripción.</p>')
-    date = now.astimezone(TZ_CHILE).strftime("%d/%m/%Y")
+    date = now.astimezone(TZ_CHILE).date()
     return f"""<!doctype html>
 <html lang="es-CL"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>Boletín diario · Noticias del Momento</title>
-<style>
-*{{box-sizing:border-box}}
-body{{margin:0;background:#eef2f6;color:#182639;font-family:Arial,Helvetica,sans-serif}}
-main{{max-width:730px;margin:28px auto;padding:30px;background:white;border-radius:9px}}
-a:focus-visible{{outline:3px solid #237bb0;outline-offset:3px}}
-@media(max-width:760px){{main{{margin:0;padding:22px 17px;border-radius:0}}}}
-</style></head>
-<body><main>
-<p style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#63758b">Boletín diario · {esc(date)}</p>
-<h1 style="font-size:32px;line-height:1.2;margin-bottom:8px">Noticias del Momento</h1>
-<p style="color:#63758b">Resumen editorial automatizado de las últimas 24 horas. Titulares y enlaces originales; sin reescrituras inventadas.</p>
-<div style="margin:22px 0">{cta}</div>
+{page_assets()}
+</head>
+<body>
+{reading_header(base_url + "/")}
+<main id="contenido" class="reading-wrap reading-document">
+<p class="eyebrow"><time datetime="{date.isoformat()}">{date:%d/%m/%Y}</time></p>
+<h1>Boletín diario</h1>
+<p class="reading-intro">Resumen editorial automatizado de las últimas 24 horas. Titulares y enlaces originales; sin reescrituras inventadas.</p>
+<div class="reading-callout">{cta}</div>
 {info}
-<footer style="margin-top:32px;border-top:1px solid #dbe1e8;padding-top:14px;font-size:13px;color:#63758b">
+</main>
+<footer class="reading-footer"><div class="reading-wrap reading-newsletter-footer">
 <p>Esta página es una vista previa pública y no representa un correo enviado.</p>
 <p><a href="{esc(base_url)}/">Volver a la portada</a></p>
 {footer}
-</footer></main></body></html>"""
+</div></footer>
+</body></html>"""

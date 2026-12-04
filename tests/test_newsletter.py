@@ -40,7 +40,7 @@ class NewsletterTests(unittest.TestCase):
         record = self.story(title='<script>alert("hello")</script>')
         page = render_newsletter([record], self.now, "https://example.org")
         self.assertIn("&lt;script&gt;", page)
-        self.assertNotIn("<script>", page)
+        self.assertNotIn('<script>alert("hello")</script>', page)
         self.assertIn("vista previa pública", page)
         self.assertIn("Suscripciones próximamente", page)
 

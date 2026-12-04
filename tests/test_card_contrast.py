@@ -1,8 +1,8 @@
 """Regresión de tema editorial contrastado y sombras de tarjetas."""
 import re
 import unittest
-from pathlib import Path
-from fetch_noticias import TEMPLATE_PATH
+
+from editorial_style import home_template_with_styles
 
 
 def luminance(hex_color):
@@ -19,7 +19,7 @@ def contrast(a, b):
 class ContrastThemeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.css = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.css = home_template_with_styles()
 
     @classmethod
     def palette(cls, dark=False):

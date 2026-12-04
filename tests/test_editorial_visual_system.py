@@ -1,13 +1,13 @@
 """Regresiones para pulido visual editorial y fallback fotográfico auténtico."""
 import unittest
-from pathlib import Path
-from fetch_noticias import TEMPLATE_PATH
+
+from editorial_style import home_template_with_styles
 
 
 class EditorialVisualSystemTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.source = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.source = home_template_with_styles()
 
     def test_featured_photography_and_typography(self):
         for css in ("min-height:140px;max-height:190px",
