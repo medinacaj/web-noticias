@@ -1522,33 +1522,59 @@
 
   // Marcar la sección visible sin mover la navegación; Portada al volver al inicio.
   (function () {
-    if (!("IntersectionObserver" in window)) return;
     var links = d.querySelectorAll(".site-nav a[href^='#']");
     var sections = d.querySelectorAll("main section.section[id], main [data-nav-topic]");
     if (!links.length || !sections.length) return;
+    var navIds = new Set(Array.from(links, function (link) { return link.hash.slice(1); }));
+    var root = d.documentElement, pending = false;
+    var sectionStart = d.querySelector("main section.section[id]") || sections[0];
+    function navId(section) {
+      return section.dataset.navSection ? "cat-" + section.dataset.navSection : section.id;
+    }
     function update() {
-      var current = null, best = Number.POSITIVE_INFINITY;
-      sections.forEach(function (section) {
-        if (!section.getClientRects().length) return;
-        var y = section.getBoundingClientRect().top;
-        if (y <= 160 && Math.abs(y) < best) { current = section.dataset.navSection ? "cat-" + section.dataset.navSection : section.id; best = Math.abs(y); }
-      });
-      // Las últimas secciones no alcanzan a subir hasta la cabecera: al final de la página
-      // manda la sección elegida en el menú si está a la vista.
-      var target = location.hash && d.getElementById(location.hash.slice(1));
-      if (target && innerHeight + scrollY >= d.documentElement.scrollHeight - 4
-          && target.getBoundingClientRect().top < innerHeight) current = target.dataset.navSection ? "cat-" + target.dataset.navSection : target.id;
-      if (!current) current = "portada";
+      pending = false;
+      var current = "portada", nearest = -Infinity;
+      if (scrollY > 2) {
+        // La línea de lectura es el punto real donde aterriza un enlace. El
+        // encabezado anterior puede estar más cerca de y=0 pero ya quedó atrás.
+        var landing = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+        var marker = landing + (parseFloat(getComputedStyle(sectionStart).scrollMarginTop) || 0) + 4;
+        sections.forEach(function (section) {
+          var id = navId(section);
+          if (!navIds.has(id) || !section.getClientRects().length) return;
+          var y = section.getBoundingClientRect().top;
+          if (y <= marker && y >= nearest) { current = id; nearest = y; }
+        });
+        // Al pie, un ancla válida puede quedar visible sin llegar a la línea.
+        var target = location.hash && d.getElementById(location.hash.slice(1));
+        if (target && target.getClientRects().length && navIds.has(navId(target))
+            && innerHeight + scrollY >= root.scrollHeight - 4) {
+          var rect = target.getBoundingClientRect();
+          if (rect.top > marker && rect.top < innerHeight) current = navId(target);
+        }
+      }
       links.forEach(function (link) {
-        var active = link.getAttribute("href") === "#" + current;
+        var active = link.hash === "#" + current;
         link.classList.toggle("is-current", active);
         if (active) link.setAttribute("aria-current", "location");
         else link.removeAttribute("aria-current");
       });
     }
-    var observer = new IntersectionObserver(update, {rootMargin:"-100px 0px -70% 0px", threshold:0});
-    sections.forEach(function (section) { observer.observe(section); });
-    window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+    function schedule() {
+      if (pending) return;
+      pending = true;
+      window.requestAnimationFrame(update);
+    }
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(schedule, {rootMargin:"-100px 0px -70% 0px", threshold:0});
+      sections.forEach(function (section) { observer.observe(section); });
+    }
+    window.addEventListener("scroll", schedule, {passive:true});
+    window.addEventListener("resize", schedule);
+    window.addEventListener("hashchange", schedule);
+    window.addEventListener("pageshow", schedule);
+    d.querySelector("main").addEventListener("news-layout-change", schedule);
+    schedule();
   })();
 
   // Un acceso a un tema agrupado puede apuntar a una noticia en Ver más.
