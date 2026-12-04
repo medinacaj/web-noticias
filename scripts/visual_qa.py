@@ -407,11 +407,39 @@ async def check_back_to_top_clear(page, width):
     await page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
 
 
+async def check_keyboard_page_shortcuts(page, width):
+    await page.keyboard.press("Tab")
+    assert await page.evaluate("document.activeElement.matches('.skip-link')"), f"Saltar debe ser el primer control a {width}px"
+    await page.keyboard.press("Enter")
+    assert await page.evaluate("document.activeElement.id === 'contenido'"), f"Saltar no transfiere foco a contenido a {width}px"
+    await page.evaluate("history.replaceState(history.state, '', location.href.split('#')[0])")
+    floating = page.locator("#back-to-top")
+    for y in (930, 990, 1050, 1110, 1170, 1230, 1290):
+        await page.evaluate("(y) => scrollTo({top:y,behavior:'instant'})", y)
+        await page.evaluate("() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))")
+        if await floating.is_visible():
+            break
+    assert await floating.is_visible(), f"No se pudo probar el botón Portada a {width}px"
+    await page.emulate_media(reduced_motion="reduce")
+    await floating.press("Enter")
+    await page.wait_for_function("scrollY === 0 && document.getElementById('back-to-top').hidden")
+    assert await page.evaluate("document.activeElement.matches('.site-header .brand-link')"), f"Portada pierde foco a {width}px"
+    await page.emulate_media(reduced_motion="no-preference")
+
+
 async def check(html, output):
     output.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as pw:
         browser = await pw.chromium.launch()
         for width in WIDTHS:
+            # Los atajos desplazan la página y disparan el render diferido.
+            # Probarlos en otro contexto para no contaminar mediciones de portada.
+            shortcuts = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
+            try:
+                await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
+                await check_keyboard_page_shortcuts(shortcuts, width)
+            finally:
+                await shortcuts.close()
             page = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
