@@ -2,10 +2,16 @@
 import shutil
 import subprocess
 import unittest
+from pathlib import Path
+
+from scripts.check_news_site import MAX_AGE_HOURS
 
 
 @unittest.skipUnless(shutil.which("node"), "Node no disponible")
 class EditionClockTests(unittest.TestCase):
+    def test_freshness_threshold_matches_monitor(self):
+        self.assertIn(f'data-stale-hours="{MAX_AGE_HOURS}"', Path("template.html").read_text(encoding="utf-8"))
+
     def test_minute_boundary_and_background_pause(self):
         script = r"""
 const assert = require("node:assert/strict");
@@ -31,10 +37,11 @@ function element() {
   };
 }
 const ids = ["updated-at", "site-clock", "refresh-progress", "refresh-fill",
-             "refresh-now", "refresh-status", "refresh-help"];
+             "refresh-now", "refresh-status", "refresh-help", "edition-freshness"];
 const elements = Object.fromEntries(ids.map(id => [id, element()]));
 elements["updated-at"].dateTime = "2026-11-01T12:30:00Z";
 elements["refresh-progress"].dataset.refreshMinute = "7";
+elements["edition-freshness"].dataset.staleHours = "13";
 const document = {
   hidden: false, activeElement: null,
   getElementById(id) { return elements[id] || null; },
@@ -70,7 +77,21 @@ document.hidden = false;
 listeners.get("visibilitychange")();
 assert.equal(timers.size, 1, "se recupera inmediatamente al volver");
 assert.equal(elements["site-clock"].dateTime, new Date(clock).toISOString());
-console.log("Reloj editorial: minuto, visibilidad y programación OK");
+const threshold = Date.parse(elements["updated-at"].dateTime) + 13 * 3600000;
+for (const [when, hidden, status] of [
+    [threshold - 1, true, ""],
+    [threshold, true, ""],
+    [threshold + 1, false, "Edición disponible desde hace más de 13 horas."],
+    [Date.parse(elements["updated-at"].dateTime) - 3600001, false, "No se pudo confirmar la fecha de esta edición."],
+    [threshold - 1, true, ""],
+]) {
+  clock = when;
+  listeners.get("visibilitychange")();
+  assert.equal(elements["edition-freshness"].hidden, hidden);
+  assert.equal(elements["edition-freshness"].textContent, status);
+  assert.equal(timers.size, 1);
+}
+console.log("Reloj editorial: minuto, visibilidad, cadencia y estado OK");
 """
         result = subprocess.run(
             ["node", "-e", script], text=True, capture_output=True,
