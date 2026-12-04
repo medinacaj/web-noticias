@@ -6,8 +6,11 @@
   var progress = d.getElementById("refresh-progress"), fill = d.getElementById("refresh-fill");
   var button = d.getElementById("refresh-now"), notice = d.getElementById("refresh-status");
   var help = d.getElementById("refresh-help");
+  var freshness = d.getElementById("edition-freshness");
   if (!edition || !clock || !progress || !fill || !button || !notice || !help) return;
   var published = Date.parse(edition.dateTime);
+  var hourMs = 3600000;
+  var staleHours = Number(freshness?.dataset.staleHours);
   var minute = Number(progress.dataset.refreshMinute);
   if (!Number.isInteger(minute) || minute < 0 || minute > 59) minute = 7;
   var scheduled = new Date(published);
@@ -46,11 +49,20 @@
     clock.dateTime = now.toISOString();
     clock.setAttribute("aria-label", "Hora local: " + clock.textContent + " (" + zone + ")");
     clock.title = "Hora del dispositivo: " + zone;
+    var ageHours = (now.getTime() - published) / hourMs;
+    var late = Number.isFinite(staleHours) && staleHours > 0 && ageHours > staleHours;
+    var invalid = !Number.isFinite(ageHours) || ageHours < -1;
+    var status = invalid ? "No se pudo confirmar la fecha de esta edición."
+      : late ? "Edición disponible desde hace más de " + staleHours + " horas." : "";
+    if (freshness && freshness.textContent !== status) freshness.textContent = status;
+    if (freshness) freshness.hidden = status === "";
     var remaining = deadline - now.getTime(), message, percent = 0;
-    if (!Number.isFinite(deadline)) {
+    if (late) {
+      message = status + " La próxima publicación no tiene hora confirmada. Puedes comprobar si hay una edición más reciente.";
+    } else if (invalid || !Number.isFinite(deadline)) {
       message = "Horario de actualización no disponible. Puedes comprobar si hay noticias nuevas.";
     } else {
-      percent = Math.max(0, Math.min(100, remaining / 3600000 * 100));
+      percent = Math.max(0, Math.min(100, remaining / hourMs * 100));
       message = remaining > 0
         ? "Próxima actualización prevista en " + Math.ceil(remaining / 60000) + " min. La publicación puede demorarse."
         : "Actualización prevista pendiente de publicación. Puedes comprobar si hay noticias nuevas.";
