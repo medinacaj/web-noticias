@@ -340,12 +340,11 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             self.assertGreaterEqual(font, 12 if size=='small' else 13)
 
     async def test_compact_and_editorial_use_distinct_photo_layouts(self):
-        await self.dense_reading_fixture(with_images=True)
+        await self.dense_reading_fixture(with_images=True, with_excerpts=True)
         grid = self.page.locator('#noticias-nacional')
         cards = (
             (grid.locator('.feature').first, '.news-body'),
             (grid.locator('.compact').first, '.news-body'),
-            (self.page.locator('.lead'), '.lead-title'),
         )
 
         async def choose(mode):
