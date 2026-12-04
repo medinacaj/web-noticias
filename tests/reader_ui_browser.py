@@ -336,6 +336,45 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             font = await self.page.locator('.section-grid .meta').first.evaluate('e=>parseFloat(getComputedStyle(e).fontSize)')
             self.assertGreaterEqual(font, 12 if size=='small' else 13)
 
+    async def test_compact_and_editorial_use_distinct_photo_layouts(self):
+        await self.dense_reading_fixture(with_images=True)
+        grid = self.page.locator('#noticias-nacional')
+        cards = (
+            (grid.locator('.feature').first, '.news-body'),
+            (grid.locator('.compact').first, '.news-body'),
+            (self.page.locator('.lead'), '.lead-title'),
+        )
+
+        async def choose(mode):
+            await self.toggle_view_options()
+            await self.page.locator('#density-switch').select_option(mode)
+            await self.page.keyboard.press('Escape')
+
+        for width in (320, 390, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 900})
+            await choose('compact')
+            for card, content in cards:
+                media = await card.locator('.media').bounding_box()
+                title = await card.locator(content).bounding_box()
+                self.assertLessEqual(media['x'] + media['width'], title['x'], width)
+            await choose('editorial')
+            for card, content in cards:
+                media = await card.locator('.media').bounding_box()
+                title = await card.locator(content).bounding_box()
+                self.assertLessEqual(media['y'] + media['height'], title['y'], width)
+                self.assertAlmostEqual(media['width'], title['width'], delta=1, msg=width)
+                self.assertTrue(await card.locator('.card-footer .save-story').is_visible())
+            self.assertFalse(await self.page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'))
+        await self.page.reload()
+        self.assertEqual(await self.page.locator('#density-switch').input_value(), 'editorial')
+        feature = grid.locator('.feature').first
+        await feature.locator('.media img').dispatch_event('error')
+        fallback = await feature.locator('.media--source').bounding_box()
+        card = await feature.bounding_box()
+        self.assertLess(fallback['width'], card['width'] / 2)
+        await choose('headlines')
+        self.assertFalse(await grid.locator('.feature .media').first.is_visible())
+
     async def test_columns_adapt_to_width_and_last_row_uses_the_space(self):
         await self.dense_reading_fixture()
         for width,columns in ((2560,4),(1920,3),(1440,2),(390,1)):
