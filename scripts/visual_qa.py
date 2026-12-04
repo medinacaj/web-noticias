@@ -177,6 +177,19 @@ async def check_compact_navigation(page, width, no_overflow):
         await edge.click()
         assert not await nav.is_visible()
         assert not await page.locator("#nav-backdrop").is_visible()
+        await page.locator("#menu-toggle").press("Enter")
+        category = nav.locator('a[href^="#cat-"]').first
+        href = await category.get_attribute("href")
+        await category.press("Enter")
+        await page.wait_for_function("""href => {
+          const target = document.getElementById(href.slice(1));
+          const heading = target?.matches('h1,h2,h3') ? target : target?.querySelector('h1,h2,h3');
+          return location.hash === href && document.activeElement === (heading || target);
+        }""", arg=href)
+        assert not await nav.is_visible()
+        assert not await page.locator("#nav-backdrop").is_visible()
+        assert await page.locator("#menu-toggle").get_attribute("aria-expanded") == "false"
+        await page.evaluate("history.replaceState(history.state,'',location.href.split('#')[0]); scrollTo({top:0,behavior:'instant'})")
     await check_shared_alignment(page, width)
     await no_overflow("chevrón lateral")
 
