@@ -11,7 +11,7 @@ class TopViewOptionsTests(unittest.TestCase):
 
     def test_controls_stay_in_top_bar_not_main(self):
         nav = self.page.split('<div class="sticky-bar">', 1)[1].split('<div class="search-panel"', 1)[0]
-        main = self.page.split('<main id="contenido" class="container">', 1)[1].split('%%TOP%%', 1)[0]
+        main = self.page.split('<main id="contenido"', 1)[1].split('>', 1)[1].split('%%TOP%%', 1)[0]
         self.assertIn('id="view-options-toggle"', nav)
         self.assertIn('id="view-options-panel" hidden', nav)
         self.assertIn('id="text-size"', nav)
