@@ -18,12 +18,24 @@ class PulseFrontLayoutTests(unittest.TestCase):
         self.assertIn('class="top-grid pulse-front"', rendered)
         self.assertIn('aria-labelledby="front-destacadas"', rendered)
         self.assertIn('class="rail-list pulse-desk-grid"', rendered)
+        panel, followup = rendered.split('<ol class="rail-list pulse-followup"')
+        self.assertIn('>Al momento<', panel)
+        self.assertIn('href="https://medio.example/nota-2"', panel)
+        self.assertIn('href="https://medio.example/nota-3"', panel)
+        self.assertIn('href="https://medio.example/nota-1"', followup)
         self.assertEqual(rendered.count('class="rail-item"'), 3)
         self.assertEqual(rendered.count('id="visit-updates"'), 1)
         primary = re.search(r'<h2 class="lead-title".*?</h2>', rendered).group()
         self.assertIn('href="https://medio.example/nota-0"', primary)
         for i in (1, 2, 3):
             self.assertEqual(rendered.count(f'href="https://medio.example/nota-{i}"'), 1)
+
+    def test_single_secondary_goes_in_the_panel(self):
+        rendered = render_top({"lead":self.story(0), "secondary":[self.story(1)]},
+                              datetime(2026, 12, 4, 15, tzinfo=timezone.utc))
+        self.assertIn('class="pulse-panel"', rendered)
+        self.assertNotIn('pulse-followup', rendered)
+        self.assertEqual(rendered.count('href="https://medio.example/nota-1"'), 1)
 
     def test_single_story_needs_no_empty_desk(self):
         rendered = render_top({"lead":self.story(0), "secondary":[]},
