@@ -575,10 +575,15 @@ def merge(stories, items, now, window_hours=WINDOW_HOURS):
             for source in incoming_sources:
                 if source and source not in match["sources"]:
                     match["sources"].append(source)
+            linked_key = canonical_key(match["link"])
             if ((is_google_link(match["link"]) and not is_google_link(link))
                     or (match["link"].startswith("http://") and link.startswith("https://"))):
+                if linked_key != article_key:
+                    match["summary"] = ""
                 match["link"] = link  # preferir el enlace directo y HTTPS al mismo artículo
-            if not match.get("summary") and item.get("summary"):
+                linked_key = article_key
+            # Un titular parecido no basta para atribuir su extracto al enlace de la ficha.
+            if linked_key == article_key and not match.get("summary") and item.get("summary"):
                 match["summary"] = item["summary"]
             if (not source_domain(match.get("source_url"), match.get("link"))
                     and source_domain(item.get("source_url"), link)):
@@ -877,6 +882,15 @@ def dek_html(story):
         return ""
     source = sources[0].strip()
     if source.casefold() in {"", "fuente", "gnews", "google noticias", "google news"}:
+        return ""
+    from scripts.dedupe_history import canonical_key
+    try:
+        article_key = canonical_key(story.get("link", ""))
+        # El historial anterior puede agrupar enlaces distintos con el mismo nombre de medio.
+        if any(canonical_key(coverage["link"]) != article_key for coverage in story.get("coverages") or ()
+               if isinstance(coverage, dict) and coverage.get("link")):
+            return ""
+    except ValueError:
         return ""
     excerpt = clean_summary(story.get("title", ""), raw)
     if not excerpt:

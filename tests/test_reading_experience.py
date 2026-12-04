@@ -58,6 +58,7 @@ class ReadingExperienceTests(unittest.TestCase):
     def test_source_excerpt_is_bounded_and_respects_metadata_policy(self):
         story = {
             "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
             "sources": ["Medio & Región"],
             "summary": "<p>El grupo revisará los plazos y las propuestas.</p> " + "Más detalles. " * 25,
         }
@@ -74,11 +75,24 @@ class ReadingExperienceTests(unittest.TestCase):
     def test_excerpt_requires_an_identified_single_source(self):
         story = {
             "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
             "summary": "El grupo revisará los plazos y las propuestas.",
         }
         for sources in ([], ["Medio A", "Medio B"], ["Fuente"], ["GNews"]):
             with self.subTest(sources=sources):
                 self.assertEqual(dek_html({**story, "sources": sources}), "")
+
+    def test_excerpt_rejects_other_article_even_with_same_source_label(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
+            "sources": ["Medio"],
+            "summary": "El grupo revisará los plazos y las propuestas.",
+            "coverages": [{"source": "Medio", "link": "https://medio.example/nota?utm_source=rss"}],
+        }
+        self.assertIn("El grupo revisará", dek_html(story))
+        story["coverages"].append({"source": "Medio", "link": "https://otro.example/nota"})
+        self.assertEqual(dek_html(story), "")
 
     def test_colors_and_motion_remain_accessible(self):
         for marker in ('--paper:#E9E8E2', '--card-bg:#FFFFFF',
