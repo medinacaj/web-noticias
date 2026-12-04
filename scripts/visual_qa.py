@@ -156,21 +156,41 @@ async def check_shared_alignment(page, width):
           const rect=layoutBox(el);let row=rows.find(r=>Math.abs(r[0].y-rect.y)<2);
           if(!row){row=[];rows.push(row);}row.push(rect);
         });
-        if (container.classList.contains('pulse-desk-grid') && getComputedStyle(container).display === 'grid'){
-          const all=rows.flat(), leading=all[0], side=all.slice(1);
-          if (!leading) return true;
-          // The first story occupies the left column; the headlines use one
-          // shared right edge. A deliberate open area beneath the feature is
-          // not a stray card or horizontal overflow.
-          return Math.abs(leading.left-bounds.left)<=1 && side.every(rect=>
-            rect.left>=leading.right-1 && Math.abs(rect.right-bounds.right)<=1 &&
-            Math.abs(rect.left-side[0].left)<=1);
-        }
         return rows.every(row=>Math.abs(row[0].left-bounds.left)<=1 &&
           Math.abs(row[row.length-1].right-bounds.right)<=1);
       });
     }""")
     assert aligned_cards, f"Bordes de filas de Destacadas o secciones desalineados a {width}px"
+
+
+async def check_pulse_panel(page, width):
+    boxes = await page.evaluate("""() => {
+      const lead=document.querySelector('.pulse-front .lead');
+      const panel=document.querySelector('.pulse-panel');
+      if (!lead || !panel) return null;
+      const followup=document.querySelector('.pulse-followup');
+      const r=el=>el.getBoundingClientRect();
+      const L=r(lead), P=r(panel);
+      const F=followup?.getClientRects().length ? r(followup) : null;
+      const title=r(lead.querySelector('h2'));
+      const image=lead.querySelector('.media:not(.media--source)');
+      const coloredItems=[...panel.querySelectorAll('.rail-list > li')].filter(
+        el=>getComputedStyle(el).backgroundColor!=='rgba(0, 0, 0, 0)').length;
+      return {hasImage:!!image?.getClientRects().length, overlap:L.bottom-P.top,
+        panelFits:P.right<=L.right+1 && P.left>=L.left-1,
+        titleFits:title.right<=P.left+1 || title.bottom<=P.top+1,
+        followupFits:!F || (F.top>=L.bottom-1 &&
+          (F.right<=P.left+1 || F.top>=P.bottom-1)),
+        coloredItems, name:panel.querySelector('h2 span').textContent};
+    }""")
+    if not boxes:
+        return
+    assert all(boxes[key] for key in ("panelFits", "titleFits", "followupFits")), (width, boxes)
+    assert boxes["coloredItems"] == 0 and boxes["name"] == "Al momento", (width, boxes)
+    if width >= 1100 and boxes["hasImage"]:
+        assert boxes["overlap"] >= 100, (width, boxes)
+    else:
+        assert boxes["overlap"] <= 0, (width, boxes)
 
 
 async def check_compact_navigation(page, width, no_overflow):
@@ -463,6 +483,7 @@ async def check(html, output):
                         .filter(el => el.right > innerWidth + 2).slice(0,10)""")
                     raise AssertionError(f"Desborde horizontal a {width}px en {stage}: {offenders}")
             await no_overflow("portada")
+            await check_pulse_panel(page, width)
             await check_browser_theme_color(page, width)
             await check_mobile_header_touch_targets(page, width)
             await check_card_shadows(page, width)
@@ -518,7 +539,7 @@ async def check(html, output):
             await page.locator("#density-switch").select_option("compact")
             assert await page.locator("#contenido").evaluate("el => el.classList.contains('is-compact')"), f"Vista compacta inactiva a {width}px"
             compact_gap = await page.locator(".section-grid").first.evaluate("el => getComputedStyle(el).gap")
-            rail_gap = await page.locator(".rail-list").evaluate("el => getComputedStyle(el).gap")
+            rail_gap = await page.locator(".pulse-followup").evaluate("el => getComputedStyle(el).gap")
             assert compact_gap == rail_gap, f"Separaciones distintas en Compacta a {width}px: {compact_gap} / {rail_gap}"
             await page.locator("#density-switch").select_option("headlines")
             assert await page.locator("#contenido").evaluate("(el) => el.classList.contains('is-headlines')"), f"Vista titulares inactiva a {width}px"
