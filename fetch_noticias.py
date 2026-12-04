@@ -502,6 +502,18 @@ def coverage_items(story):
     return result[:12]
 
 
+def summary_matches_article(story):
+    """Las coberturas legadas pueden compartir nombre aun con enlaces distintos."""
+    from scripts.dedupe_history import canonical_key
+    try:
+        article_key = canonical_key(story.get("link", ""))
+        return all(canonical_key(coverage["link"]) == article_key
+                   for coverage in story.get("coverages") or ()
+                   if isinstance(coverage, dict) and coverage.get("link"))
+    except ValueError:
+        return False
+
+
 def coverage_control(story, now=None):
     from scripts.related_news import display_coverages
     rows, has_related = display_coverages(story, coverage_items(story), now)
@@ -568,6 +580,8 @@ def merge(stories, items, now, window_hours=WINDOW_HOURS):
             else:
                 match.pop('related_coverages', None)
             merge_countries(match, item)
+            if match.get("summary") and not summary_matches_article(match):
+                match["summary"] = ""
             coverages = coverage_items(match)
             entry = coverage_entry(item)
             if entry and all(x["link"] != entry["link"] for x in coverages):
@@ -884,17 +898,8 @@ def dek_html(story):
     source = sources[0].strip()
     if source.casefold() in {"", "fuente", "gnews", "google noticias", "google news"}:
         return ""
-    from scripts.dedupe_history import canonical_key
-    try:
-        article_key = canonical_key(story.get("link", ""))
-        # El historial anterior puede agrupar enlaces distintos con el mismo nombre de medio.
-        if any(canonical_key(coverage["link"]) != article_key for coverage in story.get("coverages") or ()
-               if isinstance(coverage, dict) and coverage.get("link")):
-            return ""
-    except ValueError:
-        return ""
     excerpt = clean_summary(story.get("title", ""), raw)
-    if not excerpt:
+    if not excerpt or not summary_matches_article(story):
         return ""
     return (f'<p class="dek news-excerpt"><span class="excerpt-source">Extracto de {esc(source)}</span> '
             f'{esc(excerpt)}</p>')

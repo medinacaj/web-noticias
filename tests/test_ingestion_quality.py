@@ -89,6 +89,16 @@ class TemporalMergeTests(unittest.TestCase):
         news.merge(stories, [article("https://a.example/nota?utm_source=rss", summary="Contexto del original")], NOW)
         self.assertEqual(stories[0]["summary"], "Contexto del original")
 
+    def test_merge_clears_ambiguous_legacy_summary_before_collapsing_coverages(self):
+        stored = history_item(summary="Texto sin origen inequívoco")
+        stored["coverages"] = [news.coverage_entry(article(link)) for link in (
+            "https://a.example/nota", "https://b.example/nota",
+        )]
+        stories = [stored]
+        news.merge(stories, [article()], NOW)
+        self.assertEqual(stories[0]["summary"], "")
+        self.assertEqual(news.dek_html(stories[0]), "")
+
     def test_expired_history_cannot_absorb_a_recent_distinct_url(self):
         stories = [history_item(hours=25)]
         news.merge(stories, [article("https://b.example/nota")], NOW)
