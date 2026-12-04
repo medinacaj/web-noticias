@@ -50,3 +50,6 @@
 #contenido[data-text-size="small"] .section-head h2{
   font-size:clamp(19px,1.6vw,21px);
 }
+#contenido[data-text-size="small"] .lead .lead-title{
+  font-size:clamp(20px,1.8vw,24px);
+}
