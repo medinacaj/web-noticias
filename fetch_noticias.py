@@ -1007,7 +1007,7 @@ def render_coverage_radar(stories, topics=None):
             f'<summary class="radar-head"><h2 id="coverage-radar-title">Cobertura de varios medios</h2>'
             f'<span>{count} {unit} · 4 o más medios</span>'
             '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>'
-            f'<p>Abre un titular para ver la cobertura relacionada o leer la noticia original.</p>'
+            f'<p>Abre un titular para ver la cobertura relacionada o leer la noticia original. El número de medios no mide popularidad.</p>'
             f'<ul>{items}</ul></details>')
 
 
