@@ -962,10 +962,12 @@ def render_top(sel, now):
         for s in sel["secondary"]
     )
     if not items:
-        return f'<div class="top-grid top-grid--single">{lead_html}</div>'
-    return (f'<div class="top-grid"><p class="lead-heading" aria-hidden="true">En portada</p>{lead_html}<div class="top-aside">'
-            f'<h2 class="rail-title"><span>Destacadas</span><button type="button" '
-            f'id="visit-updates" class="visit-updates" hidden></button></h2><ol class="rail-list">{items}</ol></div></div>')
+        return f'<div class="top-grid top-grid--single pulse-front">{lead_html}</div>'
+    return (f'<div class="top-grid pulse-front"><p class="lead-heading" aria-hidden="true">En portada</p>{lead_html}'
+            f'<section class="top-aside pulse-desk" aria-labelledby="front-destacadas">'
+            f'<h2 id="front-destacadas" class="rail-title"><span>Destacadas</span><button type="button" '
+            f'id="visit-updates" class="visit-updates" hidden></button></h2>'
+            f'<ol class="rail-list pulse-desk-grid">{items}</ol></section></div>')
 
 
 def render_edition_count(sel):
