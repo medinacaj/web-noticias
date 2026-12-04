@@ -432,6 +432,14 @@ async def check(html, output):
     async with async_playwright() as pw:
         browser = await pw.chromium.launch()
         for width in WIDTHS:
+            # Los atajos desplazan la página y disparan el render diferido.
+            # Probarlos en otro contexto para no contaminar mediciones de portada.
+            shortcuts = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
+            try:
+                await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
+                await check_keyboard_page_shortcuts(shortcuts, width)
+            finally:
+                await shortcuts.close()
             page = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
@@ -444,7 +452,6 @@ async def check(html, output):
                                      right:Math.round(el.getBoundingClientRect().right)}))
                         .filter(el => el.right > innerWidth + 2).slice(0,10)""")
                     raise AssertionError(f"Desborde horizontal a {width}px en {stage}: {offenders}")
-            await check_keyboard_page_shortcuts(page, width)
             await no_overflow("portada")
             await check_browser_theme_color(page, width)
             await check_mobile_header_touch_targets(page, width)
