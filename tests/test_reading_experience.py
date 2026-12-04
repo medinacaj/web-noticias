@@ -1,14 +1,15 @@
 """Pruebas de regresión de experiencia de lectura editorial."""
 import unittest
-from pathlib import Path
 from datetime import datetime, timezone
-from fetch_noticias import TEMPLATE_PATH, figure_html, render_top, meta_html
+from fetch_noticias import dek_html, figure_html, render_top, meta_html
+
+from editorial_style import home_template_with_styles
 
 
 class ReadingExperienceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.html = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.html = home_template_with_styles()
 
     def test_density_is_accessible_and_persistent(self):
         for marker in ('<select id="density-switch">', '<option value="editorial">Tarjetas</option>',
@@ -53,6 +54,45 @@ class ReadingExperienceTests(unittest.TestCase):
         self.assertIn("lead--text", top)
         self.assertIn('class="media media--source"', top)
         self.assertIn('data-fresh="true"', meta_html(story, now))
+
+    def test_source_excerpt_is_bounded_and_respects_metadata_policy(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
+            "sources": ["Medio & Región"],
+            "summary": "<p>El grupo revisará los plazos y las propuestas.</p> " + "Más detalles. " * 25,
+        }
+        excerpt = dek_html(story)
+        self.assertIn("El grupo revisará los plazos y las propuestas.", excerpt)
+        self.assertNotIn("&lt;p&gt;", excerpt)
+        self.assertIn("Extracto de Medio &amp; Región", excerpt)
+        self.assertTrue(excerpt.endswith("…</p>"))
+        self.assertLessEqual(len(excerpt.split("</span> ", 1)[1].removesuffix("</p>")), 220)
+        self.assertEqual(dek_html({**story, "metadata_only": True}), "")
+        self.assertEqual(dek_html({**story, "summary": ""}), "")
+        self.assertEqual(dek_html({**story, "summary": story["title"]}), "")
+
+    def test_excerpt_requires_an_identified_single_source(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
+            "summary": "El grupo revisará los plazos y las propuestas.",
+        }
+        for sources in ([], ["Medio A", "Medio B"], ["Fuente"], ["GNews"]):
+            with self.subTest(sources=sources):
+                self.assertEqual(dek_html({**story, "sources": sources}), "")
+
+    def test_excerpt_rejects_other_article_even_with_same_source_label(self):
+        story = {
+            "title": "Gremio anuncia una nueva mesa de trabajo",
+            "link": "https://medio.example/nota",
+            "sources": ["Medio"],
+            "summary": "El grupo revisará los plazos y las propuestas.",
+            "coverages": [{"source": "Medio", "link": "https://medio.example/nota?utm_source=rss"}],
+        }
+        self.assertIn("El grupo revisará", dek_html(story))
+        story["coverages"].append({"source": "Medio", "link": "https://otro.example/nota"})
+        self.assertEqual(dek_html(story), "")
 
     def test_colors_and_motion_remain_accessible(self):
         for marker in ('--paper:#E9E8E2', '--card-bg:#FFFFFF',

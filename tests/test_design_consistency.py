@@ -49,9 +49,11 @@ PALETTE = {
 # Secciones que no son categorías de noticias pero tienen color propio aprobado.
 EXTRA_SECTIONS = {"agenda", "cine-streaming"}
 
+from editorial_style import home_template_with_styles
+
 
 def template_css():
-    page = (ROOT / "template.html").read_text(encoding="utf-8")
+    page = home_template_with_styles()
     return "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", page, re.S))
 
 

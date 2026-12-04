@@ -11,25 +11,14 @@ import html
 import json
 from zoneinfo import ZoneInfo
 
+from scripts.editorial_pages import page_assets, reading_header
+
 TZ_CHILE = ZoneInfo("America/Santiago")
 ARCHIVE_DAYS = 7
 DIR = "archivo"
 WEEKDAYS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
 MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
           "septiembre", "octubre", "noviembre", "diciembre")
-
-THEME_BOOT = """<script>
-(function () {
-  var root = document.documentElement, preference = "light";
-  root.classList.add("js");
-  try { preference = localStorage.getItem("noticias:theme:v1") || "light"; } catch (error) {}
-  if (["system", "light", "dark"].indexOf(preference) < 0) preference = "light";
-  root.dataset.themePreference = preference;
-  root.dataset.theme = preference === "system"
-    ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : preference;
-})();
-</script>"""
-
 
 esc = lambda value: html.escape(str(value), quote=True)
 
@@ -81,8 +70,7 @@ def _head(title, description, url, base):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{THEME_BOOT}
-<script src="../reader-ui.js" defer></script>
+{page_assets("../")}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="robots" content="noindex, follow">
@@ -97,51 +85,14 @@ def _head(title, description, url, base):
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{esc(base)}/og-image.png">
 <script type="application/ld+json">{structured}</script>
-<meta name="theme-color" content="#100F12">
-<link rel="icon" href="{esc(base)}/favicon.svg?v=editorial" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{esc(base)}/apple-touch-icon.png?v=editorial">
-<style>
-:root{{color-scheme:light;--paper:#F3F1F8;--card:#FFFFFF;--surface:#FBFAFF;--ink:#100F12;--muted:#65646E;--rule:#DDD7E9;--brand:#4A3E8A;--accent:#4A3E8A}}
-:root[data-theme="dark"]{{color-scheme:dark;--brand:#D9CFFA;--paper:#121116;--card:#383441;--surface:#1B1921;--ink:#FBFAFF;--muted:#D0CCD9;--rule:#6A607C;--accent:#D9CFFA}}
-*,*::before,*::after{{box-sizing:border-box}}
-body{{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}}
-a{{color:inherit;text-underline-offset:3px}}
-a:focus-visible,button:focus-visible{{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}}
-.wrap{{max-width:960px;margin:0 auto;padding:0 24px}}
-header{{background:var(--surface);border-bottom:1px solid var(--rule)}}
-header .wrap{{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}}
-.brand{{display:inline-flex;align-items:center;gap:10px;font:700 18px/1.2 Inter,system-ui,sans-serif;text-decoration:none}}
-.brand img{{width:32px;height:32px;flex:none}}
-.back{{font-size:13px;font-weight:600}}
-.header-actions{{display:flex;align-items:center;gap:12px;flex:none}}
-.theme-toggle{{display:none;align-items:center;justify-content:center;min-width:40px;min-height:40px;padding:6px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);font:22px/1 system-ui;cursor:pointer}}
-.js .theme-toggle{{display:inline-flex}}
-main{{padding:32px 0 56px}}
-.eyebrow{{font:700 11px/1.4 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}}
-h1{{font:700 clamp(28px,4.5vw,40px)/1.2 Inter,system-ui,sans-serif;margin:6px 0 8px}}
-.intro{{color:var(--muted);margin:0 0 20px;max-width:720px}}
-.days,.filters{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}}
-.days a,.filters button{{display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;cursor:pointer}}
-.days a[aria-current="page"],.filters button[aria-pressed="true"]{{border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}}
-.filters[hidden],.filter-results[hidden]{{display:none}}
-.filter-results{{margin:0 0 16px;color:var(--muted);font-size:13px}}
-section{{margin-top:28px}}
-h2{{font:700 22px/1.3 Inter,system-ui,sans-serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--rule)}}
-ol{{list-style:none;margin:0;padding:0;display:grid;gap:8px}}
-ol li{{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}}
-ol li a{{font:600 16px/1.4 Inter,system-ui,sans-serif;text-decoration-thickness:1px}}
-.meta{{display:block;margin-top:4px;color:var(--muted);font-size:12px}}
-.empty{{color:var(--muted)}}
-footer{{border-top:1px solid var(--rule);padding:20px 0;color:var(--muted);font-size:12px}}
-@media (max-width:600px){{.wrap{{padding:0 16px}}main{{padding-top:22px}}.brand{{font-size:14px}}.brand-tail{{display:block}}}}
-</style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="{esc(base)}/"><img src="../logo-simbolo.svg?v=editorial" width="32" height="32" alt=""><span>Noticias <span class="brand-tail">del Momento</span></span></a><div class="header-actions"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema"><span aria-hidden="true">◐</span></button><a class="back" href="{esc(base)}/" aria-label="Volver a la portada">Portada</a></div></div></header>
+{reading_header(base + "/", "../", theme_id="theme-toggle")}
 """
 
 
-FOOT = """<footer><div class="wrap">Titulares, medios y enlaces proceden de sus fuentes; cada titular abre la publicación original. Este archivo se conserva siete días.</div></footer>
+FOOT = """<footer class="reading-footer"><div class="reading-wrap"><p>Titulares, medios y enlaces proceden de sus fuentes; cada titular abre la publicación original. Este archivo se conserva siete días.</p><a href="../">Volver a la portada</a></div></footer>
 <script>
 (function () {
   var box = document.querySelector("[data-archive-filters]");
@@ -223,21 +174,21 @@ def render_day(day, items, days, base, categories, section_of):
                         f'<span class="meta">{esc(extra)}{esc(sources)} · <time datetime="{esc(local.isoformat())}">'
                         f'{local:%H:%M}</time></span></li>')
         blocks.append(f'<section data-section="{esc(key)}" aria-labelledby="s-{esc(key)}">'
-                      f'<h2 id="s-{esc(key)}">{esc(labels[key])}</h2><ol>{"".join(rows)}</ol></section>')
+                      f'<h2 id="s-{esc(key)}">{esc(labels[key])}</h2><ol class="editorial-list">{"".join(rows)}</ol></section>')
         buttons.append(f'<button type="button" data-section-filter="{esc(key)}" aria-pressed="false">{esc(labels[key])}</button>')
     count = sum(len(v) for v in sections.values())
     title = f"Titulares del {day_label(day)} | Noticias del Momento"
     url = f"{base}/{DIR}/{day.isoformat()}.html"
-    body = (f'<main id="contenido"><div class="wrap"><p class="eyebrow">Últimos 7 días</p>'
+    body = (f'<main id="contenido" class="reading-wrap reading-archive"><p class="eyebrow">Últimos 7 días</p>'
             f'<h1>{esc(day_label(day).capitalize())}</h1>'
-            f'<p class="intro">{count} {"titular registrado" if count == 1 else "titulares registrados"} ese día, '
+            f'<p class="reading-intro">{count} {"titular registrado" if count == 1 else "titulares registrados"} ese día, '
             f'en hora de Chile. Para lo más reciente, vuelve a la portada.</p>'
             f'{_day_nav(days, day)}'
             + (f'<div class="filters" data-archive-filters hidden role="group" aria-label="Filtrar por sección">{"".join(buttons)}</div>'
                 '<p class="filter-results" data-archive-results hidden role="status"></p>'
                if len(buttons) > 2 else "")
             + ("".join(blocks) if blocks else '<p class="empty">No hay titulares registrados para este día.</p>')
-            + '</div></main>')
+            + '</main>')
     description = f"Titulares de Chile y el mundo publicados el {day_label(day)}, con enlace a cada medio."
     return _head(title, description, url, base) + body + FOOT
 
@@ -246,11 +197,11 @@ def render_index(days, grouped, base):
     rows = "".join(
         f'<li><a href="{day.isoformat()}.html">{esc(day_label(day).capitalize())}</a>'
         f'<span class="meta">{len(grouped[day])} titulares</span></li>' for day in days)
-    body = ('<main id="contenido"><div class="wrap"><p class="eyebrow">Archivo</p><h1>Últimos 7 días</h1>'
-            '<p class="intro">La portada muestra las últimas 24 horas. Aquí puedes consultar los titulares '
+    body = ('<main id="contenido" class="reading-wrap reading-archive"><p class="eyebrow">Archivo</p><h1>Últimos 7 días</h1>'
+            '<p class="reading-intro">La portada muestra las últimas 24 horas. Aquí puedes consultar los titulares '
             'de los siete días anteriores, ordenados por sección.</p>'
-            + (f'<ol>{rows}</ol>' if rows else '<p class="empty">Todavía no hay días anteriores registrados.</p>')
-            + '</div></main>')
+            + (f'<ol class="editorial-list">{rows}</ol>' if rows else '<p class="empty">Todavía no hay días anteriores registrados.</p>')
+            + '</main>')
     return _head("Últimos 7 días | Noticias del Momento",
                  "Titulares de los siete días anteriores, por día y sección, con enlace a cada medio.",
                  f"{base}/{DIR}/", base) + body + FOOT

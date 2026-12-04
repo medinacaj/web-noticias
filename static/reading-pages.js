@@ -2,13 +2,16 @@
 (function () {
   'use strict';
   var root=document.documentElement, size=document.getElementById('reading-size');
-  var button=document.getElementById('reading-theme'), preference='light';
+  var button=document.querySelector('#reading-theme, #theme-toggle'), preference='light';
+  var themeColor=document.querySelector('meta[name="theme-color"]');
   function read(key,fallback){try{return localStorage.getItem(key)||fallback;}catch(e){return fallback;}}
   function save(key,value){try{localStorage.setItem(key,value);}catch(e){}}
   function theme(value){
     preference=['light','dark','system'].indexOf(value)>=0?value:'light';
     root.dataset.theme=preference==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):preference;
-    button.setAttribute('aria-label',root.dataset.theme==='dark'?'Cambiar al modo claro':'Cambiar al modo oscuro');
+    var dark=root.dataset.theme==='dark';
+    themeColor.content=dark?'#111315':'#E9E8E2';
+    button.setAttribute('aria-label',dark?'Cambiar al modo claro':'Cambiar al modo oscuro');
   }
   function text(value){size.value=['small','normal','large'].indexOf(value)>=0?value:'normal';root.dataset.textSize=size.value;}
   theme(read('noticias:theme:v1','light'));text(read('noticias:text-size:v1','normal'));

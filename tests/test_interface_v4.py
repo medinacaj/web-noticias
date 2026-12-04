@@ -1,13 +1,13 @@
 """Regresiones V4: búsqueda local, filtros, móvil y preferencias visuales."""
 import unittest
-from pathlib import Path
-from fetch_noticias import TEMPLATE_PATH
+
+from editorial_style import home_template_with_styles
 
 
 class InterfaceV4Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.page = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.page = home_template_with_styles()
 
     def test_local_search_has_real_filters_and_safe_highlights(self):
         for part in ('id="search-category"', 'id="search-source"',

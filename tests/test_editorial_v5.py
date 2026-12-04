@@ -3,11 +3,13 @@ import unittest
 from pathlib import Path
 from fetch_noticias import TEMPLATE_PATH, render_coverage_radar
 
+from editorial_style import home_template_with_styles
+
 
 class EditorialV5Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.page = Path(TEMPLATE_PATH).read_text(encoding="utf-8")
+        cls.page = home_template_with_styles()
 
     def test_options_are_in_a_single_collapsible_panel(self):
         for marker in ('id="view-options-panel" hidden', 'id="view-options-toggle"',

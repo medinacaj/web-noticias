@@ -78,6 +78,17 @@ class HistoryCapBalanceTests(unittest.TestCase):
 
 
 class TemporalMergeTests(unittest.TestCase):
+    def test_merge_only_fills_summary_from_the_linked_article(self):
+        stories = [history_item()]
+        news.merge(stories, [article("https://b.example/nota", summary="Contexto de otro artículo")], NOW)
+        self.assertEqual(len(stories), 1)
+        self.assertEqual(stories[0]["link"], "https://a.example/nota")
+        self.assertEqual(stories[0]["sources"], ["Medio A"])
+        self.assertEqual(stories[0]["summary"], "")
+
+        news.merge(stories, [article("https://a.example/nota?utm_source=rss", summary="Contexto del original")], NOW)
+        self.assertEqual(stories[0]["summary"], "Contexto del original")
+
     def test_expired_history_cannot_absorb_a_recent_distinct_url(self):
         stories = [history_item(hours=25)]
         news.merge(stories, [article("https://b.example/nota")], NOW)

@@ -575,10 +575,15 @@ def merge(stories, items, now, window_hours=WINDOW_HOURS):
             for source in incoming_sources:
                 if source and source not in match["sources"]:
                     match["sources"].append(source)
+            linked_key = canonical_key(match["link"])
             if ((is_google_link(match["link"]) and not is_google_link(link))
                     or (match["link"].startswith("http://") and link.startswith("https://"))):
+                if linked_key != article_key:
+                    match["summary"] = ""
                 match["link"] = link  # preferir el enlace directo y HTTPS al mismo artículo
-            if not match.get("summary") and item.get("summary"):
+                linked_key = article_key
+            # Un titular parecido no basta para atribuir su extracto al enlace de la ficha.
+            if linked_key == article_key and not match.get("summary") and item.get("summary"):
                 match["summary"] = item["summary"]
             if (not source_domain(match.get("source_url"), match.get("link"))
                     and source_domain(item.get("source_url"), link)):
@@ -871,7 +876,27 @@ def meta_html(story, now, read_link=False):
 
 
 def dek_html(story):
-    return f'<p class="dek">{esc(story["summary"])}</p>' if story.get("summary") else ""
+    raw = story.get("summary")
+    sources = story.get("sources") or ()
+    if story.get("metadata_only") or not isinstance(raw, str) or len(sources) != 1:
+        return ""
+    source = sources[0].strip()
+    if source.casefold() in {"", "fuente", "gnews", "google noticias", "google news"}:
+        return ""
+    from scripts.dedupe_history import canonical_key
+    try:
+        article_key = canonical_key(story.get("link", ""))
+        # El historial anterior puede agrupar enlaces distintos con el mismo nombre de medio.
+        if any(canonical_key(coverage["link"]) != article_key for coverage in story.get("coverages") or ()
+               if isinstance(coverage, dict) and coverage.get("link")):
+            return ""
+    except ValueError:
+        return ""
+    excerpt = clean_summary(story.get("title", ""), raw)
+    if not excerpt:
+        return ""
+    return (f'<p class="dek news-excerpt"><span class="excerpt-source">Extracto de {esc(source)}</span> '
+            f'{esc(excerpt)}</p>')
 
 
 def render_breaking(sel, now):
@@ -932,7 +957,7 @@ def render_top(sel, now):
     items = "".join(
         f'<li class="cat-{s["category"]}"><article class="rail-item">{figure_html(s)}'
         f'<p class="kicker"{parent_topic_anchor(s, reserved)}>{esc(category_label(s))}</p>'
-        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{meta_html(s, now)}</article></li>'
+        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{dek_html(s)}{meta_html(s, now)}</article></li>'
         for s in sel["secondary"]
     )
     if not items:
@@ -1002,7 +1027,7 @@ def _section_grid_html(stories, identifier, now, editorial_order, reserved, more
     compact = ''.join(
         f'<li{attributes(s)} data-original-order="{editorial_order[id(s)]}"{" data-extra" if i >= 5 else ""}><article class="compact">{figure_html(s)}'
         f'<div class="news-body"><p class="kicker">{esc(card_label(s) or category_label(s))}</p>'
-        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{meta_html(s, now)}</div></article></li>'
+        f'<h3{topic_anchor(s, reserved)}>{title_link(s)}</h3>{dek_html(s)}{meta_html(s, now)}</div></article></li>'
         for i,s in enumerate(rest))
     grid_class = 'section-grid' if compact else 'section-grid section-grid--single'
     if len(stories) in (2,4):grid_class += ' section-grid--balanced'
@@ -1140,34 +1165,6 @@ def build_jsonld(sel, now):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
-PAGE_404 = """<!DOCTYPE html>
-<html lang="es-CL">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página no encontrada · Noticias del Momento</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="%%HOME%%favicon.svg?v=editorial" type="image/svg+xml">
-<style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
-    background:#FBFAF7;color:#07192E;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-  h1{font-family:Georgia,serif;font-size:34px;margin:0 0 10px;text-transform:uppercase}
-  p{color:#6D7480}
-  a{color:#C8102E;font-weight:600}
-  @media (prefers-color-scheme:dark){body{background:#0B1420;color:#E9EDF2}p{color:#9BA5B1}a{color:#FF5C70}}
-</style>
-</head>
-<body>
-<main>
-  <h1>Página no encontrada</h1>
-  <p>La dirección que buscas no existe o fue movida.</p>
-  <p><a href="%%HOME%%">Volver a Noticias del Momento</a></p>
-</main>
-</body>
-</html>
-"""
-
-
 def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
                signals_archive=None, signals_started="", agenda=None, satire_items=None, release_guides=None,
                premiere_items=None, premiere_news=None, agenda_quality=None):
@@ -1238,6 +1235,8 @@ def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
     from scripts.seo_pages import render_about_page, render_sitemap
     newsletter_html = render_newsletter(
         stories, now, SITE_URL, configuration=newsletter)
+    from scripts.editorial_pages import render_not_found
+
     about_html = render_about_page(SITE_URL)
     os.makedirs(out_dir, exist_ok=True)
     if os.path.isdir(STATIC_DIR):
@@ -1248,7 +1247,7 @@ def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
         "edition.json": json.dumps({"updated": to_iso(now)}, ensure_ascii=False),
         "sobre-el-portal.html": about_html,
         "boletin-diario.html": newsletter_html,
-        "404.html": PAGE_404.replace("%%HOME%%", esc(SITE_URL + "/")),
+        "404.html": render_not_found(SITE_URL),
         "robots.txt": f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n",
         "sitemap.xml": render_sitemap(SITE_URL, to_iso(now)),
     }

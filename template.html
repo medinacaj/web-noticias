@@ -52,25 +52,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
 <script type="application/ld+json">%%JSONLD%%</script>
+<link rel="stylesheet" href="editorial.css">
 <style>
   :root{
-    --navy:#252C2C; --navy-dark:#252C2C; --red:#C04C3E; --paper:#E9E8E2; --ink:#252C2C;
-    --muted:#596565; --rule:#D5D9D5; --strong:#252C2C; --surface:#FFFFFF;
-    --c-nacional:#C04C3E; --c-internacional:#1F5F8B; --c-economia:#2E6B4F; --c-tecnologia:#39766C; --c-deportes:#B4530A; --c-cultura:#9C2F6F; --c-agenda:#8A6100;
-    --b-nacional:#FF6B7D; --b-internacional:#7CC0EE; --b-economia:#74D0A4; --b-tecnologia:#9ED0CC; --b-deportes:#F5A35C; --b-cultura:#EE8BC6; --b-agenda:#F2C14E;
-    --on-navy:#F1F4F2; --on-navy-soft:#BCC5C5;
-    --card-bg:#FFFFFF; --card-ink:#252C2C; --card-muted:#637070;
-    --card-rule:#D5D9D5; --card-link:#285D63;
-    --brand:#285D63;--accent:#285D63;--wash:#DDEBEA;--pill:999px; --callout-bg:#DDEBEA; --callout-ink:#285D63; --callout-muted:#596565; --callout-rule:#D5D9D5;
-    --signature-bg:#252C2C; --signature-ink:#F1F4F2; --signature-muted:#BCC5C5;
-    --header-bg:var(--surface);--header-rule:var(--rule);
-    --action-theme:var(--brand);--action-search:var(--brand);--action-view:var(--brand);--action-saved:var(--brand);--action-menu:var(--brand);
-    --space-section:32px; --radius-card:17px; --motion-card:.2s;
-    --card-shadow:0 4px 16px rgba(16,15,18,.105);
-    --card-shadow-hover:0 10px 27px rgba(16,15,18,.16);
-    --serif:Georgia,"Times New Roman",serif;
-    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    color-scheme:light;
     box-sizing:border-box;
     padding-top:env(safe-area-inset-top,0px);
     padding-bottom:env(safe-area-inset-bottom,0px);
@@ -330,7 +314,11 @@
   .is-headlines .lead > *{grid-column:1;}
   .is-headlines .lead > .media{display:none;}
   .lead--text .lead-title{font-size:clamp(23px,2.2vw,30px);}
-  .lead .dek{font-size:17px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .news-excerpt{font:400 14px/1.5 var(--sans);color:var(--card-muted);overflow-wrap:anywhere;}
+  .excerpt-source{display:block;margin-bottom:4px;font-size:max(12px,.84em);font-weight:650;}
+  #contenido:not(.is-editorial) .news-excerpt{display:none;}
+  .lead .news-excerpt{font-size:17px;}
+  .rail-item .news-excerpt{grid-column:1 / -1;margin-top:6px;}
   .lead .meta{margin-top:auto;padding-top:12px;}
   /* ---------- Franja de contexto ---------- */
   .context{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:40px 0 0;border-top:3px solid var(--strong);}
@@ -359,7 +347,6 @@
   .compact{display:flex;gap:14px;align-items:flex-start;min-width:0;width:100%;}
   .news-body{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;}
   .feature-title,.compact h3{font:600 18px/1.4 var(--serif);letter-spacing:-.012em;margin:0 0 8px;text-wrap:pretty;}
-  .feature .dek{font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
   .section-grid .meta{margin-top:auto;padding-top:10px;font-size:13px;align-items:center;}
   /* Recorte estable; un titular largo no deforma la fotografía. */
   .section-grid .feature,.section-grid .compact{align-items:flex-start;flex-wrap:wrap;row-gap:10px;}
@@ -481,6 +468,7 @@
   #contenido[data-text-size="small"] .lead-title{font-size:clamp(21px,2vw,27px);}
   #contenido[data-text-size="small"] .feature-title,#contenido[data-text-size="small"] .compact h3{font-size:16px;}
   #contenido[data-text-size="small"] .rail-item h3{font-size:16px;}
+  #contenido[data-text-size="small"] .news-excerpt{font-size:13px;}
   #contenido[data-text-size="small"] .meta,#contenido[data-text-size="small"] .card-footer > .meta{font-size:12px;}
   #contenido[data-text-size="large"] .lead-title{font-size:clamp(26px,2.6vw,34px);}
   #contenido[data-text-size="large"] .feature-title,#contenido[data-text-size="large"] .compact h3{font-size:20px;}
@@ -496,7 +484,6 @@
   .is-compact .section-grid .media--source{display:none;}
   .is-compact .feature,.is-compact .compact-list li{min-height:0;padding:13px 15px;}
   .is-compact .section-grid .news-body{min-height:0;}
-  .is-compact .feature .dek{display:none;}
   .is-compact .section-grid .meta{padding-top:8px;}
   .lead a:focus-visible,.feature a:focus-visible,.rail-list a:focus-visible,.compact-list a:focus-visible{outline:2px solid var(--card-link);outline-offset:3px;border-radius:2px;}
   .js .section-grid [data-extra]{display:none !important;}
@@ -761,15 +748,8 @@
   }
   @media (max-width:479px){.masthead-title{font-size:12px;}.brand-logo{width:22px;height:22px;}.brand-link{gap:4px;}.bar-inner{gap:4px;}.header-brand-group{gap:4px;}.icon-btn{min-width:44px;min-height:44px;padding:6px;}.designer-signature{min-height:44px;}}
   @media (max-width:374px){.brand-link > span{display:none;}}
-  :root[data-theme="dark"]{--navy-dark:#111315;--red:#FF907F;--paper:#111315;--surface:#1C1F23;--ink:#F7F6F2;--muted:#CCD1D6;--rule:#4C545E;--strong:#B4DCC8;--card-bg:#343A43;--card-ink:#F7F6F2;--card-muted:#CCD1D6;--card-rule:#66717D;--card-link:#B4DCC8;--brand:#B4DCC8;--accent:#B4DCC8;--c-nacional:#FF907F;--c-internacional:#94B9E4;--c-economia:#93CDB5;--c-tecnologia:#9ED0CC;--c-deportes:#F2BE86;--c-cultura:#E7ACD1;--c-agenda:#E6C773;--callout-bg:#27362F;--callout-ink:#DEEDDE;--callout-muted:#CCD1D6;--callout-rule:#526257;--signature-bg:#F7F6F2;--signature-ink:#282C30;--signature-muted:#626970;--wash:#27362F;color-scheme:dark;}
   :root[data-theme="dark"] :is(.cat-regiones,.cat-politica,.cat-medioambiente,.cat-salud-ciencia){--cat:var(--cat-b);}
   :root[data-theme="dark"]{--action-theme:var(--brand);--action-search:var(--brand);--action-view:var(--brand);--action-saved:var(--brand);--action-menu:var(--brand);}
-  /* En superficies oscuras, una sombra negra tenue desaparece: aumentar
-     profundidad sin añadir bordes brillantes ni alterar tamaños de tarjetas. */
-  :root[data-theme="dark"]{
-    --card-shadow:0 6px 20px rgba(0,0,0,.36);
-    --card-shadow-hover:0 11px 30px rgba(0,0,0,.48);
-  }
   @media (max-width:1023px){
     :root{--header-height:56px;}
     .bar-inner{flex-wrap:nowrap;align-items:center;padding-top:0;padding-bottom:0;}
@@ -858,6 +838,39 @@
   .is-compact .section-grid .card-footer > .meta{flex-basis:120px;}
   .is-compact .section-grid h3{font-family:var(--sans);line-height:1.35;}
   .is-compact .section-grid .kicker{padding:2px 7px;margin-bottom:7px;}
+  .is-compact .section-grid :is(.feature,.compact-list > li){border-radius:10px;}
+
+  /* Tarjetas dedica una fila a la imagen, otra al titular y otra a las acciones. */
+  .is-editorial .lead{grid-template-columns:minmax(0,1fr);}
+  .is-editorial .lead > *{grid-column:1;}
+  .is-editorial .lead > .media:not(.media--source){grid-row:auto;}
+  .is-editorial .section-grid :is(.feature,.compact){
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto 1fr auto;
+    align-items:start;
+    gap:12px;
+  }
+  .is-editorial .section-grid .media:not(.media--source),
+  .is-editorial .lead > .media:not(.media--source){
+    width:100%;
+    height:auto;
+    min-height:0;
+    max-height:260px;
+    aspect-ratio:16/9;
+    border-radius:8px;
+  }
+  .is-editorial .section-grid .media--source:not(.media--region,.media--date){
+    justify-self:start;
+    width:auto;
+    aspect-ratio:auto;
+    padding:6px;
+  }
+  .is-editorial .section-grid .card-footer{
+    align-self:end;
+    padding-top:8px;
+    border-top:1px solid var(--card-rule);
+  }
   .source-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;}
   .cinema-guides{margin-top:14px;padding:0;border:0;background:transparent;}
   .cinema-guides > summary{padding:12px 0;min-height:44px;cursor:pointer;font:600 13px/1.5 var(--sans);color:var(--ink);}
@@ -1139,6 +1152,7 @@
     }
     function setDensity(mode) {
       main.classList.toggle("is-compact", mode === "compact");
+      main.classList.toggle("is-editorial", mode === "editorial");
       main.classList.toggle("is-headlines", mode === "headlines");
       density.value = mode;
       updateReadingColumns();

@@ -56,7 +56,7 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             await self.page.locator('#menu-toggle').click()
         await button.click()
 
-    async def dense_reading_fixture(self, with_images=False, count=40, radar=False):
+    async def dense_reading_fixture(self, with_images=False, count=40, radar=False, with_excerpts=False):
         import tempfile
         from datetime import datetime, timedelta, timezone
         import fetch_noticias as news
@@ -69,6 +69,9 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
                    for i in range(count)]
         if radar:
             for story in stories:story['sources'] += ['QA Dos','QA Tres','QA Cuatro']
+        if with_excerpts:
+            for story in stories:
+                story['summary'] = 'La organización detalló los plazos y el alcance de la medida durante la mañana.'
         if with_images:
             import base64
             pixel = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
@@ -218,6 +221,48 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
                 ready.set()
                 await self.page.wait_for_load_state('domcontentloaded')
 
+    async def test_public_pages_share_editorial_theme_and_text_scale(self):
+        files = await self.reading_pages_fixture()
+        topic = next(name for name in files if name.startswith('temas/') and name.endswith('.html'))
+        routes = ('hoy.html', topic, 'archivo/index.html', 'sobre-el-portal.html',
+                  'boletin-diario.html', '404.html')
+        await self.page.set_viewport_size({'width': 320, 'height': 840})
+        for theme, size, color, font_size in (
+            ('light', 'small', 'rgb(233, 232, 226)', '14px'),
+            ('dark', 'large', 'rgb(17, 19, 21)', '18px'),
+        ):
+            await self.page.evaluate('''([theme, size]) => {
+                localStorage.setItem('noticias:theme:v1', theme);
+                localStorage.setItem('noticias:text-size:v1', size);
+            }''', [theme, size])
+            for route in routes:
+                await self.page.goto(self.url + route)
+                self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), theme, route)
+                body = self.page.locator('body')
+                self.assertEqual(await body.evaluate('el => getComputedStyle(el).backgroundColor'), color, route)
+                self.assertEqual(await body.evaluate('el => getComputedStyle(el).fontSize'), font_size, route)
+                button = self.page.get_by_role('button', name='Cambiar al modo ' + ('claro' if theme == 'dark' else 'oscuro'))
+                self.assertGreaterEqual((await button.bounding_box())['height'], 44, route)
+                self.assertFalse(await body.evaluate('el => el.scrollWidth > innerWidth + 1'), route)
+        await self.page.get_by_role('button', name='Cambiar al modo claro').click()
+        await self.page.goto(self.url)
+        self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'light')
+
+    async def test_missing_page_uses_local_branding_with_unavailable_canonical_origin(self):
+        from scripts.editorial_pages import render_not_found
+
+        missing = self.url + 'web-noticias/archivo/entrada-inexistente'
+        body = render_not_found('https://portal.example/web-noticias')
+        await self.page.route(missing, lambda route: route.fulfill(status=404, content_type='text/html', body=body))
+        await self.page.evaluate("localStorage.setItem('noticias:theme:v1','dark')")
+        response = await self.page.goto(missing)
+        self.assertEqual(response.status, 404)
+        self.assertEqual(await self.page.locator('body').evaluate('el => getComputedStyle(el).backgroundColor'),
+                         'rgb(17, 19, 21)')
+        self.assertTrue(await self.page.locator('.reading-brand img').evaluate('el => el.complete && el.naturalWidth > 0'))
+        await self.page.get_by_role('button', name='Cambiar al modo claro').click()
+        self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'light')
+
     async def test_reading_preferences_include_small_text_columns_and_section_limit(self):
         await self.dense_reading_fixture()
         await self.toggle_view_options()
@@ -293,6 +338,66 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             await self.page.keyboard.press('Escape')
             font = await self.page.locator('.section-grid .meta').first.evaluate('e=>parseFloat(getComputedStyle(e).fontSize)')
             self.assertGreaterEqual(font, 12 if size=='small' else 13)
+
+    async def test_compact_and_editorial_use_distinct_photo_layouts(self):
+        await self.dense_reading_fixture(with_images=True)
+        grid = self.page.locator('#noticias-nacional')
+        cards = (
+            (grid.locator('.feature').first, '.news-body'),
+            (grid.locator('.compact').first, '.news-body'),
+            (self.page.locator('.lead'), '.lead-title'),
+        )
+
+        async def choose(mode):
+            await self.toggle_view_options()
+            await self.page.locator('#density-switch').select_option(mode)
+            await self.page.keyboard.press('Escape')
+
+        for width in (320, 390, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 900})
+            await choose('compact')
+            for card, content in cards:
+                media = await card.locator('.media').bounding_box()
+                title = await card.locator(content).bounding_box()
+                self.assertLessEqual(media['x'] + media['width'], title['x'], width)
+            await choose('editorial')
+            for card, content in cards:
+                media = await card.locator('.media').bounding_box()
+                title = await card.locator(content).bounding_box()
+                self.assertLessEqual(media['y'] + media['height'], title['y'], width)
+                self.assertAlmostEqual(media['width'], title['width'], delta=1, msg=width)
+                self.assertTrue(await card.locator('.card-footer .save-story').is_visible())
+            self.assertFalse(await self.page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'))
+        await self.page.reload()
+        self.assertEqual(await self.page.locator('#density-switch').input_value(), 'editorial')
+        feature = grid.locator('.feature').first
+        await feature.locator('.media img').dispatch_event('error')
+        fallback = await feature.locator('.media--source').bounding_box()
+        card = await feature.bounding_box()
+        self.assertLess(fallback['width'], card['width'] / 2)
+        await choose('headlines')
+        self.assertFalse(await grid.locator('.feature .media').first.is_visible())
+
+    async def test_editorial_shows_source_excerpts_with_normal_text(self):
+        await self.dense_reading_fixture(with_excerpts=True)
+        descriptions = [
+            self.page.locator(selector) for selector in (
+                '.lead .dek', '.rail-item .dek', '.section-grid .feature .dek',
+                '.section-grid .compact .dek',
+            )
+        ]
+        for width in (320, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 900})
+            for mode in ('editorial', 'compact', 'headlines'):
+                await self.toggle_view_options()
+                await self.page.locator('#density-switch').select_option(mode)
+                self.assertEqual(await self.page.locator('#text-size').input_value(), 'normal')
+                await self.page.keyboard.press('Escape')
+                for description in descriptions:
+                    self.assertGreater(await description.count(), 0)
+                    self.assertEqual(await description.first.is_visible(), mode == 'editorial', (width, mode))
+                    self.assertIn('los plazos y el alcance', await description.first.inner_text())
+                self.assertFalse(await self.page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'))
 
     async def test_columns_adapt_to_width_and_last_row_uses_the_space(self):
         await self.dense_reading_fixture()
