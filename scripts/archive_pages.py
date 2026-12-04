@@ -123,7 +123,8 @@ h1{{font:700 clamp(28px,4.5vw,40px)/1.2 Inter,system-ui,sans-serif;margin:6px 0 
 .days,.filters{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}}
 .days a,.filters button{{display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;cursor:pointer}}
 .days a[aria-current="page"],.filters button[aria-pressed="true"]{{border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}}
-.filters[hidden]{{display:none}}
+.filters[hidden],.filter-results[hidden]{{display:none}}
+.filter-results{{margin:0 0 16px;color:var(--muted);font-size:13px}}
 section{{margin-top:28px}}
 h2{{font:700 22px/1.3 Inter,system-ui,sans-serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--rule)}}
 ol{{list-style:none;margin:0;padding:0;display:grid;gap:8px}}
@@ -145,14 +146,44 @@ FOOT = """<footer><div class="wrap">Titulares, medios y enlaces proceden de sus 
 (function () {
   var box = document.querySelector("[data-archive-filters]");
   if (!box) return;
-  var sections = document.querySelectorAll("section[data-section]");
+  var sections = Array.from(document.querySelectorAll("section[data-section]"));
+  var buttons = Array.from(box.querySelectorAll("button[data-section-filter]"));
+  var results = document.querySelector("[data-archive-results]");
+  var active = null;
+  function keyOf(button) { return button.getAttribute("data-section-filter"); }
+  function apply(key) {
+    var selected = buttons.find(function (button) { return keyOf(button) === key; }) || buttons[0];
+    active = keyOf(selected);
+    buttons.forEach(function (button) { button.setAttribute("aria-pressed", String(button === selected)); });
+    var count = 0;
+    sections.forEach(function (section) {
+      var hide = !!active && section.getAttribute("data-section") !== active;
+      if (hide && section.contains(document.activeElement)) selected.focus({preventScroll: true});
+      section.hidden = hide;
+      if (!hide) count += section.querySelector("ol").children.length;
+    });
+    var message = count + (count === 1 ? " titular" : " titulares") +
+      (active ? " en " + selected.textContent : " en todas las secciones");
+    if (results.textContent !== message) results.textContent = message;
+  }
+  function restoreSection() { apply(new URL(window.location.href).searchParams.get("seccion") || ""); }
   box.addEventListener("click", function (event) {
-    var button = event.target.closest("button");
+    var button = event.target.closest("button[data-section-filter]");
     if (!button) return;
-    var key = button.getAttribute("data-section-filter");
-    box.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === button)); });
-    sections.forEach(function (s) { s.hidden = !!key && s.getAttribute("data-section") !== key; });
+    var key = keyOf(button);
+    var url = new URL(window.location.href);
+    if (key) url.searchParams.set("seccion", key);
+    else url.searchParams.delete("seccion");
+    if (url.href !== window.location.href) {
+      // Preserve other navigation state; filtering itself does not need History API access.
+      try { window.history.pushState(window.history.state, "", url); } catch (error) {}
+    }
+    if (key !== active) apply(key);
   });
+  window.addEventListener("popstate", restoreSection);
+  window.addEventListener("pageshow", function (event) { if (event.persisted) restoreSection(); });
+  results.hidden = false;
+  restoreSection();
   box.hidden = false;
 })();
 </script>
@@ -161,11 +192,11 @@ FOOT = """<footer><div class="wrap">Titulares, medios y enlaces proceden de sus 
 """
 
 
-def _day_nav(days, current, base):
-    links = []
+def _day_nav(days, current):
+    links = ['<li><a href="./">Ver todos los días</a></li>']
     for day in days:
         attr = ' aria-current="page"' if day == current else ""
-        links.append(f'<li><a href="{esc(base)}/{DIR}/{day.isoformat()}.html"{attr}>{esc(day_label(day, short=True))}</a></li>')
+        links.append(f'<li><a href="{day.isoformat()}.html"{attr}>{esc(day_label(day, short=True))}</a></li>')
     return f'<nav aria-label="Días del archivo"><ul class="days">{"".join(links)}</ul></nav>'
 
 
@@ -201,8 +232,9 @@ def render_day(day, items, days, base, categories, section_of):
             f'<h1>{esc(day_label(day).capitalize())}</h1>'
             f'<p class="intro">{count} {"titular registrado" if count == 1 else "titulares registrados"} ese día, '
             f'en hora de Chile. Para lo más reciente, vuelve a la portada.</p>'
-            f'{_day_nav(days, day, base)}'
+            f'{_day_nav(days, day)}'
             + (f'<div class="filters" data-archive-filters hidden role="group" aria-label="Filtrar por sección">{"".join(buttons)}</div>'
+                '<p class="filter-results" data-archive-results hidden role="status"></p>'
                if len(buttons) > 2 else "")
             + ("".join(blocks) if blocks else '<p class="empty">No hay titulares registrados para este día.</p>')
             + '</div></main>')
@@ -212,7 +244,7 @@ def render_day(day, items, days, base, categories, section_of):
 
 def render_index(days, grouped, base):
     rows = "".join(
-        f'<li><a href="{esc(base)}/{DIR}/{day.isoformat()}.html">{esc(day_label(day).capitalize())}</a>'
+        f'<li><a href="{day.isoformat()}.html">{esc(day_label(day).capitalize())}</a>'
         f'<span class="meta">{len(grouped[day])} titulares</span></li>' for day in days)
     body = ('<main id="contenido"><div class="wrap"><p class="eyebrow">Archivo</p><h1>Últimos 7 días</h1>'
             '<p class="intro">La portada muestra las últimas 24 horas. Aquí puedes consultar los titulares '

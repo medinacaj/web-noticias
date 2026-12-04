@@ -1088,6 +1088,68 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         await self.page.goto(self.url)
         self.assertEqual(await self.page.locator('html').get_attribute('data-theme'), 'light')
 
+    async def test_archive_section_filters_survive_navigation_and_announce_results(self):
+        import tempfile
+        from datetime import datetime, timezone
+        import fetch_noticias as news
+        now = datetime(2026, 10, 25, 15, tzinfo=timezone.utc)
+        archive = [
+            {"title": title, "category": category, "published": "2026-10-24T15:00:00Z",
+             "sources": ["Medio de prueba"], "link": f"https://medio.example/{index}"}
+            for index, (title, category) in enumerate([
+                ("Titular nacional uno", "nacional"), ("Titular nacional dos", "nacional"),
+                ("Titular deportivo", "deportes")])
+        ]
+        with tempfile.TemporaryDirectory() as folder:
+            news.build_site([], now, folder, signals_archive=archive)
+            files = {"": Path(folder, "index.html").read_text(),
+                     "archivo/": Path(folder, "archivo", "index.html").read_text(),
+                     "archivo/2026-10-24.html": Path(folder, "archivo", "2026-10-24.html").read_text()}
+        def local_path(url):
+            return url.removeprefix(self.url).split("?", 1)[0]
+        async def archive_fixture(route):
+            await route.fulfill(content_type="text/html", body=files[local_path(route.request.url)])
+        await self.page.route(lambda url: url.startswith(self.url) and local_path(url) in files, archive_fixture)
+        for width in (320, 1440):
+            await self.page.set_viewport_size({"width": width, "height": 900})
+            await self.page.goto(self.url)
+            await self.page.locator('a[href="archivo/"]:visible').first.click()
+            await self.page.get_by_role("link", name="Sábado 24 de octubre de 2026").click()
+            section = self.page.locator("section[data-section]:visible")
+            group = self.page.get_by_role("group", name="Filtrar por sección")
+            sports = group.get_by_role("button", name="Deportes")
+            total = group.get_by_role("button", name="Todas")
+            national = group.locator('[data-section-filter="nacional"]')
+            status = self.page.get_by_role('status')
+            self.assertEqual(await section.count(), 2)
+            await national.focus()
+            await national.press("Enter")
+            self.assertTrue(self.page.url.endswith("?seccion=nacional"))
+            self.assertEqual(await national.get_attribute("aria-pressed"), "true")
+            self.assertIn("2 titulares", await status.inner_text())
+            await sports.click()
+            await self.page.reload()
+            self.assertTrue(self.page.url.endswith("?seccion=deportes"))
+            self.assertEqual(await section.get_attribute("data-section"), "deportes")
+            self.assertIn("1 titular", await status.inner_text())
+            await section.get_by_role("link", name="Titular deportivo").focus()
+            await self.page.go_back()
+            self.assertEqual(await section.get_attribute("data-section"), "nacional")
+            self.assertTrue(await national.evaluate("button => button === document.activeElement"))
+            await self.page.go_forward()
+            self.assertEqual(await section.get_attribute("data-section"), "deportes")
+            await total.click()
+            self.assertTrue(self.page.url.endswith("2026-10-24.html"))
+            self.assertEqual(await section.count(), 2)
+            self.assertIn("3 titulares", await status.inner_text())
+            self.assertFalse(await self.page.evaluate("document.documentElement.scrollWidth > innerWidth + 1"))
+            await self.page.goto(self.url + "archivo/2026-10-24.html?seccion=inexistente&vista=compacta")
+            self.assertEqual(await section.count(), 2)
+            await sports.click()
+            self.assertIn("vista=compacta", self.page.url)
+            await self.page.get_by_role("link", name="Ver todos los días").click()
+            self.assertTrue(self.page.url.endswith("archivo/"))
+
     async def test_legacy_health_url_reveals_grouped_news_without_extra_menu_entry(self):
         from datetime import datetime, timezone
         import tempfile
