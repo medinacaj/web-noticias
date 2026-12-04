@@ -53,3 +53,69 @@
 #contenido[data-text-size="small"] .lead .lead-title{
   font-size:clamp(20px,1.8vw,24px);
 }
+
+/* Tarjetas reserva el formato ampliado para noticias con un extracto
+   atribuible. Sin extracto queda una ficha breve, no una foto sobredimensionada. */
+#contenido.is-editorial .section-grid:not(#noticias-agenda){
+  align-items:flex-start;
+}
+#contenido.is-editorial .section-grid:not(#noticias-agenda)
+  :is(.feature,.compact):not(:has(.news-excerpt)){
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  gap:12px;
+}
+#contenido.is-editorial .section-grid:not(#noticias-agenda)
+  :is(.feature,.compact):not(:has(.news-excerpt)) > .media:not(.media--source){
+  flex:0 0 88px;
+  width:88px;
+  height:auto;
+  aspect-ratio:4/3;
+  border-radius:5px;
+}
+#contenido.is-editorial .section-grid:not(#noticias-agenda)
+  :is(.feature,.compact):not(:has(.news-excerpt)) > .media--source:not(.media--region,.media--date){
+  display:none;
+}
+#contenido.is-editorial .section-grid:not(#noticias-agenda)
+  :is(.feature,.compact):not(:has(.news-excerpt)) .card-footer{
+  border-top:0;
+  padding-top:0;
+}
+#contenido.is-editorial :is(.section-grid:not(#noticias-agenda),.rail-list) .news-excerpt{
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:5;
+  overflow:hidden;
+}
+#contenido.is-editorial .section-grid:not(#noticias-agenda)
+  :is(.feature,.compact):has(.news-excerpt) > .media:not(.media--source){
+  max-height:190px;
+}
+#contenido.is-editorial .rail-item:has(.news-excerpt){
+  grid-template-columns:minmax(0,1fr);
+  row-gap:8px;
+}
+#contenido.is-editorial .rail-item:has(.news-excerpt) > .media:not(.media--source){
+  grid-column:1;
+  grid-row:1;
+  width:100%;
+  height:auto;
+  max-height:190px;
+  aspect-ratio:16/9;
+}
+#contenido.is-editorial .rail-item:has(.news-excerpt) > .media--source{
+  display:none;
+}
+@media(max-width:767px){
+  #contenido.is-editorial .section-grid:not(#noticias-agenda)
+    :is(.feature,.compact):not(:has(.news-excerpt)) > .media:not(.media--source){
+    flex-basis:76px;
+    width:76px;
+  }
+  #contenido.is-editorial :is(.section-grid:not(#noticias-agenda) :is(.feature,.compact):has(.news-excerpt),
+      .rail-item:has(.news-excerpt)) > .media:not(.media--source){
+    max-height:155px;
+  }
+}
