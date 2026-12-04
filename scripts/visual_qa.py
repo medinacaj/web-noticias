@@ -234,6 +234,27 @@ async def check_compact_navigation(page, width, no_overflow):
     await no_overflow("chevrón lateral")
 
 
+async def check_index_active_sections(page, width):
+    nav = page.locator("#site-nav")
+    links = await nav.locator('a[href^="#cat-"]').evaluate_all(
+        "(items)=>items.map(item=>item.hash).filter(hash=>document.getElementById(hash.slice(1)))")
+    active = """href => {
+        const items = [...document.querySelectorAll('#site-nav a[aria-current="location"]')];
+        return items.length === 1 && items[0].hash === href;
+    }"""
+    for href in links:
+        if width < 1024 and not await nav.is_visible():
+            await page.locator("#menu-toggle").press("Enter")
+        await nav.locator(f'a[href="{href}"]').press("Enter")
+        await page.wait_for_function(active, arg=href, timeout=3500)
+    # Volver a recorrer el contenido sin tocar los enlaces ni cambiar el hash.
+    for href in reversed(links):
+        await page.evaluate("href=>document.getElementById(href.slice(1)).scrollIntoView({block:'start',behavior:'instant'})", href)
+        await page.wait_for_function(active, arg=href, timeout=3500)
+    await page.evaluate("history.replaceState(history.state,'',location.href.split('#')[0]); scrollTo({top:0,behavior:'instant'})")
+    await page.wait_for_function(active, arg="#portada", timeout=3500)
+
+
 async def check_category_badges(page, width):
     """Los conteos tienen cápsulas y el color se distingue por categoría."""
     items = await page.evaluate("""() => Array.from(
@@ -469,6 +490,8 @@ async def check(html, output):
             try:
                 await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
                 await check_keyboard_page_shortcuts(shortcuts, width)
+                await shortcuts.goto(html.resolve().as_uri(), wait_until="domcontentloaded")
+                await check_index_active_sections(shortcuts, width)
             finally:
                 await shortcuts.close()
             page = await browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)

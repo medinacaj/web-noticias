@@ -16,6 +16,19 @@ class DiscoveryIntegrationTests(unittest.TestCase):
                  'source_url':f'https://medio{i}.example','published':(NOW-timedelta(hours=i+1)).isoformat(),
                  'summary':'','image':''} for i in range(3)]
 
+    def test_coverage_uses_clear_copy_with_or_without_a_topic_page(self):
+        story = self.items()[0]
+        grouped = [{"id":"vivienda", "entries":[story]}]
+        for topics, target in ((None, story["link"]), (grouped, "temas/vivienda.html")):
+            with self.subTest(target=target):
+                rendered = news.render_coverage_radar([story], topics)
+                self.assertIn('id="coverage-radar-title">Cobertura de varios medios</h2>', rendered)
+                self.assertIn('1 tema · 4 o más medios', rendered)
+                self.assertIn('Abre un titular para ver la cobertura relacionada o leer la noticia original.', rendered)
+                self.assertIn(f'href="{target}"', rendered)
+        self.assertIn('3 temas · 4 o más medios', news.render_coverage_radar(self.items()))
+        self.assertEqual("", news.render_coverage_radar([{**story, "sources":["A","B"]}]))
+
     def test_site_generates_summary_and_radar_links_to_existing_topic_pages(self):
         items=self.items();before=copy.deepcopy(items)
         with tempfile.TemporaryDirectory() as folder:

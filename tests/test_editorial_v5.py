@@ -48,9 +48,9 @@ class EditorialV5Tests(unittest.TestCase):
         self.assertEqual(render_coverage_radar([story]), "")
         story["sources"].append("D")
         html = render_coverage_radar([story])
-        self.assertIn("Radar de cobertura", html)
+        self.assertIn("Cobertura de varios medios", html)
         self.assertIn("4 medios distintos", html)
-        self.assertIn("No implica", html)
+        self.assertIn("El número de medios no mide popularidad", html)
         self.assertNotIn("crecimiento verificado", html)
 
     def test_radar_does_not_double_count_same_outlet(self):

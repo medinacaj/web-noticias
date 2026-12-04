@@ -1001,11 +1001,13 @@ def render_coverage_radar(stories, topics=None):
         f'{esc(story["title"])}</a><span>{len(set(story["sources"]))} medios distintos</span></li>'
         for story in prominent[:5]
     )
+    count = min(len(prominent), 5)
+    unit = "tema" if count == 1 else "temas"
     return (f'<details class="coverage-radar" id="coverage-radar" aria-labelledby="coverage-radar-title">'
-            f'<summary class="radar-head"><h2 id="coverage-radar-title">{"Temas en seguimiento" if destinations else "Radar de cobertura"}</h2>'
-            f'<span>{min(len(prominent),5)} temas · 4 o más medios</span>'
+            f'<summary class="radar-head"><h2 id="coverage-radar-title">Cobertura de varios medios</h2>'
+            f'<span>{count} {unit} · 4 o más medios</span>'
             '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>'
-            f'<p>Noticias publicadas por varios medios. No implica que estén creciendo en popularidad. Consulta las publicaciones y sus fechas originales.</p>'
+            f'<p>Abre un titular para ver la cobertura relacionada o leer la noticia original. El número de medios no mide popularidad.</p>'
             f'<ul>{items}</ul></details>')
 
 
