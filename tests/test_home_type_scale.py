@@ -19,3 +19,30 @@ class HomeTypeScaleTests(unittest.TestCase):
         })
         self.assertIn('<link rel="stylesheet" href="editorial.css">',
                       (root / "template.html").read_text(encoding="utf-8"))
+
+    def test_generated_home_uses_content_versioned_stylesheet(self):
+        from datetime import datetime, timezone
+        from hashlib import sha256
+        import shutil
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+
+        import fetch_noticias as news
+
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            static = root / "static"
+            shutil.copytree(news.STATIC_DIR, static)
+            now = datetime(2026, 12, 4, tzinfo=timezone.utc)
+            with patch.object(news, "STATIC_DIR", str(static)):
+                css = static / "editorial.css"
+                before = css.read_bytes()
+                for i, contents in enumerate((before, before, before + b"\n/* updated */\n")):
+                    css.write_bytes(contents)
+                    out = root / f"public-{i}"
+                    news.build_site([], now, out)
+                    index = (out / "index.html").read_text(encoding="utf-8")
+                    version = sha256(contents).hexdigest()[:12]
+                    self.assertIn(f'href="editorial.css?v={version}"', index)
+                    self.assertNotIn('href="editorial.css"', index)
+                    self.assertEqual((out / "editorial.css").read_bytes(), contents)

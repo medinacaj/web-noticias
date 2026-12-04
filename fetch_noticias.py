@@ -26,6 +26,7 @@ Variables de entorno:
 import argparse
 from collections import defaultdict
 import difflib
+from hashlib import sha256
 import html
 import json
 import os
@@ -1182,6 +1183,11 @@ def build_site(stories, now, out_dir, window_hours=WINDOW_HOURS,
         related_timeline(archive, now))
     with open(TEMPLATE_PATH, encoding="utf-8") as handle:
         page = handle.read()
+    # Cada edición apunta al CSS que corresponde a sus bytes, incluso si el
+    # navegador aún tiene en caché una publicación anterior de Pages.
+    with open(os.path.join(STATIC_DIR, "editorial.css"), "rb") as stylesheet:
+        editorial_version = sha256(stylesheet.read()).hexdigest()[:12]
+    page = page.replace('href="editorial.css"', f'href="editorial.css?v={editorial_version}"', 1)
 
     from scripts.newsletter import configured_newsletter, render_newsletter
     from scripts.adsense import configured_adsense
