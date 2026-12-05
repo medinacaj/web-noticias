@@ -82,6 +82,26 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         await self.page.route('**/?dense-reading=1', lambda route: route.fulfill(content_type='text/html', body=body))
         await self.page.goto(self.url + '?dense-reading=1')
 
+    async def test_shared_reading_preferences_follow_changes_in_a_second_tab(self):
+        today = await self.context.new_page()
+        await today.route('**/reading-pages.js', lambda route: route.fulfill(path=ROOT / 'static' / 'reading-pages.js'))
+        try:
+            await today.goto(self.url + 'hoy.html')
+            from playwright.async_api import expect
+            await today.locator('#reading-size').select_option('large')
+            await expect(self.page.locator('#contenido')).to_have_attribute('data-text-size', 'large')
+            await today.locator('#reading-theme, #theme-toggle').first.click()
+            await expect(self.page.locator('html')).to_have_attribute('data-theme', 'dark')
+            await self.toggle_view_options()
+            await self.page.locator('#text-size').select_option('small')
+            await expect(today.locator('#reading-size')).to_have_value('small')
+            await self.page.locator('#theme-select').select_option('system')
+            await expect(today.locator('html')).to_have_attribute('data-theme', 'light')
+            await self.page.evaluate('localStorage.clear()')
+            await expect(today.locator('#reading-size')).to_have_value('normal')
+        finally:
+            await today.close()
+
     async def test_mobile_view_settings_open_inside_the_visible_drawer(self):
         for width in (320, 390, 768):
             await self.page.set_viewport_size({'width': width, 'height': 844})

@@ -132,6 +132,17 @@
   });
   systemTheme.addEventListener("change", function () { applyTheme(root.dataset.themePreference); });
   applyTheme(root.dataset.themePreference || "light");
+  function refreshStoredTheme(event) {
+    try {
+      if (event.type === "storage" && (event.storageArea !== localStorage
+          || (event.key !== null && event.key !== "noticias:theme:v1"))) return;
+      applyTheme(localStorage.getItem("noticias:theme:v1") || "light");
+    } catch (error) {}
+  }
+  window.addEventListener("storage", refreshStoredTheme);
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) refreshStoredTheme(event);
+  });
 
   d.querySelectorAll("[data-carousel]").forEach(function (carousel) {
     var track = carousel.querySelector(".breaking-track");
