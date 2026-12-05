@@ -24,5 +24,16 @@
       list.style.setProperty('--columns',String(Math.max(1,Math.min(maximum,Math.floor((list.clientWidth+12)/312)))));
     });
   }
+  function refreshSharedReading(event){
+    var all=event.type==='pageshow'||event.key===null;
+    if(event.type==='storage'){
+      try{if(event.storageArea!==localStorage)return;}catch(e){return;}
+    }
+    if(all||event.key==='noticias:theme:v1')theme(read('noticias:theme:v1','light'));
+    if(all||event.key==='noticias:text-size:v1')text(read('noticias:text-size:v1','normal'));
+    if(all||event.key==='noticias:columns:v1')columns();
+  }
+  window.addEventListener('storage',refreshSharedReading);
+  window.addEventListener('pageshow',function(event){if(event.persisted)refreshSharedReading(event);});
   columns();window.addEventListener('resize',columns);
 }());
