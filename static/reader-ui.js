@@ -20,6 +20,7 @@
     navTools.hidden = desktop.matches;
     if (movingFocus) (desktop.matches ? (focusInPanel ? viewToggle : active) : menu).focus({preventScroll:true});
   }
+  var placedForDesktop = desktop.matches;
   placeTools();
   function remember(key, value) {
     try { localStorage.setItem(key, value); } catch (error) {}
@@ -48,9 +49,15 @@
       if (firstSection) firstSection.focus({preventScroll: true});
     }
   }
+  function syncMenuLayout() {
+    if (placedForDesktop === desktop.matches) return;
+    placedForDesktop = desktop.matches;
+    placeTools(); nav.classList.remove("open"); renderMenu();
+  }
   window.NewsReader = {setMenu: setMenu};
   if (menu && nav) {
     menu.addEventListener("click", function () {
+      syncMenuLayout();
       if (desktop.matches) {
         root.dataset.sidebar = root.dataset.sidebar === "hidden" ? "visible" : "hidden";
         remember("noticias:sidebar:v1", root.dataset.sidebar);
@@ -97,9 +104,7 @@
         setMenu(false);
       }
     });
-    desktop.addEventListener("change", function () {
-      placeTools(); nav.classList.remove("open"); renderMenu();
-    });
+    desktop.addEventListener("change", syncMenuLayout);
     renderMenu();
   }
 
@@ -132,6 +137,17 @@
   });
   systemTheme.addEventListener("change", function () { applyTheme(root.dataset.themePreference); });
   applyTheme(root.dataset.themePreference || "light");
+  function refreshStoredTheme(event) {
+    try {
+      if (event.type === "storage" && (event.storageArea !== localStorage
+          || (event.key !== null && event.key !== "noticias:theme:v1"))) return;
+      applyTheme(localStorage.getItem("noticias:theme:v1") || "light");
+    } catch (error) {}
+  }
+  window.addEventListener("storage", refreshStoredTheme);
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) refreshStoredTheme(event);
+  });
 
   d.querySelectorAll("[data-carousel]").forEach(function (carousel) {
     var track = carousel.querySelector(".breaking-track");

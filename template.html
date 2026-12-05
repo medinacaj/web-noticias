@@ -1179,11 +1179,12 @@
       main.querySelectorAll(".section-grid").forEach(function (grid) { refreshSection(grid, sectionPageSize()); });
       main.dispatchEvent(new Event("news-layout-change"));
     }
-    [columns,quantity].forEach(function (select) {
+    [[columns, "noticias:columns:v1"], [quantity, "noticias:section-limit:v1"]].forEach(function (option) {
+      var select = option[0], key = option[1];
       select.addEventListener("change", function () {
         try {
-          localStorage.setItem("noticias:columns:v1", columns.value);
-          localStorage.setItem("noticias:section-limit:v1", quantity.value);
+          // Do not overwrite the preference another tab just changed.
+          localStorage.setItem(key, select.value);
         } catch (err) {}
         applyReading();
       });
@@ -1199,6 +1200,25 @@
       } catch (err) {}
       applyReading();
     });
+    function refreshSharedReading(event) {
+      var all = event.type === "pageshow" || event.key === null;
+      if (event.type === "storage") {
+        try { if (event.storageArea !== localStorage) return; } catch (err) { return; }
+      }
+      if (textSize && (all || event.key === "noticias:text-size:v1")) {
+        readChoice(textSize, "noticias:text-size:v1", ["small","normal","large"], "normal");
+        main.dataset.textSize = textSize.value;
+      }
+      if (all || event.key === "noticias:columns:v1") {
+        readChoice(columns, "noticias:columns:v1", ["auto","2","3","4"], "auto");
+        main.dataset.columns = columns.value;
+        updateReadingColumns();
+      }
+    }
+    window.addEventListener("storage", refreshSharedReading);
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) refreshSharedReading(event);
+    });
     applyReading();
   })();
 
@@ -1210,13 +1230,22 @@
       var minimum = preference === "auto" && main.classList.contains("is-compact") ? 420 : 300;
       var fit = Math.max(1, Math.floor((grid.clientWidth + 12) / (minimum + 12)));
       var columns = main.classList.contains("is-headlines") ? 1 : Math.min(fit, preference === "auto" ? 4 : Number(preference));
-      grid.style.setProperty("--reader-columns", String(columns));
+      if (grid.style.getPropertyValue("--reader-columns") !== String(columns)) grid.style.setProperty("--reader-columns", String(columns));
     });
   }
   var readingMain = d.getElementById("contenido");
   if (readingMain) {
     readingMain.addEventListener("news-layout-change", updateReadingColumns);
-    if ("ResizeObserver" in window) new ResizeObserver(updateReadingColumns).observe(readingMain);
+    if ("ResizeObserver" in window) {
+      var readingResizeFrame = 0;
+      new ResizeObserver(function () {
+        if (readingResizeFrame) return;
+        readingResizeFrame = window.requestAnimationFrame(function () {
+          readingResizeFrame = 0;
+          updateReadingColumns();
+        });
+      }).observe(readingMain);
+    }
     else window.addEventListener("resize", updateReadingColumns);
     updateReadingColumns();
   }
@@ -1740,9 +1769,17 @@
   d.querySelectorAll("[data-show-more]").forEach(function (button) {
     var section = d.getElementById(button.getAttribute("aria-controls"));
     if (!section) return;
-    button.addEventListener("click", function () {
+    button.addEventListener("click", function (event) {
       var limit = Number(section.dataset.visibleLimit) || sectionPageSize();
+      var hadFocus = d.activeElement === button;
+      var firstNew = section.querySelector(".feature[data-extra], .compact-list > li[data-extra]");
       refreshSection(section, limit + sectionPageSize());
+      // El orden de Tab debe continuar en el bloque revelado, no saltárselo.
+      // No muevas el foco del ratón salvo que el botón enfocado desaparezca.
+      if (event.detail === 0 || (hadFocus && button.hidden)) {
+        var headline = firstNew && !firstNew.hasAttribute("data-extra") && firstNew.querySelector("h3 a[href]");
+        if (headline) headline.focus();
+      }
     });
   });
 
