@@ -1179,11 +1179,12 @@
       main.querySelectorAll(".section-grid").forEach(function (grid) { refreshSection(grid, sectionPageSize()); });
       main.dispatchEvent(new Event("news-layout-change"));
     }
-    [columns,quantity].forEach(function (select) {
+    [[columns, "noticias:columns:v1"], [quantity, "noticias:section-limit:v1"]].forEach(function (option) {
+      var select = option[0], key = option[1];
       select.addEventListener("change", function () {
         try {
-          localStorage.setItem("noticias:columns:v1", columns.value);
-          localStorage.setItem("noticias:section-limit:v1", quantity.value);
+          // Do not overwrite the preference another tab just changed.
+          localStorage.setItem(key, select.value);
         } catch (err) {}
         applyReading();
       });

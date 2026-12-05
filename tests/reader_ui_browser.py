@@ -82,6 +82,33 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         await self.page.route('**/?dense-reading=1', lambda route: route.fulfill(content_type='text/html', body=body))
         await self.page.goto(self.url + '?dense-reading=1')
 
+    async def test_reading_controls_preserve_unrelated_preferences_from_other_tabs(self):
+        from playwright.async_api import expect
+
+        await self.toggle_view_options()
+        second = await self.context.new_page()
+        try:
+            await second.goto(self.url)
+            toggle = second.locator("#view-options-toggle")
+            if not await toggle.is_visible():
+                await second.locator("#menu-toggle").click()
+            await toggle.click()
+
+            # A column change in a stale tab must not erase the other tab's limit.
+            await self.page.locator("#cards-per-section").select_option("24")
+            await second.locator("#column-count").select_option("3")
+            await expect(second.locator("#column-count")).to_have_value("3")
+            self.assertEqual(await second.evaluate(
+                "() => localStorage.getItem('noticias:section-limit:v1')"), "24")
+
+            # Symmetric case: editing the limit cannot silently reset columns.
+            await self.page.locator("#cards-per-section").select_option("12")
+            await second.reload()
+            await expect(second.locator("#column-count")).to_have_value("3")
+            await expect(second.locator("#cards-per-section")).to_have_value("12")
+        finally:
+            await second.close()
+
     async def test_mobile_view_settings_open_inside_the_visible_drawer(self):
         for width in (320, 390, 768):
             await self.page.set_viewport_size({'width': width, 'height': 844})
