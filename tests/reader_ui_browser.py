@@ -1435,6 +1435,20 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(await self.page.locator('#nav-backdrop').is_visible())
         self.assertTrue(await self.page.evaluate("document.activeElement.matches('[data-carousel-pause]')"))
 
+    async def test_sidebar_resize_returns_focus_only_when_a_sidebar_control_disappears(self):
+        for selector in ("#site-nav a", "#sidebar-edge", "#search-toggle"):
+            with self.subTest(control=selector):
+                await self.page.set_viewport_size({"width": 1440, "height": 900})
+                await self.page.locator("#header-actions #view-options-toggle").wait_for(state="attached")
+                control = self.page.locator(selector).first
+                await control.focus()
+                self.assertTrue(await control.evaluate("el => document.activeElement === el"))
+                await self.page.set_viewport_size({"width": 390, "height": 850})
+                await self.page.locator("#nav-tools #view-options-toggle").wait_for(state="attached")
+                expected = selector if selector == "#search-toggle" else "#menu-toggle"
+                await self.page.wait_for_function("id => document.activeElement.id === id", arg=expected[1:])
+                self.assertEqual(await self.page.locator("#menu-toggle").get_attribute("aria-expanded"), "false")
+
     async def test_reopening_scrolled_mobile_menu_keeps_focused_link_visible(self):
         await self.page.set_viewport_size({'width':844,'height':390})
         await self.page.locator('#menu-toggle').click()

@@ -21,6 +21,10 @@
     if (movingFocus) (desktop.matches ? (focusInPanel ? viewToggle : active) : menu).focus({preventScroll:true});
   }
   var placedForDesktop = desktop.matches;
+  var sidebarHeldFocus = false;
+  function trackSidebarFocus(event) {
+    sidebarHeldFocus = !!nav && (nav.contains(event.target) || event.target === edge);
+  }
   placeTools();
   function remember(key, value) {
     try { localStorage.setItem(key, value); } catch (error) {}
@@ -51,8 +55,14 @@
   }
   function syncMenuLayout() {
     if (placedForDesktop === desktop.matches) return;
+    // CSS can hide the desktop sidebar and let the browser clear focus before
+    // matchMedia fires. Move only focus that belonged to the disappearing UI.
+    var active = d.activeElement;
+    var returningToMenu = !desktop.matches && (nav.contains(active) || active === edge
+      || (active === d.body && sidebarHeldFocus));
     placedForDesktop = desktop.matches;
     placeTools(); nav.classList.remove("open"); renderMenu();
+    if (returningToMenu) menu.focus({preventScroll:true});
   }
   window.NewsReader = {setMenu: setMenu};
   if (menu && nav) {
@@ -98,7 +108,9 @@
         setMenu(false); menu.focus();
       }
     });
+    d.addEventListener("pointerdown", trackSidebarFocus);
     d.addEventListener("focusin", function (event) {
+      trackSidebarFocus(event);
       if (!desktop.matches && nav.classList.contains("open")
           && !event.target.closest("#site-nav,#menu-toggle,#sidebar-edge,.site-header")) {
         setMenu(false);
