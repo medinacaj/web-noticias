@@ -1740,9 +1740,17 @@
   d.querySelectorAll("[data-show-more]").forEach(function (button) {
     var section = d.getElementById(button.getAttribute("aria-controls"));
     if (!section) return;
-    button.addEventListener("click", function () {
+    button.addEventListener("click", function (event) {
       var limit = Number(section.dataset.visibleLimit) || sectionPageSize();
+      var hadFocus = d.activeElement === button;
+      var firstNew = section.querySelector(".feature[data-extra], .compact-list > li[data-extra]");
       refreshSection(section, limit + sectionPageSize());
+      // El orden de Tab debe continuar en el bloque revelado, no saltárselo.
+      // No muevas el foco del ratón salvo que el botón enfocado desaparezca.
+      if (event.detail === 0 || (hadFocus && button.hidden)) {
+        var headline = firstNew && !firstNew.hasAttribute("data-extra") && firstNew.querySelector("h3 a[href]");
+        if (headline) headline.focus();
+      }
     });
   });
 

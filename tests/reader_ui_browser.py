@@ -279,6 +279,22 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(await self.page.locator('#contenido').get_attribute('data-columns'), '3')
         self.assertEqual(await grid.locator('.feature:visible,.compact-list>li:visible').count(), 12)
 
+    async def test_show_more_keyboard_focuses_first_revealed_headline(self):
+        for width in (390, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 844})
+            await self.page.goto(self.url)
+            await self.dense_reading_fixture(count=17)
+            grid = self.page.locator('#noticias-nacional')
+            more = self.page.locator('[data-show-more][aria-controls="noticias-nacional"]')
+            for key in ('Enter', 'Space'):
+                headline = grid.locator('[data-extra] h3 a, [data-extra] > a').first
+                href = await headline.get_attribute('href')
+                await more.focus()
+                await self.page.keyboard.press(key)
+                self.assertEqual(await self.page.evaluate('document.activeElement.getAttribute("href")'), href, (width, key))
+            self.assertFalse(await more.is_visible())
+            await self.page.unroute('**/?dense-reading=1')
+
     async def test_filters_and_show_more_use_the_selected_section_limit(self):
         await self.dense_reading_fixture()
         await self.toggle_view_options()
