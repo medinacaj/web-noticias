@@ -1199,6 +1199,25 @@
       } catch (err) {}
       applyReading();
     });
+    function refreshSharedReading(event) {
+      var all = event.type === "pageshow" || event.key === null;
+      if (event.type === "storage") {
+        try { if (event.storageArea !== localStorage) return; } catch (err) { return; }
+      }
+      if (textSize && (all || event.key === "noticias:text-size:v1")) {
+        readChoice(textSize, "noticias:text-size:v1", ["small","normal","large"], "normal");
+        main.dataset.textSize = textSize.value;
+      }
+      if (all || event.key === "noticias:columns:v1") {
+        readChoice(columns, "noticias:columns:v1", ["auto","2","3","4"], "auto");
+        main.dataset.columns = columns.value;
+        updateReadingColumns();
+      }
+    }
+    window.addEventListener("storage", refreshSharedReading);
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) refreshSharedReading(event);
+    });
     applyReading();
   })();
 
