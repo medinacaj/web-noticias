@@ -1,18 +1,18 @@
 {
   "_notes": "Generado por actualizar.py --nacional. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-05T18:14:18",
+  "generated_at": "2026-12-06T18:03:17",
   "summary": {
     "sources_attempted": 9,
     "sources_ok": 8,
     "sources_failed": 1,
-    "events_found": 74,
-    "events_inserted": 31,
-    "events_merged": 2,
+    "events_found": 61,
+    "events_inserted": 29,
+    "events_merged": 3,
     "possible_events": 0,
     "quarantined_candidates": 0,
     "candidates": 0,
-    "revalidation_attempts": 22,
-    "revalidated_ok": 22,
+    "revalidation_attempts": 21,
+    "revalidated_ok": 21,
     "errors": [
       {
         "source": "ChileCultura (Ministerio de las Culturas)",
@@ -22,109 +22,6 @@
     "skipped_by_cadence": 0
   },
   "events": [
-    {
-      "title": "35º Festival de Música Contemporánea UC",
-      "description": "GAM será sede de las tres primeras jornadas de la edición aniversario del Festival de Música Contemporánea UC, un encuentro que reunirá a destacados ensamble...",
-      "date": "2026-11-05",
-      "end_date": "2026-11-05",
-      "time": "19:00",
-      "end_time": "19:00",
-      "venue": "Centro Gabriela Mistral - GAM - Sala A1 (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/MusicaUC.2e16d0ba.fill-1200x630.png",
-      "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": "2026-11-05T17:35:08",
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [
-        {
-          "field": "date",
-          "old_value": "2026-11-04",
-          "new_value": "2026-11-03",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-02T19:46:39"
-        },
-        {
-          "field": "end_date",
-          "old_value": "2026-11-06",
-          "new_value": "2026-11-05",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-02T19:46:39"
-        },
-        {
-          "field": "status",
-          "old_value": "Confirmado",
-          "new_value": "Reprogramado",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-02T19:46:39"
-        },
-        {
-          "field": "status",
-          "old_value": "Reprogramado",
-          "new_value": "Confirmado",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-03T17:09:51"
-        },
-        {
-          "field": "date",
-          "old_value": "2026-11-03",
-          "new_value": "2026-11-04",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-04T17:26:20"
-        },
-        {
-          "field": "status",
-          "old_value": "Confirmado",
-          "new_value": "Reprogramado",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-04T17:26:20"
-        },
-        {
-          "field": "date",
-          "old_value": "2026-11-04",
-          "new_value": "2026-11-05",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-05T17:35:08"
-        },
-        {
-          "field": "status",
-          "old_value": "Reprogramado",
-          "new_value": "Confirmado",
-          "source": "Centro Cultural Gabriela Mistral (GAM)",
-          "source_url": "https://gam.cl/es/que-hacer-en-gam/musica-clasica/35%C2%BA-festival-de-musica-contemporanea-uc/",
-          "changed_at": "2026-11-05T17:35:08"
-        }
-      ],
-      "region": "Metropolitana"
-    },
     {
       "title": "Feria Vinilo Garage",
       "description": "Discos, sellos independientes y sesiones de DJs en vinilo se reúnen en nuestra Plaza Central de en una feria dedicada a la cultura del sonido análogo.",
@@ -157,7 +54,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -195,7 +92,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -233,7 +130,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -271,7 +168,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -318,7 +215,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -437,7 +334,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -475,7 +372,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -513,7 +410,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -696,7 +593,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -734,7 +631,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -821,7 +718,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -859,7 +756,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -897,7 +794,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -935,7 +832,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -973,7 +870,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1011,7 +908,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1049,7 +946,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1087,7 +984,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1125,7 +1022,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1163,7 +1060,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1201,7 +1098,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1239,7 +1136,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1277,7 +1174,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1315,7 +1212,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1353,7 +1250,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1391,7 +1288,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1429,7 +1326,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1467,51 +1364,11 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
-    },
-    {
-      "title": "9no Amor Festival Internacional de Cine LGBT+",
-      "description": null,
-      "date": "2026-12-01",
-      "end_date": "2026-12-05",
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Estación Central",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Matucana 100",
-      "source_url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Amor-festival_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-05T18:13:38",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Matucana 100",
-          "url": "https://www.m100.cl/archivo/2026/cine-2026/9-amor-festival-internacional-de-cine-lgbt/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:13:38"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
     },
     {
       "title": "Exposición \"Arte en fuga\"",
@@ -1545,7 +1402,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1583,7 +1440,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1621,7 +1478,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1659,7 +1516,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1697,7 +1554,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1735,7 +1592,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1773,7 +1630,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1811,7 +1668,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1849,7 +1706,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1887,7 +1744,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1925,7 +1782,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1963,7 +1820,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -1991,7 +1848,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/camila-fer-olea-pietrantoni_concepcion-2-533x300.jpg",
-      "discovered_at": "2026-12-05T18:13:15",
+      "discovered_at": "2026-12-06T18:02:31",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -2003,16 +1860,628 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:15"
+          "seen_at": "2026-12-06T18:02:31"
         }
       ],
       "changes": [],
       "region": "Biobío"
     },
     {
+      "title": "Clases de Red Yoga Infantil: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Actividades lúdicas significativas de yoga para niños/as y familiar que fortalece lazos armónicos y positivos entre los integrantes.",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "16:15",
+      "venue": "Centro Gabriela Mistral - GAM - Sala B2 (Edificio B, piso 2)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Comunidad",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/red-yoga-infantil/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/yoga-ninos.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/red-yoga-infantil/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-11-25T19:29:02",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Matta: Memorias de Guerra\"",
+      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "18:30",
+      "venue": "Galería de Artes Visuales",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-25T19:29:02",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Yoga Integral nivel básico e intermedio: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Clase dirigida a personas de nivel básico e intermedio que buscan iniciarse en el yoga o profundizar progresivamente en su práctica. Cada sesión integra post...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "10:00",
+      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-nivel-basico-intermedio/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/20221113_MG_0134.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-17T18:44:57",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-nivel-basico-intermedio/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Yoga Iyengar para principiantes: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Una clase pensada principalmente para quienes están empezando -o quieren empezar- a practicar yoga. Basada en el método de Yoga Iyengar, se trata de una clas...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "10:00",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-lyengar-para-principiantes-2026/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/DSC_0655_-_Tania_Araya_Csaszar.f0179d23.fill-1200x630.jpg",
+      "discovered_at": "2026-11-16T19:47:36",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-lyengar-para-principiantes-2026/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Yoga integral para personas mayores y movilidad reducida: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Clase dirigida especialmente a personas mayores, personas con movilidad reducida y quienes buscan una práctica suave, accesible y consciente.Las sesiones int...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "11:15",
+      "end_time": "11:15",
+      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-para-personas-mayores-y-movilidad-reducida-26/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVO-YOGA_17.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-para-personas-mayores-y-movilidad-reducida-26/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Yoga para la alineación y conciencia corporal: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "A través de las técnicas del Yoga Iyengar, esta clase explora la alineación y consciencia del cuerpo en la ejecución de cada asana (postura), para desarrolla...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "11:15",
+      "end_time": "11:15",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-para-la-alineacion26/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/DSC_0533_-_Tania_Araya_Csaszar.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-16T19:47:36",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-para-la-alineacion26/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Ashtanga Yoga: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Una práctica tradicional y estructurada que combina también el movimiento y la respiración a través de secuencias específicas de posturas. Mediante la repeti...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "12:30",
+      "end_time": "12:30",
+      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/ashtanga-yoga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/ashtanga-yoga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Yoga Multinivel: Un espacio para explorar tus posibilidades: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Una práctica dinámica y consciente, diseñada para que personas de distintos niveles de experiencia puedan compartir y disfrutar del yoga en un mismo espacio....",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "12:30",
+      "end_time": "12:30",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/clase-de-yoga-multinivel-26/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVO_YOGA_DOMINGO_8.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/clase-de-yoga-multinivel-26/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Masaje Thai: El arte de sanar a través del movimiento y el contacto: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Una experiencia de conexión y bienestar que nos invita a descubrir los principios del masaje Thai, una práctica ancestral que combina presiones, estiramiento...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "15:00",
+      "end_time": "15:00",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/taller-de-masaje-el-arte-de-sanar/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/taller-de-masaje-el-arte-de-sanar/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Sono, experiencia de relajación y armonización: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "SONO es una experiencia de relajación y armonización a través del sonido, la vibración y la visualización, que invita a pausar, soltar tensiones y conectar c...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "15:00",
+      "end_time": "16:15",
+      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/sono/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVI_YOGA_SABADO_23.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/sono/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Vinyasa Yoga: Vivo Yoga 2026 | Presentado por SURA",
+      "description": "Una práctica dinámica y fluida que sincroniza movimiento y respiración, enlazando posturas a través de diferentes secuencias. Estás desarrollan fuerza, flexi...",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "16:15",
+      "end_time": "16:15",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/vinyasa-yoga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2026-11-26T19:13:42",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/vinyasa-yoga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Teatro \"ENAI\"",
+      "description": "ENAI es el Festival y Encuentro de Artes Escénicas para la Comunidad Sorda de Chile, una instancia para compartir y aprender sobre Artes Escénicas hechas por personas Sordas de nuestro país y del mundo. ENAI es un espacio que busca que las y los artistas sordos puedan formarse profesionalmente y, además, dar a conocer su…",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "17:00",
+      "end_time": "19:30",
+      "venue": "Sala Estudio",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/teatro-enai/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/ENAI_PCdV_web_01.jpg",
+      "discovered_at": "2026-11-24T20:19:50",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/teatro-enai/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Teatro \"El duende azul del Sinaí\"",
+      "description": "La historia transcurre durante la grabación de un piloto para una serie destinada a plataformas de streaming. En medio del ensayo, los duendes tomarán para sí lo que era de otros, construyendo un relato histórico que recupere lo perdido. Invocando figuras de la iconografía popular; profetas, demonios y entidades sobrenaturales como posibles operaciones políticas, la…",
+      "date": "2026-12-05",
+      "end_date": null,
+      "time": "19:00",
+      "end_time": "20:30",
+      "venue": "Teatro del Parque",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/teatro-el-duende-azul-del-sinai/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/El_duende_azul_del_Sinai_PCdV_web_01.jpg",
+      "discovered_at": "2026-12-04T18:11:14",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/teatro-el-duende-azul-del-sinai/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "C7: Réquiem de guerra",
+      "description": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2026-12-06T18:02:26",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:02:26"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Ministro de las Culturas invita a visitar inédita exposición de Roberto Matta en Valparaíso",
+      "description": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/agendacultural/ministro-de-las-culturas-invita-a-visitar-inedita-exposicion-de-roberto-matta-en-valparaiso/",
+      "source_type": "aggregator",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/1dscf0307-450x300.jpg",
+      "discovered_at": "2026-12-06T18:02:31",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Agenda Cultural del Ministerio de las Culturas",
+          "url": "https://www.cultura.gob.cl/agendacultural/ministro-de-las-culturas-invita-a-visitar-inedita-exposicion-de-roberto-matta-en-valparaiso/",
+          "type": "aggregator",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:02:31"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
       "title": "El sonido de los polinizadores: Instalación sonora multiespecie",
       "description": "Las nuevas áreas verdes de GAM se abren a la escucha. Dirigido por Paula Aros Gho y con textos de Nona Fernández, un recorrido sonoro invita a caminar el jar...",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "end_date": "2026-12-13",
       "time": "09:00",
       "end_time": null,
@@ -2024,7 +2493,7 @@
       "access": null,
       "price_value": 0,
       "price_status": "free",
-      "status": "Reprogramado",
+      "status": "Confirmado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
       "source_type": "venue",
@@ -2032,7 +2501,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/PortadaPolizinadores.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": "2026-12-05T18:13:57",
+      "changed_at": "2026-12-06T18:02:54",
       "tags": [],
       "sources": [
         {
@@ -2041,7 +2510,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -2588,52 +3057,30 @@
           "source": "Centro Cultural Gabriela Mistral (GAM)",
           "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
           "changed_at": "2026-12-05T18:13:57"
-        }
-      ],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Clases de Red Yoga Infantil: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Actividades lúdicas significativas de yoga para niños/as y familiar que fortalece lazos armónicos y positivos entre los integrantes.",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "16:15",
-      "venue": "Centro Gabriela Mistral - GAM - Sala B2 (Edificio B, piso 2)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Comunidad",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/red-yoga-infantil/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/yoga-ninos.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
+        },
         {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/red-yoga-infantil/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "field": "date",
+          "old_value": "2026-12-05",
+          "new_value": "2026-12-06",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-06T18:02:54"
+        },
+        {
+          "field": "status",
+          "old_value": "Reprogramado",
+          "new_value": "Confirmado",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores/",
+          "changed_at": "2026-12-06T18:02:54"
         }
       ],
-      "changes": [],
       "region": "Metropolitana"
     },
     {
       "title": "Exposición \"Arte en fuga\"",
       "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "end_date": null,
       "time": "10:00",
       "end_time": "19:30",
@@ -2652,7 +3099,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-25T19:29:02",
+      "discovered_at": "2026-11-26T19:13:06",
       "changed_at": null,
       "tags": [],
       "sources": [
@@ -2662,7 +3109,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -2671,7 +3118,7 @@
     {
       "title": "Exposición \"Matta: Memorias de Guerra\"",
       "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "end_date": null,
       "time": "10:00",
       "end_time": "18:30",
@@ -2690,7 +3137,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-25T19:29:02",
+      "discovered_at": "2026-11-26T19:13:06",
       "changed_at": null,
       "tags": [],
       "sources": [
@@ -2700,387 +3147,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Yoga Integral nivel básico e intermedio: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Clase dirigida a personas de nivel básico e intermedio que buscan iniciarse en el yoga o profundizar progresivamente en su práctica. Cada sesión integra post...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "10:00",
-      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-nivel-basico-intermedio/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/20221113_MG_0134.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-17T18:44:57",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-nivel-basico-intermedio/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Yoga Iyengar para principiantes: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Una clase pensada principalmente para quienes están empezando -o quieren empezar- a practicar yoga. Basada en el método de Yoga Iyengar, se trata de una clas...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "10:00",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-lyengar-para-principiantes-2026/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/DSC_0655_-_Tania_Araya_Csaszar.f0179d23.fill-1200x630.jpg",
-      "discovered_at": "2026-11-16T19:47:36",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-lyengar-para-principiantes-2026/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Yoga integral para personas mayores y movilidad reducida: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Clase dirigida especialmente a personas mayores, personas con movilidad reducida y quienes buscan una práctica suave, accesible y consciente.Las sesiones int...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "11:15",
-      "end_time": "11:15",
-      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-para-personas-mayores-y-movilidad-reducida-26/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVO-YOGA_17.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-integral-para-personas-mayores-y-movilidad-reducida-26/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Yoga para la alineación y conciencia corporal: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "A través de las técnicas del Yoga Iyengar, esta clase explora la alineación y consciencia del cuerpo en la ejecución de cada asana (postura), para desarrolla...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "11:15",
-      "end_time": "11:15",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-para-la-alineacion26/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/DSC_0533_-_Tania_Araya_Csaszar.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-16T19:47:36",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/yoga-para-la-alineacion26/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Ashtanga Yoga: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Una práctica tradicional y estructurada que combina también el movimiento y la respiración a través de secuencias específicas de posturas. Mediante la repeti...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "12:30",
-      "end_time": "12:30",
-      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/ashtanga-yoga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/ashtanga-yoga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Yoga Multinivel: Un espacio para explorar tus posibilidades: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Una práctica dinámica y consciente, diseñada para que personas de distintos niveles de experiencia puedan compartir y disfrutar del yoga en un mismo espacio....",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "12:30",
-      "end_time": "12:30",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/clase-de-yoga-multinivel-26/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVO_YOGA_DOMINGO_8.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/clase-de-yoga-multinivel-26/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Masaje Thai: El arte de sanar a través del movimiento y el contacto: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Una experiencia de conexión y bienestar que nos invita a descubrir los principios del masaje Thai, una práctica ancestral que combina presiones, estiramiento...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "15:00",
-      "end_time": "15:00",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/taller-de-masaje-el-arte-de-sanar/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/taller-de-masaje-el-arte-de-sanar/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Sono, experiencia de relajación y armonización: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "SONO es una experiencia de relajación y armonización a través del sonido, la vibración y la visualización, que invita a pausar, soltar tensiones y conectar c...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "15:00",
-      "end_time": "16:15",
-      "venue": "Centro Gabriela Mistral - GAM - Hall A (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/sono/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVI_YOGA_SABADO_23.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/sono/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Vinyasa Yoga: Vivo Yoga 2026 | Presentado por SURA",
-      "description": "Una práctica dinámica y fluida que sincroniza movimiento y respiración, enlazando posturas a través de diferentes secuencias. Estás desarrollan fuerza, flexi...",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "16:15",
-      "end_time": "16:15",
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/vinyasa-yoga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/VIVO_YOGA_SABADO_7_.2e16d0ba.fill-1200x630.jpg",
-      "discovered_at": "2026-11-26T19:13:42",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/vinyasa-yoga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Teatro \"ENAI\"",
-      "description": "ENAI es el Festival y Encuentro de Artes Escénicas para la Comunidad Sorda de Chile, una instancia para compartir y aprender sobre Artes Escénicas hechas por personas Sordas de nuestro país y del mundo. ENAI es un espacio que busca que las y los artistas sordos puedan formarse profesionalmente y, además, dar a conocer su…",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "17:00",
-      "end_time": "19:30",
-      "venue": "Sala Estudio",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/teatro-enai/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/ENAI_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/teatro-enai/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3089,10 +3156,10 @@
     {
       "title": "Cortos en grande 2026",
       "description": "El festival regresa a GAM para celebrar 10 años con lo mejor del cortometraje nacional e internacional, homenajes a cineastas y actividades para conectar a n...",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "end_date": "2026-12-06",
-      "time": "18:00",
-      "end_time": null,
+      "time": "17:00",
+      "end_time": "17:00",
       "venue": "Centro Gabriela Mistral - GAM - Sala A1 (Edificio A, piso 1)",
       "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
       "commune": "Santiago",
@@ -3101,7 +3168,7 @@
       "access": null,
       "price_value": 0,
       "price_status": "free",
-      "status": "Confirmado",
+      "status": "Reprogramado",
       "source": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
       "source_type": "venue",
@@ -3109,7 +3176,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/CortosEnGrande_1.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-12-02T07:06:14",
-      "changed_at": "2026-12-05T18:13:57",
+      "changed_at": "2026-12-06T18:02:54",
       "tags": [],
       "sources": [
         {
@@ -3118,7 +3185,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [
@@ -3161,203 +3228,33 @@
           "source": "Centro Cultural Gabriela Mistral (GAM)",
           "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
           "changed_at": "2026-12-05T18:13:57"
+        },
+        {
+          "field": "date",
+          "old_value": "2026-12-05",
+          "new_value": "2026-12-06",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
+          "changed_at": "2026-12-06T18:02:54"
+        },
+        {
+          "field": "time",
+          "old_value": "18:00",
+          "new_value": "17:00",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
+          "changed_at": "2026-12-06T18:02:54"
+        },
+        {
+          "field": "status",
+          "old_value": "Confirmado",
+          "new_value": "Reprogramado",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/cortos-en-grande-2026/",
+          "changed_at": "2026-12-06T18:02:54"
         }
       ],
       "region": "Metropolitana"
-    },
-    {
-      "title": "C7: Réquiem de guerra",
-      "description": null,
-      "date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "time": "19:00",
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Santiago",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Teatro Municipal de Santiago",
-          "url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:13:28"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Teatro \"El duende azul del Sinaí\"",
-      "description": "La historia transcurre durante la grabación de un piloto para una serie destinada a plataformas de streaming. En medio del ensayo, los duendes tomarán para sí lo que era de otros, construyendo un relato histórico que recupere lo perdido. Invocando figuras de la iconografía popular; profetas, demonios y entidades sobrenaturales como posibles operaciones políticas, la…",
-      "date": "2026-12-05",
-      "end_date": null,
-      "time": "19:00",
-      "end_time": "20:30",
-      "venue": "Teatro del Parque",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/teatro-el-duende-azul-del-sinai/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/El_duende_azul_del_Sinai_PCdV_web_01.jpg",
-      "discovered_at": "2026-12-04T18:11:14",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/teatro-el-duende-azul-del-sinai/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Ministro de las Culturas invita a visitar inédita exposición de Roberto Matta en Valparaíso",
-      "description": null,
-      "date": "2026-12-06",
-      "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Por confirmar",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/ministro-de-las-culturas-invita-a-visitar-inedita-exposicion-de-roberto-matta-en-valparaiso/",
-      "source_type": "aggregator",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/1dscf0307-450x300.jpg",
-      "discovered_at": "2026-12-05T18:13:15",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Agenda Cultural del Ministerio de las Culturas",
-          "url": "https://www.cultura.gob.cl/agendacultural/ministro-de-las-culturas-invita-a-visitar-inedita-exposicion-de-roberto-matta-en-valparaiso/",
-          "type": "aggregator",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:13:15"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-06",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-26T19:13:06",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-06",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-26T19:13:06",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-05T18:12:52"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
     },
     {
       "title": "Música Lanzamiento disco “Amor y Memoria” de A veces Millä",
@@ -3391,7 +3288,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3429,7 +3326,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3457,7 +3354,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3469,7 +3366,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -3507,7 +3404,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3545,7 +3442,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3583,7 +3480,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3611,7 +3508,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://i0.wp.com/cclm.idastage.com/web/wp-content/uploads/2020/12/andaki.jpg?fit=2100%2C900&ssl=1",
-      "discovered_at": "2026-12-05T18:13:20",
+      "discovered_at": "2026-12-06T18:02:14",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3623,7 +3520,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:20"
+          "seen_at": "2026-12-06T18:02:14"
         }
       ],
       "changes": [],
@@ -3661,7 +3558,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3699,7 +3596,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3727,7 +3624,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/gam-450x300.jpeg",
-      "discovered_at": "2026-12-05T18:13:15",
+      "discovered_at": "2026-12-06T18:02:31",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3739,7 +3636,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:15"
+          "seen_at": "2026-12-06T18:02:31"
         }
       ],
       "changes": [],
@@ -3777,7 +3674,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3815,7 +3712,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3853,7 +3750,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -3881,7 +3778,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/11/foto-2-450x300.jpeg",
-      "discovered_at": "2026-12-05T18:13:15",
+      "discovered_at": "2026-12-06T18:02:31",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3893,7 +3790,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:15"
+          "seen_at": "2026-12-06T18:02:31"
         }
       ],
       "changes": [],
@@ -3921,7 +3818,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Pulso-lirico_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-05T18:13:38",
+      "discovered_at": "2026-12-06T18:02:38",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -3933,7 +3830,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:38"
+          "seen_at": "2026-12-06T18:02:38"
         }
       ],
       "changes": [],
@@ -3971,7 +3868,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4009,7 +3906,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4022,7 +3919,7 @@
       "end_date": "2026-12-13",
       "time": "11:00",
       "end_time": null,
-      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Oriente",
       "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
       "commune": "Santiago",
       "category": "Cultura",
@@ -4038,7 +3935,7 @@
       "official": true,
       "image_url": "https://gam.cl/media/images/PortadaPerioscopioGAM.2e16d0ba.fill-1200x630.png",
       "discovered_at": "2026-11-01T03:51:11",
-      "changed_at": null,
+      "changed_at": "2026-12-06T18:02:54",
       "tags": [],
       "sources": [
         {
@@ -4047,15 +3944,24 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         },
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
           "url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio-26/",
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
-      "changes": [],
+      "changes": [
+        {
+          "field": "venue",
+          "old_value": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+          "new_value": "Centro Gabriela Mistral - GAM - Plaza Oriente",
+          "source": "Centro Cultural Gabriela Mistral (GAM)",
+          "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio/",
+          "changed_at": "2026-12-06T18:02:54"
+        }
+      ],
       "region": "Metropolitana"
     },
     {
@@ -4090,7 +3996,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4118,7 +4024,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4130,7 +4036,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4168,7 +4074,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:14:18"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4196,7 +4102,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4208,7 +4114,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4246,7 +4152,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4284,7 +4190,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4322,7 +4228,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4350,7 +4256,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4362,7 +4268,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4390,7 +4296,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4402,7 +4308,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4440,7 +4346,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4478,7 +4384,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4506,7 +4412,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:14:02",
+      "discovered_at": "2026-12-06T18:03:01",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4518,7 +4424,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:14:02"
+          "seen_at": "2026-12-06T18:03:01"
         }
       ],
       "changes": [],
@@ -4556,7 +4462,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:14:18"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4594,7 +4500,45 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
+        }
+      ],
+      "changes": [],
+      "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición \"Arte en fuga\"",
+      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
+      "date": "2026-12-17",
+      "end_date": null,
+      "time": "10:00",
+      "end_time": "19:30",
+      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
+      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
+      "commune": "Valparaíso",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Confirmado",
+      "source": "Parque Cultural de Valparaíso",
+      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
+      "discovered_at": "2026-12-06T18:03:17",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Parque Cultural de Valparaíso",
+          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2026-12-06T18:03:17"
         }
       ],
       "changes": [],
@@ -4632,7 +4576,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4670,7 +4614,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4698,7 +4642,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:14:02",
+      "discovered_at": "2026-12-06T18:03:01",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4710,7 +4654,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:14:02"
+          "seen_at": "2026-12-06T18:03:01"
         }
       ],
       "changes": [],
@@ -4748,7 +4692,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4776,7 +4720,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4788,7 +4732,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4826,7 +4770,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4864,7 +4808,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4902,7 +4846,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -4930,7 +4874,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -4942,7 +4886,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -4980,7 +4924,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -5008,7 +4952,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5020,7 +4964,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -5048,7 +4992,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Teatro-a-mil_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-05T18:13:38",
+      "discovered_at": "2026-12-06T18:02:38",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5060,7 +5004,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:38"
+          "seen_at": "2026-12-06T18:02:38"
         }
       ],
       "changes": [],
@@ -5088,7 +5032,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-05T18:13:28",
+      "discovered_at": "2026-12-06T18:02:26",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5100,7 +5044,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:13:28"
+          "seen_at": "2026-12-06T18:02:26"
         }
       ],
       "changes": [],
@@ -5138,7 +5082,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-05T18:12:52"
+          "seen_at": "2026-12-06T18:01:55"
         }
       ],
       "changes": [],
@@ -5149,8 +5093,8 @@
     {
       "source_name": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:15",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:31",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 24,
@@ -5163,22 +5107,22 @@
     {
       "source_name": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:57",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:54",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 13,
+      "events_found": 4,
       "events_inserted": 0,
-      "events_merged": 2,
+      "events_merged": 3,
       "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:20",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:14",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -5191,8 +5135,8 @@
     {
       "source_name": "ChileCultura (Ministerio de las Culturas)",
       "source_url": "https://chilecultura.gob.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:12:58",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:01:57",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -5205,13 +5149,13 @@
     {
       "source_name": "Matucana 100",
       "source_url": "https://www.m100.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:38",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:38",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 3,
-      "events_inserted": 3,
+      "events_found": 2,
+      "events_inserted": 2,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -5219,13 +5163,13 @@
     {
       "source_name": "Parque Cultural de Valparaíso",
       "source_url": "https://parquecultural.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:14:18",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:03:17",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 40,
-      "events_inserted": 10,
+      "events_found": 37,
+      "events_inserted": 9,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -5233,8 +5177,8 @@
     {
       "source_name": "Teatro Municipal de Santiago",
       "source_url": "https://www.municipal.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:28",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:26",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -5247,8 +5191,8 @@
     {
       "source_name": "Teatro Municipal de Temuco",
       "source_url": "https://www.teatromunicipaltemuco.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:13:49",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:02:48",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -5261,8 +5205,8 @@
     {
       "source_name": "Teatro Regional del Maule",
       "source_url": "https://www.teatroregional.cl/",
-      "started_at": "2026-12-05T18:12:52",
-      "finished_at": "2026-12-05T18:14:02",
+      "started_at": "2026-12-06T18:01:55",
+      "finished_at": "2026-12-06T18:03:01",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 17,
@@ -5275,64 +5219,64 @@
   ],
   "source_state": {
     "Agenda Cultural del Ministerio de las Culturas": {
-      "last_checked_at": "2026-12-05T18:13:15",
-      "last_success_at": "2026-12-05T18:13:15",
+      "last_checked_at": "2026-12-06T18:02:31",
+      "last_success_at": "2026-12-06T18:02:31",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Centro Cultural Gabriela Mistral (GAM)": {
-      "last_checked_at": "2026-12-05T18:13:57",
-      "last_success_at": "2026-12-05T18:13:57",
+      "last_checked_at": "2026-12-06T18:02:54",
+      "last_success_at": "2026-12-06T18:02:54",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Centro Cultural La Moneda": {
-      "last_checked_at": "2026-12-05T18:13:20",
-      "last_success_at": "2026-12-05T18:13:20",
+      "last_checked_at": "2026-12-06T18:02:14",
+      "last_success_at": "2026-12-06T18:02:14",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "ChileCultura (Ministerio de las Culturas)": {
-      "last_checked_at": "2026-12-05T18:12:58",
+      "last_checked_at": "2026-12-06T18:01:57",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 32,
+      "consecutive_failures": 33,
       "refresh_interval_hours": 24
     },
     "Matucana 100": {
-      "last_checked_at": "2026-12-05T18:13:38",
-      "last_success_at": "2026-12-05T18:13:38",
+      "last_checked_at": "2026-12-06T18:02:38",
+      "last_success_at": "2026-12-06T18:02:38",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Parque Cultural de Valparaíso": {
-      "last_checked_at": "2026-12-05T18:14:18",
-      "last_success_at": "2026-12-05T18:14:18",
+      "last_checked_at": "2026-12-06T18:03:17",
+      "last_success_at": "2026-12-06T18:03:17",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Santiago": {
-      "last_checked_at": "2026-12-05T18:13:28",
-      "last_success_at": "2026-12-05T18:13:28",
+      "last_checked_at": "2026-12-06T18:02:26",
+      "last_success_at": "2026-12-06T18:02:26",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Temuco": {
-      "last_checked_at": "2026-12-05T18:13:49",
-      "last_success_at": "2026-12-05T18:13:49",
+      "last_checked_at": "2026-12-06T18:02:48",
+      "last_success_at": "2026-12-06T18:02:48",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Regional del Maule": {
-      "last_checked_at": "2026-12-05T18:14:02",
-      "last_success_at": "2026-12-05T18:14:02",
+      "last_checked_at": "2026-12-06T18:03:01",
+      "last_success_at": "2026-12-06T18:03:01",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -5340,76 +5284,6 @@
   },
   "skipped_by_cadence": [],
   "possible_events": [
-    {
-      "title": "4, 5 y 6 de diciembre · 20:00 horas· Carpa Teatro Trashumantes, Temuco. Estreno oficial.",
-      "raw_text": "4, 5 y 6 de diciembre · 20:00 horas· Carpa Teatro Trashumantes, Temuco. Estreno oficial.",
-      "date": "2026-12-05",
-      "commune": "Temuco",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "La Araucanía"
-    },
-    {
-      "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
-      "raw_text": "La compañía presenta su segunda obra el 4, 5 y 6 de diciembre, a las 20:00 hrs, en Carpa Teatro Trashumantes. Cinco actantes llevan a escena una investigación sobre el cuerpo y la mirada que comenzó en 2024 con el apoyo de Iberescena",
-      "date": "2026-12-05",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "5 y 6 de diciembre",
-      "raw_text": "5 y 6 de diciembre",
-      "date": "2026-12-05",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "5 y 6 de diciembre ·",
-      "raw_text": "5 y 6 de diciembre ·",
-      "date": "2026-12-05",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Sábado 5 de diciembre – 19:00 horas / Serie C1",
-      "raw_text": "Sábado 5 de diciembre – 19:00 horas / Serie C1",
-      "date": "2026-12-05",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
-    {
-      "title": "FECHA 📆 SÁBADO 05 DE DICIEMBRE DE 2026 HORA 🕣 21:00 HRS. (APERTURA DE PUERTAS DESDE LAS...",
-      "raw_text": "FECHA 📆 SÁBADO 05 DE DICIEMBRE DE 2026 HORA 🕣 21:00 HRS. (APERTURA DE PUERTAS DESDE LAS...",
-      "date": "2026-12-05",
-      "commune": "Talca",
-      "source": "Teatro Regional del Maule",
-      "source_url": "https://www.teatroregional.cl/archivo/category/eventos-especiales",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Maule"
-    },
-    {
-      "title": "FECHA 📆 SÁBADO 05 DE DICIEMBRE DE 2026 HORA 🕣 21:00 HRS. (APERTURA DE PUERTAS DESDE...",
-      "raw_text": "FECHA 📆 SÁBADO 05 DE DICIEMBRE DE 2026 HORA 🕣 21:00 HRS. (APERTURA DE PUERTAS DESDE...",
-      "date": "2026-12-05",
-      "commune": "Talca",
-      "source": "Teatro Regional del Maule",
-      "source_url": "https://www.teatroregional.cl/archivo/category/eventos-especiales",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Maule"
-    },
     {
       "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
       "raw_text": "La muestra “Matta: Memorias de guerra” podrá ser visitada en toda su extensión hasta el 6 de diciembre en la Galería de Artes Visuales, ubicada en el 3º nivel del Edificio de Difusión. Estará abierta de martes a domingo, de 10.00 a 18.30 horas. El acceso será liberado para estudiantes universitarios, personas con discapacidad más acompañante y personas mayores. La entrada general será de $1.000 para chilenos y $3.000 para extranjeros.",
