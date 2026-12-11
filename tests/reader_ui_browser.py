@@ -45,8 +45,12 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(self.errors, [])
 
     async def toggle_view_options(self):
-        button = self.page.locator('#view-options-toggle')
-        if not await button.is_visible():
+        mobile = await self.page.evaluate("!matchMedia('(min-width: 1024px)').matches")
+        container = '#nav-tools' if mobile else '#header-actions'
+        # Resize may be reflected in CSS before the media-change handler moves the controls.
+        button = self.page.locator(container + ' #view-options-toggle')
+        await button.wait_for(state='attached')
+        if mobile and not await button.is_visible():
             await self.page.locator('#menu-toggle').click()
         await button.click()
 
@@ -81,6 +85,53 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
             body = Path(folder, 'index.html').read_text()
         await self.page.route('**/?dense-reading=1', lambda route: route.fulfill(content_type='text/html', body=body))
         await self.page.goto(self.url + '?dense-reading=1')
+
+    async def test_shared_reading_preferences_follow_changes_in_a_second_tab(self):
+        today = await self.context.new_page()
+        await today.route('**/reading-pages.js', lambda route: route.fulfill(path=ROOT / 'static' / 'reading-pages.js'))
+        try:
+            await today.goto(self.url + 'hoy.html')
+            from playwright.async_api import expect
+            await today.locator('#reading-size').select_option('large')
+            await expect(self.page.locator('#contenido')).to_have_attribute('data-text-size', 'large')
+            await today.locator('#reading-theme, #theme-toggle').first.click()
+            await expect(self.page.locator('html')).to_have_attribute('data-theme', 'dark')
+            await self.toggle_view_options()
+            await self.page.locator('#text-size').select_option('small')
+            await expect(today.locator('#reading-size')).to_have_value('small')
+            await self.page.locator('#theme-select').select_option('system')
+            await expect(today.locator('html')).to_have_attribute('data-theme', 'light')
+            await self.page.evaluate('localStorage.clear()')
+            await expect(today.locator('#reading-size')).to_have_value('normal')
+        finally:
+            await today.close()
+
+    async def test_reading_controls_preserve_unrelated_preferences_from_other_tabs(self):
+        from playwright.async_api import expect
+
+        await self.toggle_view_options()
+        second = await self.context.new_page()
+        try:
+            await second.goto(self.url)
+            toggle = second.locator("#view-options-toggle")
+            if not await toggle.is_visible():
+                await second.locator("#menu-toggle").click()
+            await toggle.click()
+
+            # A column change in a stale tab must not erase the other tab's limit.
+            await self.page.locator("#cards-per-section").select_option("24")
+            await second.locator("#column-count").select_option("3")
+            await expect(second.locator("#column-count")).to_have_value("3")
+            self.assertEqual(await second.evaluate(
+                "() => localStorage.getItem('noticias:section-limit:v1')"), "24")
+
+            # Symmetric case: editing the limit cannot silently reset columns.
+            await self.page.locator("#cards-per-section").select_option("12")
+            await second.reload()
+            await expect(second.locator("#column-count")).to_have_value("3")
+            await expect(second.locator("#cards-per-section")).to_have_value("12")
+        finally:
+            await second.close()
 
     async def test_mobile_view_settings_open_inside_the_visible_drawer(self):
         for width in (320, 390, 768):
@@ -278,6 +329,22 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(await self.page.locator('#cards-per-section').input_value(), '12')
         self.assertEqual(await self.page.locator('#contenido').get_attribute('data-columns'), '3')
         self.assertEqual(await grid.locator('.feature:visible,.compact-list>li:visible').count(), 12)
+
+    async def test_show_more_keyboard_focuses_first_revealed_headline(self):
+        for width in (390, 1440):
+            await self.page.set_viewport_size({'width': width, 'height': 844})
+            await self.page.goto(self.url)
+            await self.dense_reading_fixture(count=17)
+            grid = self.page.locator('#noticias-nacional')
+            more = self.page.locator('[data-show-more][aria-controls="noticias-nacional"]')
+            for key in ('Enter', 'Space'):
+                headline = grid.locator('[data-extra] h3 a, [data-extra] > a').first
+                href = await headline.get_attribute('href')
+                await more.focus()
+                await self.page.keyboard.press(key)
+                self.assertEqual(await self.page.evaluate('document.activeElement.getAttribute("href")'), href, (width, key))
+            self.assertFalse(await more.is_visible())
+            await self.page.unroute('**/?dense-reading=1')
 
     async def test_filters_and_show_more_use_the_selected_section_limit(self):
         await self.dense_reading_fixture()
@@ -1367,6 +1434,20 @@ class ReaderBrowserTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(await self.page.locator('#site-nav').is_visible())
         self.assertFalse(await self.page.locator('#nav-backdrop').is_visible())
         self.assertTrue(await self.page.evaluate("document.activeElement.matches('[data-carousel-pause]')"))
+
+    async def test_sidebar_resize_returns_focus_only_when_a_sidebar_control_disappears(self):
+        for selector in ("#site-nav a", "#sidebar-edge", "#search-toggle"):
+            with self.subTest(control=selector):
+                await self.page.set_viewport_size({"width": 1440, "height": 900})
+                await self.page.locator("#header-actions #view-options-toggle").wait_for(state="attached")
+                control = self.page.locator(selector).first
+                await control.focus()
+                self.assertTrue(await control.evaluate("el => document.activeElement === el"))
+                await self.page.set_viewport_size({"width": 390, "height": 850})
+                await self.page.locator("#nav-tools #view-options-toggle").wait_for(state="attached")
+                expected = selector if selector == "#search-toggle" else "#menu-toggle"
+                await self.page.wait_for_function("id => document.activeElement.id === id", arg=expected[1:])
+                self.assertEqual(await self.page.locator("#menu-toggle").get_attribute("aria-expanded"), "false")
 
     async def test_reopening_scrolled_mobile_menu_keeps_focused_link_visible(self):
         await self.page.set_viewport_size({'width':844,'height':390})

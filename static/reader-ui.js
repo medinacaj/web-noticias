@@ -20,6 +20,11 @@
     navTools.hidden = desktop.matches;
     if (movingFocus) (desktop.matches ? (focusInPanel ? viewToggle : active) : menu).focus({preventScroll:true});
   }
+  var placedForDesktop = desktop.matches;
+  var sidebarHeldFocus = false;
+  function trackSidebarFocus(event) {
+    sidebarHeldFocus = !!nav && (nav.contains(event.target) || event.target === edge);
+  }
   placeTools();
   function remember(key, value) {
     try { localStorage.setItem(key, value); } catch (error) {}
@@ -48,9 +53,21 @@
       if (firstSection) firstSection.focus({preventScroll: true});
     }
   }
+  function syncMenuLayout() {
+    if (placedForDesktop === desktop.matches) return;
+    // CSS can hide the desktop sidebar and let the browser clear focus before
+    // matchMedia fires. Move only focus that belonged to the disappearing UI.
+    var active = d.activeElement;
+    var returningToMenu = !desktop.matches && (nav.contains(active) || active === edge
+      || (active === d.body && sidebarHeldFocus));
+    placedForDesktop = desktop.matches;
+    placeTools(); nav.classList.remove("open"); renderMenu();
+    if (returningToMenu) menu.focus({preventScroll:true});
+  }
   window.NewsReader = {setMenu: setMenu};
   if (menu && nav) {
     menu.addEventListener("click", function () {
+      syncMenuLayout();
       if (desktop.matches) {
         root.dataset.sidebar = root.dataset.sidebar === "hidden" ? "visible" : "hidden";
         remember("noticias:sidebar:v1", root.dataset.sidebar);
@@ -91,15 +108,15 @@
         setMenu(false); menu.focus();
       }
     });
+    d.addEventListener("pointerdown", trackSidebarFocus);
     d.addEventListener("focusin", function (event) {
+      trackSidebarFocus(event);
       if (!desktop.matches && nav.classList.contains("open")
           && !event.target.closest("#site-nav,#menu-toggle,#sidebar-edge,.site-header")) {
         setMenu(false);
       }
     });
-    desktop.addEventListener("change", function () {
-      placeTools(); nav.classList.remove("open"); renderMenu();
-    });
+    desktop.addEventListener("change", syncMenuLayout);
     renderMenu();
   }
 
@@ -132,6 +149,17 @@
   });
   systemTheme.addEventListener("change", function () { applyTheme(root.dataset.themePreference); });
   applyTheme(root.dataset.themePreference || "light");
+  function refreshStoredTheme(event) {
+    try {
+      if (event.type === "storage" && (event.storageArea !== localStorage
+          || (event.key !== null && event.key !== "noticias:theme:v1"))) return;
+      applyTheme(localStorage.getItem("noticias:theme:v1") || "light");
+    } catch (error) {}
+  }
+  window.addEventListener("storage", refreshStoredTheme);
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) refreshStoredTheme(event);
+  });
 
   d.querySelectorAll("[data-carousel]").forEach(function (carousel) {
     var track = carousel.querySelector(".breaking-track");
