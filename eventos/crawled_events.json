@@ -1,16 +1,16 @@
 {
   "_notes": "Generado por actualizar.py. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-14T01:09:02",
+  "generated_at": "2026-12-15T06:50:00",
   "summary": {
-    "sources_attempted": 55,
-    "sources_ok": 44,
-    "sources_failed": 11,
-    "events_found": 1,
-    "events_inserted": 0,
+    "sources_attempted": 40,
+    "sources_ok": 28,
+    "sources_failed": 12,
+    "events_found": 2,
+    "events_inserted": 1,
     "events_merged": 0,
-    "possible_events": 35,
-    "quarantined_candidates": 1,
-    "candidates": 1,
+    "possible_events": 12,
+    "quarantined_candidates": 30,
+    "candidates": 0,
     "revalidation_attempts": 1,
     "revalidated_ok": 1,
     "errors": [
@@ -27,6 +27,10 @@
         "error": "HTTP 403"
       },
       {
+        "source": "Municipalidad de Santa Juana",
+        "error": "HTTP 403"
+      },
+      {
         "source": "Municipalidad de Lebu",
         "error": "HTTP 403"
       },
@@ -39,6 +43,10 @@
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
       },
       {
+        "source": "Municipalidad de Hualqui",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
+      },
+      {
         "source": "Municipalidad de Antuco",
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
       },
@@ -47,19 +55,25 @@
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
       },
       {
-        "source": "Municipalidad de Chiguayante",
-        "error": "URLError: <urlopen error timed out>"
+        "source": "Municipalidad de Santa Bárbara",
+        "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       },
       {
         "source": "Municipalidad de Curanilahue",
         "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
-      },
-      {
-        "source": "Municipalidad de Alto Biobío",
-        "error": "URLError: <urlopen error timed out>"
       }
     ],
-    "skipped_by_cadence": 0
+    "feeds": [
+      {
+        "source": "Municipalidad de Arauco",
+        "feeds": [
+          "https://muniarauco.cl/eventos/?ical=1",
+          "https://muniarauco.cl/wp-json/tribe/events/v1/events?per_page=50",
+          "https://muniarauco.cl/?post_type=tribe_events&ical=1&eventDisplay=list"
+        ]
+      }
+    ],
+    "skipped_by_cadence": 15
   },
   "events": [
     {
@@ -94,118 +108,7 @@
           "type": "ticketing",
           "priority": 2,
           "official": false,
-          "seen_at": "2026-12-14T01:02:50"
-        }
-      ],
-      "changes": []
-    },
-    {
-      "title": "Teatro en el barrio",
-      "description": "Teatro en nuestros barrios",
-      "date": "2026-11-13",
-      "end_date": "2026-11-14",
-      "time": "19:30",
-      "end_time": null,
-      "venue": "Cancha Magallanes",
-      "address": "Cancha Magallanes, Chiguayante, Biobío, Chile",
-      "commune": "Chiguayante",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/Chgte/?actividad=teatro-en-el-barrio",
-      "source_type": "municipal",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://chiguayante.cl/Chgte/wp-content/uploads/2026/11/896006030_29131324106507435_866829153308902045_n.jpg",
-      "discovered_at": "2026-11-13T17:15:11",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Municipalidad de Chiguayante",
-          "url": "https://chiguayante.cl/Chgte/?actividad=teatro-en-el-barrio",
-          "type": "municipal",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-14T01:02:50"
-        }
-      ],
-      "changes": []
-    },
-    {
-      "title": "Ensayo Paes",
-      "description": null,
-      "date": "2026-11-14",
-      "end_date": null,
-      "time": "08:30",
-      "end_time": null,
-      "venue": "Colegio Andres Bello",
-      "address": "Colegio Andres Bello, Chiguayante, Biobío, Chile",
-      "commune": "Chiguayante",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/Chgte/?actividad=ensayo-paes",
-      "source_type": "municipal",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://chiguayante.cl/Chgte/wp-content/uploads/2026/11/896842274_1816444962925598_7379338059073393046_n.jpg",
-      "discovered_at": "2026-11-12T17:37:57",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Municipalidad de Chiguayante",
-          "url": "https://chiguayante.cl/Chgte/?actividad=ensayo-paes",
-          "type": "municipal",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-14T01:02:50"
-        }
-      ],
-      "changes": []
-    },
-    {
-      "title": "Mountain Bike Familiar",
-      "description": null,
-      "date": "2026-11-14",
-      "end_date": null,
-      "time": "10:30",
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Chiguayante",
-      "category": "Comunidad",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/Chgte/?actividad=mountain-bike-familiar",
-      "source_type": "municipal",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://chiguayante.cl/Chgte/wp-content/uploads/2026/11/895793125_1866217901214190_2576376486199391635_n.jpg",
-      "discovered_at": "2026-11-12T17:37:57",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Municipalidad de Chiguayante",
-          "url": "https://chiguayante.cl/Chgte/?actividad=mountain-bike-familiar",
-          "type": "municipal",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -242,7 +145,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -279,7 +182,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -316,7 +219,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -353,7 +256,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -390,7 +293,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -427,7 +330,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-14T01:02:50"
+          "seen_at": "2026-12-15T06:44:58"
         }
       ],
       "changes": []
@@ -435,38 +338,10 @@
   ],
   "runs": [
     {
-      "source_name": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:09:01",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 13,
-      "error": null
-    },
-    {
-      "source_name": "Biobío Cultura (Seremi) — RSS",
-      "source_url": "https://www.cultura.gob.cl/feed/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:35",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "Corcudec (Teatro UdeC)",
       "source_url": "https://www.corcudec.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:31",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:26",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -479,8 +354,8 @@
     {
       "source_name": "Corcudec / Teatro Universidad de Concepción — Ticketplus",
       "source_url": "https://ticketplus.cl/c/corporacion-cultural-universidad-de-concepcion",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:21",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:15",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -491,52 +366,10 @@
       "error": null
     },
     {
-      "source_name": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/cultura",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:26",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/los_angeles/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:32",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Extensión Universidad del Bío-Bío",
-      "source_url": "https://extension.ubiobio.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:59",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "Festival Internacional de Teatro del Biobío (FTB)",
       "source_url": "https://ftb.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:36",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:24",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 15,
@@ -547,41 +380,13 @@
       "error": null
     },
     {
-      "source_name": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:09",
+      "source_name": "Municipalidad de Alto Biobío",
+      "source_url": "https://munialtobiobio.cl/",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:53",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:28",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 9,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 7,
-      "error": null
-    },
-    {
-      "source_name": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:52",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 23,
+      "pages_fetched": 21,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -589,24 +394,10 @@
       "error": null
     },
     {
-      "source_name": "Municipalidad de Alto Biobío",
-      "source_url": "https://munialtobiobio.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:42",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
       "source_name": "Municipalidad de Antuco",
       "source_url": "https://www.antuco.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:23",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:26",
       "ok": 0,
       "http_status": 200,
       "pages_fetched": 0,
@@ -619,13 +410,13 @@
     {
       "source_name": "Municipalidad de Arauco",
       "source_url": "https://muniarauco.cl/cultura/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:46",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:32",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
+      "pages_fetched": 25,
+      "events_found": 1,
+      "events_inserted": 1,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -633,8 +424,8 @@
     {
       "source_name": "Municipalidad de Cabrero",
       "source_url": "https://www.cabrero.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:26",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:28",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -647,8 +438,8 @@
     {
       "source_name": "Municipalidad de Cañete",
       "source_url": "https://municanete.cl/v2/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:17",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:46:03",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -661,36 +452,36 @@
     {
       "source_name": "Municipalidad de Chiguayante",
       "source_url": "https://chiguayante.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:40",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:13",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 8,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
-      "error": "URLError: <urlopen error timed out>"
+      "possible_found": 1,
+      "error": null
     },
     {
       "source_name": "Municipalidad de Concepción",
       "source_url": "https://www.concepcion.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:19",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:23",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Municipalidad de Contulmo",
       "source_url": "https://www.contulmo.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:03",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:46:19",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 3,
@@ -703,8 +494,8 @@
     {
       "source_name": "Municipalidad de Coronel",
       "source_url": "https://www.coronel.cl/noticias/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:17",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:20",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 5,
@@ -717,8 +508,8 @@
     {
       "source_name": "Municipalidad de Curanilahue",
       "source_url": "https://www.curanilahue.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:41",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:29",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -731,11 +522,11 @@
     {
       "source_name": "Municipalidad de Florida",
       "source_url": "https://muniflorida.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:42",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:42",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 1,
+      "pages_fetched": 4,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -745,8 +536,8 @@
     {
       "source_name": "Municipalidad de Hualpén",
       "source_url": "http://www.hualpenciudad.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:37",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:38",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 18,
@@ -759,22 +550,22 @@
     {
       "source_name": "Municipalidad de Hualqui",
       "source_url": "https://www.munihualqui.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:34",
-      "ok": 1,
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:20",
+      "ok": 0,
       "http_status": 200,
-      "pages_fetched": 25,
+      "pages_fetched": 0,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 0,
-      "error": null
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
     },
     {
       "source_name": "Municipalidad de Laja",
       "source_url": "https://www.munilaja.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:49",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:55",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 10,
@@ -787,8 +578,8 @@
     {
       "source_name": "Municipalidad de Lebu",
       "source_url": "https://lebu.cl/eventos/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:03",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:46:56",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -801,8 +592,8 @@
     {
       "source_name": "Municipalidad de Los Álamos",
       "source_url": "https://munilosalamos.cl/categoria/noticias/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:03",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:46:56",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -815,8 +606,8 @@
     {
       "source_name": "Municipalidad de Los Ángeles",
       "source_url": "https://www.losangeles.cl/category/noticias/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:24",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:26",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 3,
@@ -829,25 +620,25 @@
     {
       "source_name": "Municipalidad de Lota",
       "source_url": "https://lota.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:45",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:46:56",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Municipalidad de Mulchén",
       "source_url": "https://www.munimulchen.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:30",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:45",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 1,
+      "pages_fetched": 6,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -857,8 +648,8 @@
     {
       "source_name": "Municipalidad de Nacimiento",
       "source_url": "https://www.nacimiento.cl/actividades",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:45",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:44",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
@@ -871,8 +662,8 @@
     {
       "source_name": "Municipalidad de Negrete",
       "source_url": "https://www.muninegrete.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:33",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:48:23",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 13,
@@ -885,8 +676,8 @@
     {
       "source_name": "Municipalidad de Penco",
       "source_url": "https://penco.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:09",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:15",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 5,
@@ -899,8 +690,8 @@
     {
       "source_name": "Municipalidad de Quilaco",
       "source_url": "https://www.quilaco.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:01",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:58",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -913,8 +704,8 @@
     {
       "source_name": "Municipalidad de Quilleco",
       "source_url": "https://municipalidadquilleco.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:13",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:48:01",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -927,8 +718,8 @@
     {
       "source_name": "Municipalidad de San Pedro de la Paz",
       "source_url": "https://www.sanpedrodelapaz.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:02:54",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:02",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -941,11 +732,11 @@
     {
       "source_name": "Municipalidad de San Rosendo",
       "source_url": "https://www.municipalidadsanrosendo.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:55",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:48:37",
       "ok": 1,
       "http_status": 200,
-      "pages_fetched": 15,
+      "pages_fetched": 16,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -955,36 +746,36 @@
     {
       "source_name": "Municipalidad de Santa Bárbara",
       "source_url": "https://www.santabarbara.cl/noticias/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:18",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:19",
+      "ok": 0,
+      "http_status": null,
+      "pages_fetched": 0,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 0,
-      "error": null
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source_name": "Municipalidad de Santa Juana",
       "source_url": "https://www.santajuana.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:47",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:23",
+      "ok": 0,
+      "http_status": 403,
+      "pages_fetched": 0,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 0,
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "source_name": "Municipalidad de Talcahuano",
       "source_url": "https://www.talcahuano.cl/actividades",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:01",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:09",
       "ok": 0,
       "http_status": null,
       "pages_fetched": 0,
@@ -997,8 +788,8 @@
     {
       "source_name": "Municipalidad de Tirúa",
       "source_url": "https://www.tirua.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:04:07",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:47:11",
       "ok": 0,
       "http_status": 200,
       "pages_fetched": 0,
@@ -1011,8 +802,8 @@
     {
       "source_name": "Municipalidad de Tomé",
       "source_url": "https://www.tome.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:03:10",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:45:14",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -1025,8 +816,8 @@
     {
       "source_name": "Municipalidad de Tucapel",
       "source_url": "https://www.munitucapel.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:05:45",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:48:30",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -1039,8 +830,8 @@
     {
       "source_name": "Municipalidad de Yumbel",
       "source_url": "https://yumbel.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:10",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:48:55",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 4,
@@ -1051,108 +842,24 @@
       "error": null
     },
     {
-      "source_name": "Noticias UdeC",
-      "source_url": "https://noticias.udec.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:22",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 11,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 4,
-      "error": null
-    },
-    {
-      "source_name": "Passline",
-      "source_url": "https://www.passline.com/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:51",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "PrimeTicket",
-      "source_url": "https://www.primeticket.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:20",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "PuntoTicket — todos los eventos",
       "source_url": "https://www.puntoticket.com/todos",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:07",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:50:00",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 4,
-      "error": null
-    },
-    {
-      "source_name": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:09:02",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:06",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 11,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:08:35",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 3,
       "error": null
     },
     {
       "source_name": "Teatro Biobío",
       "source_url": "https://teatrobiobio.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:28",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:14",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -1165,8 +872,8 @@
     {
       "source_name": "Teatro Biobío — Ticketplus",
       "source_url": "https://ticketplus.cl/en/companies/teatro-biobio",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:06:20",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:15",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -1179,29 +886,15 @@
     {
       "source_name": "Ticketplus — Región del Biobío",
       "source_url": "https://ticketplus.cl/en/states/region-del-bio-bio",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:11",
+      "started_at": "2026-12-15T06:44:58",
+      "finished_at": "2026-12-15T06:49:48",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
       "events_found": 1,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 6,
-      "error": null
-    },
-    {
-      "source_name": "TuAcceso",
-      "source_url": "https://www.tuacceso.cl/",
-      "started_at": "2026-12-14T01:02:50",
-      "finished_at": "2026-12-14T01:07:07",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 5,
       "error": null
     }
   ],
@@ -1221,15 +914,15 @@
       "refresh_interval_hours": 48
     },
     "Corcudec (Teatro UdeC)": {
-      "last_checked_at": "2026-12-14T01:06:31",
-      "last_success_at": "2026-12-14T01:06:31",
+      "last_checked_at": "2026-12-15T06:49:26",
+      "last_success_at": "2026-12-15T06:49:26",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Corcudec / Teatro Universidad de Concepción — Ticketplus": {
-      "last_checked_at": "2026-12-14T01:06:21",
-      "last_success_at": "2026-12-14T01:06:21",
+      "last_checked_at": "2026-12-15T06:49:15",
+      "last_success_at": "2026-12-15T06:49:15",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1256,8 +949,8 @@
       "refresh_interval_hours": 48
     },
     "Festival Internacional de Teatro del Biobío (FTB)": {
-      "last_checked_at": "2026-12-14T01:06:36",
-      "last_success_at": "2026-12-14T01:06:36",
+      "last_checked_at": "2026-12-15T06:49:24",
+      "last_success_at": "2026-12-15T06:49:24",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1284,232 +977,232 @@
       "refresh_interval_hours": 48
     },
     "Municipalidad de Alto Biobío": {
-      "last_checked_at": "2026-12-14T01:08:42",
-      "last_success_at": "2026-12-13T01:20:10",
-      "last_http_status": null,
-      "consecutive_failures": 1,
+      "last_checked_at": "2026-12-15T06:49:53",
+      "last_success_at": "2026-12-15T06:49:53",
+      "last_http_status": 200,
+      "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Antuco": {
-      "last_checked_at": "2026-12-14T01:04:23",
+      "last_checked_at": "2026-12-15T06:47:26",
       "last_success_at": null,
       "last_http_status": 200,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Arauco": {
-      "last_checked_at": "2026-12-14T01:03:46",
-      "last_success_at": "2026-12-14T01:03:46",
+      "last_checked_at": "2026-12-15T06:47:32",
+      "last_success_at": "2026-12-15T06:47:32",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cabrero": {
-      "last_checked_at": "2026-12-14T01:04:26",
-      "last_success_at": "2026-12-14T01:04:26",
+      "last_checked_at": "2026-12-15T06:47:28",
+      "last_success_at": "2026-12-15T06:47:28",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cañete": {
-      "last_checked_at": "2026-12-14T01:04:17",
-      "last_success_at": "2026-12-14T01:04:17",
+      "last_checked_at": "2026-12-15T06:46:03",
+      "last_success_at": "2026-12-15T06:46:03",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Chiguayante": {
-      "last_checked_at": "2026-12-14T01:05:40",
-      "last_success_at": "2026-11-24T20:12:49",
-      "last_http_status": null,
-      "consecutive_failures": 18,
+      "last_checked_at": "2026-12-15T06:45:13",
+      "last_success_at": "2026-12-15T06:45:13",
+      "last_http_status": 200,
+      "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Concepción": {
-      "last_checked_at": "2026-12-14T01:03:19",
-      "last_success_at": "2026-12-14T01:03:19",
+      "last_checked_at": "2026-12-15T06:45:23",
+      "last_success_at": "2026-12-15T06:45:23",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Contulmo": {
-      "last_checked_at": "2026-12-14T01:04:03",
-      "last_success_at": "2026-12-14T01:04:03",
+      "last_checked_at": "2026-12-15T06:46:19",
+      "last_success_at": "2026-12-15T06:46:19",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Coronel": {
-      "last_checked_at": "2026-12-14T01:03:17",
-      "last_success_at": "2026-12-14T01:03:17",
+      "last_checked_at": "2026-12-15T06:45:20",
+      "last_success_at": "2026-12-15T06:45:20",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Curanilahue": {
-      "last_checked_at": "2026-12-14T01:06:41",
+      "last_checked_at": "2026-12-15T06:49:29",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Florida": {
-      "last_checked_at": "2026-12-14T01:03:42",
-      "last_success_at": "2026-12-14T01:03:42",
+      "last_checked_at": "2026-12-15T06:45:42",
+      "last_success_at": "2026-12-15T06:45:42",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualpén": {
-      "last_checked_at": "2026-12-14T01:03:37",
-      "last_success_at": "2026-12-14T01:03:37",
+      "last_checked_at": "2026-12-15T06:45:38",
+      "last_success_at": "2026-12-15T06:45:38",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualqui": {
-      "last_checked_at": "2026-12-14T01:03:34",
+      "last_checked_at": "2026-12-15T06:47:20",
       "last_success_at": "2026-12-14T01:03:34",
       "last_http_status": 200,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Laja": {
-      "last_checked_at": "2026-12-14T01:04:49",
-      "last_success_at": "2026-12-14T01:04:49",
+      "last_checked_at": "2026-12-15T06:47:55",
+      "last_success_at": "2026-12-15T06:47:55",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lebu": {
-      "last_checked_at": "2026-12-14T01:04:03",
+      "last_checked_at": "2026-12-15T06:46:56",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Álamos": {
-      "last_checked_at": "2026-12-14T01:04:03",
+      "last_checked_at": "2026-12-15T06:46:56",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Ángeles": {
-      "last_checked_at": "2026-12-14T01:04:24",
-      "last_success_at": "2026-12-14T01:04:24",
+      "last_checked_at": "2026-12-15T06:47:26",
+      "last_success_at": "2026-12-15T06:47:26",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lota": {
-      "last_checked_at": "2026-12-14T01:03:45",
-      "last_success_at": "2026-12-14T01:03:45",
+      "last_checked_at": "2026-12-15T06:46:56",
+      "last_success_at": "2026-12-15T06:46:56",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Mulchén": {
-      "last_checked_at": "2026-12-14T01:04:30",
-      "last_success_at": "2026-12-14T01:04:30",
+      "last_checked_at": "2026-12-15T06:47:45",
+      "last_success_at": "2026-12-15T06:47:45",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Nacimiento": {
-      "last_checked_at": "2026-12-14T01:04:45",
-      "last_success_at": "2026-12-14T01:04:45",
+      "last_checked_at": "2026-12-15T06:47:44",
+      "last_success_at": "2026-12-15T06:47:44",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Negrete": {
-      "last_checked_at": "2026-12-14T01:05:33",
-      "last_success_at": "2026-12-14T01:05:33",
+      "last_checked_at": "2026-12-15T06:48:23",
+      "last_success_at": "2026-12-15T06:48:23",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Penco": {
-      "last_checked_at": "2026-12-14T01:03:09",
-      "last_success_at": "2026-12-14T01:03:09",
+      "last_checked_at": "2026-12-15T06:45:15",
+      "last_success_at": "2026-12-15T06:45:15",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilaco": {
-      "last_checked_at": "2026-12-14T01:05:01",
+      "last_checked_at": "2026-12-15T06:47:58",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilleco": {
-      "last_checked_at": "2026-12-14T01:05:13",
-      "last_success_at": "2026-12-14T01:05:13",
+      "last_checked_at": "2026-12-15T06:48:01",
+      "last_success_at": "2026-12-15T06:48:01",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Pedro de la Paz": {
-      "last_checked_at": "2026-12-14T01:02:54",
+      "last_checked_at": "2026-12-15T06:45:02",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Rosendo": {
-      "last_checked_at": "2026-12-14T01:05:55",
-      "last_success_at": "2026-12-14T01:05:55",
+      "last_checked_at": "2026-12-15T06:48:37",
+      "last_success_at": "2026-12-15T06:48:37",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Bárbara": {
-      "last_checked_at": "2026-12-14T01:06:18",
+      "last_checked_at": "2026-12-15T06:49:19",
       "last_success_at": "2026-12-14T01:06:18",
-      "last_http_status": 200,
-      "consecutive_failures": 0,
+      "last_http_status": null,
+      "consecutive_failures": 1,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Juana": {
-      "last_checked_at": "2026-12-14T01:03:47",
+      "last_checked_at": "2026-12-15T06:45:23",
       "last_success_at": "2026-12-14T01:03:47",
-      "last_http_status": 200,
-      "consecutive_failures": 0,
+      "last_http_status": 403,
+      "consecutive_failures": 1,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Talcahuano": {
-      "last_checked_at": "2026-12-14T01:03:01",
+      "last_checked_at": "2026-12-15T06:45:09",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tirúa": {
-      "last_checked_at": "2026-12-14T01:04:07",
+      "last_checked_at": "2026-12-15T06:47:11",
       "last_success_at": null,
       "last_http_status": 200,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tomé": {
-      "last_checked_at": "2026-12-14T01:03:10",
+      "last_checked_at": "2026-12-15T06:45:14",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 40,
+      "consecutive_failures": 41,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Tucapel": {
-      "last_checked_at": "2026-12-14T01:05:45",
-      "last_success_at": "2026-12-14T01:05:45",
+      "last_checked_at": "2026-12-15T06:48:30",
+      "last_success_at": "2026-12-15T06:48:30",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Yumbel": {
-      "last_checked_at": "2026-12-14T01:06:10",
-      "last_success_at": "2026-12-14T01:06:10",
+      "last_checked_at": "2026-12-15T06:48:55",
+      "last_success_at": "2026-12-15T06:48:55",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
@@ -1536,8 +1229,8 @@
       "refresh_interval_hours": 48
     },
     "PuntoTicket — todos los eventos": {
-      "last_checked_at": "2026-12-14T01:07:07",
-      "last_success_at": "2026-12-14T01:07:07",
+      "last_checked_at": "2026-12-15T06:50:00",
+      "last_success_at": "2026-12-15T06:50:00",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1564,22 +1257,22 @@
       "refresh_interval_hours": 48
     },
     "Teatro Biobío": {
-      "last_checked_at": "2026-12-14T01:06:28",
-      "last_success_at": "2026-12-14T01:06:28",
+      "last_checked_at": "2026-12-15T06:49:14",
+      "last_success_at": "2026-12-15T06:49:14",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Biobío — Ticketplus": {
-      "last_checked_at": "2026-12-14T01:06:20",
-      "last_success_at": "2026-12-14T01:06:20",
+      "last_checked_at": "2026-12-15T06:49:15",
+      "last_success_at": "2026-12-15T06:49:15",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Ticketplus — Región del Biobío": {
-      "last_checked_at": "2026-12-14T01:07:11",
-      "last_success_at": "2026-12-14T01:07:11",
+      "last_checked_at": "2026-12-15T06:49:48",
+      "last_success_at": "2026-12-15T06:49:48",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1592,71 +1285,24 @@
       "refresh_interval_hours": 48
     }
   },
-  "skipped_by_cadence": [],
+  "skipped_by_cadence": [
+    "Passline",
+    "TuAcceso",
+    "PrimeTicket",
+    "Noticias UdeC",
+    "Extensión Universidad del Bío-Bío",
+    "Ministerio de las Culturas — Agenda cultural",
+    "BioBioChile — Región del Biobío",
+    "Diario Concepción — Cultura",
+    "Sabes.cl",
+    "G5 Noticias",
+    "TVU Prensa",
+    "La Tribuna (Los Ángeles)",
+    "El Contraste (Los Ángeles)",
+    "Radio UdeC",
+    "Biobío Cultura (Seremi) — RSS"
+  ],
   "possible_events": [
-    {
-      "title": "Documentos Perdidos",
-      "raw_text": "Gran Hermano inauguró este miércoles su “Casa de Cristal” en el Mall Arauco Maipú, donde cuatro participantes —dos hombres y dos mujeres— convivirán por seis días en un espacio de 5 por 7 metros y con solo tres camas. Sus muros transparentes permitirán que los transeúntes observen el encierro y voten por ellos. La convivencia se transmitirá las 24 horas por YouTube y MiCHV hasta el 14 de diciembre, además de tener cobertura en televisión y plataformas digitales.",
-      "date": "2026-12-14",
-      "commune": "Arauco",
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/09/cuatro-participantes-tres-camas-y-un-bano-a-la-vista-asi-es-la-casa-de-cristal-de-gran-hermano.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Esta condición está prevista entre el sábado 12 y el lunes 14 de diciembre.",
-      "raw_text": "Esta condición está prevista entre el sábado 12 y el lunes 14 de diciembre.",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/medio-ambiente/2026/12/11/biobio-mantiene-alerta-preventiva-advierten-posibles-tornados-trombas-marinas-y-vientos-de-80-km-h.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Nevadas de hasta 30 centímetros en diciembre pronostican para la cordillera del Biobío",
-      "raw_text": "El reporte incorpora, asimismo, un aviso especial por la posibilidad de trombas marinas en sectores oceánicos y costeros entre las regiones del Biobío y Los Ríos, con vigencia desde las 6:00 horas del sábado hasta la medianoche del lunes 14 de diciembre.",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/medio-ambiente/2026/12/11/nevadas-de-hasta-30-centimetros-en-diciembre-pronostican-para-la-cordillera-del-biobio.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Universidad Católica vs. Everton en Claro Arena",
-      "raw_text": "Claro Arena Camino Las Flores 13000, Las Condes Las Condes",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "PuntoTicket — todos los eventos",
-      "source_url": "https://www.puntoticket.com/evento/universidad-catolica-vs-everton-definicionchile4?utm_medium=organic&utm_source=microformat",
-      "reason": "Evento estructurado sin comuna del Biobío identificable"
-    },
-    {
-      "title": "Lunes 14 de diciembre",
-      "raw_text": "Lunes 14 de diciembre",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/musica-a-la-carta/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 14 de diciembre",
-      "raw_text": "Lunes 14 de diciembre",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/un-paseo-por-la-musica/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Panoramas navideños en San Pedro de la Paz: Revisa las actividades, fechas y recorridos de la caravana",
-      "raw_text": "La primera actividad está programada para el lunes 14 de diciembre, a las 21:00 horas, cuando se realizará el encendido del árbol de Navidad en el Parque Laguna Grande. La iniciativa busca reunir a las familias sampedrinas en torno a una celebración que marca el inicio de las festividades de fin de año en la comuna.",
-      "date": "2026-12-14",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/11/panoramas-navidenos-en-san-pedro-de-la-paz-revisa-las-actividades-fechas-y-recorridos-de-la-caravana/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
     {
       "title": "Documentos Perdidos",
       "raw_text": "Chilevisión confirmó que la tercera temporada de Gran Hermano debutará el martes 15 de diciembre, tras el cierre de la “Casa de Cristal”. Conducido por José Miguel Viñuela, el reality reunirá a 20 participantes y tendrá transmisión 24/7 por DirecTV, DGO, YouTube y la app MiCHV. El ganador de la “Casa de Cristal” ocupará un cupo en el programa. En tanto, *Fiebre de Canto* tendrá su final el lunes 14, con cuatro finalistas y un ganador elegido por el público.",
@@ -2034,6 +1680,15 @@
       "source": "Municipalidad de Arauco",
       "source_url": "https://muniarauco.cl/evento/eleccion-club-deportivo-jorge-robledo/",
       "reason": "Proceso electoral/administrativo interno: verificar acceso público antes de difundir"
+    },
+    {
+      "title": "La feria estará abierta hasta el sábado 19 de diciembre, de 10:00 a 20:30 hrs.",
+      "raw_text": "La feria estará abierta hasta el sábado 19 de diciembre, de 10:00 a 20:30 hrs.",
+      "date": "2026-12-19",
+      "commune": "Concepción",
+      "source": "Municipalidad de Concepción",
+      "source_url": "https://concepcion.cl/feria-navidena-2026-ofrece-el-trabajo-de-50-emprendedores-penquistas/",
+      "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
       "title": "Astro en Teatro Coliseo",
@@ -2450,6 +2105,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "Chiguayante enciende su Árbol Navideño iluminando la feria de emprendedores locales",
+      "raw_text": "La actividad comenzó con la presentación de la obra de teatro “El Grinch de Chiguayante” y los villancicos interpretados por el Coro Infanto-juvenil de la comuna. Posteriormente, se realizó el encendido del árbol, que permanecerá instalado en la Plaza Cívica hasta el 2 de enero.",
+      "date": "2027-01-02",
+      "commune": "Chiguayante",
+      "source": "Municipalidad de Chiguayante",
+      "source_url": "https://chiguayante.cl/Chgte/?p=1659",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
       "title": "Mandala Sunset en Hotel Campanario",
       "raw_text": "Hotel Campanario Avenida del Mar 4600, lote 2D2, La Serena La Serena",
       "date": "2027-01-02",
@@ -2484,6 +2148,33 @@
       "source": "Noticias UdeC",
       "source_url": "https://noticias.udec.cl/escuela-de-verano-udec-2026-desplegara-mas-de-160-actividades-con-musica-artes-y-debate-desde-el-sur-del-mundo/",
       "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Facebrooklyn en Teatro Caupolicán",
+      "raw_text": "Teatro Caupolicán San Diego 850, Santiago Centro Santiago Centro",
+      "date": "2027-01-08",
+      "commune": null,
+      "source": "PuntoTicket — todos los eventos",
+      "source_url": "https://www.puntoticket.com/evento/facebrooklyn-teatro-caupolican-ene-2027?utm_medium=organic&utm_source=microformat",
+      "reason": "Evento estructurado sin comuna del Biobío identificable"
+    },
+    {
+      "title": "HESSE KASSEL en Cúpula Parque O'Higgins",
+      "raw_text": "Cúpula Parque O'Higgins Fábrica 1503, Santiago Centro Santiago Centro",
+      "date": "2027-01-08",
+      "commune": null,
+      "source": "PuntoTicket — todos los eventos",
+      "source_url": "https://www.puntoticket.com/evento/hesse-kassel-cupula-ene-2027?utm_medium=organic&utm_source=microformat",
+      "reason": "Evento estructurado sin comuna del Biobío identificable"
+    },
+    {
+      "title": "The Mix Takes en Ramblas",
+      "raw_text": "Ramblas Av. Manuel Montt 370, Providencia Providencia",
+      "date": "2027-01-08",
+      "commune": null,
+      "source": "PuntoTicket — todos los eventos",
+      "source_url": "https://www.puntoticket.com/evento/en-sala-ramblas-the-mix-takes?utm_medium=organic&utm_source=microformat",
+      "reason": "Evento estructurado sin comuna del Biobío identificable"
     },
     {
       "title": "El viernes 8 de enero se presentará el cantante chileno,",
@@ -3770,6 +3461,24 @@
       "commune": "Nacimiento",
       "source": "Municipalidad de Nacimiento",
       "source_url": "https://nacimiento.cl/noticias/invitamos-a-participar-en-los-talleres-de-cueca-20-24261",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Inicio el día miércoles 12 de agosto, termino el día jueves 13 de agosto del año 2026",
+      "raw_text": "Inicio el día miércoles 12 de agosto, termino el día jueves 13 de agosto del año 2026",
+      "date": "2027-08-12",
+      "commune": "Alto Biobío",
+      "source": "Municipalidad de Alto Biobío",
+      "source_url": "https://munialtobiobio.cl/modificacion-fecha-de-cierre-concurso-publico-profesional-arquitecto-y-social-programa-para-pequenas-localidades/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Bases para el llamado a concurso del Programa Red Local de Apoyos y cuidados",
+      "raw_text": "Los antecedentes de los Postulantes serán recepcionados en SOBRE CERRADO, en Oficina de Partes ubicada en Pedro Aguirre Cerda 302, 1er piso del edificio Municipal hasta el dia martes 12 de agosto a las 14:00 hrs.",
+      "date": "2027-08-12",
+      "commune": "Lota",
+      "source": "Municipalidad de Lota",
+      "source_url": "https://lota.cl/bases-para-el-llamado-a-concurso-del-programa-red-local-de-apoyos-y-cuidados/",
       "reason": "Texto con fecha futura sin datos estructurados"
     }
   ],
