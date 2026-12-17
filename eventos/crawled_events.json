@@ -1,79 +1,20 @@
 {
   "_notes": "Generado por actualizar.py. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-16T19:33:35",
+  "generated_at": "2026-12-17T15:52:10",
   "summary": {
-    "sources_attempted": 40,
-    "sources_ok": 28,
-    "sources_failed": 12,
-    "events_found": 2,
-    "events_inserted": 1,
+    "sources_attempted": 7,
+    "sources_ok": 7,
+    "sources_failed": 0,
+    "events_found": 1,
+    "events_inserted": 0,
     "events_merged": 0,
-    "possible_events": 24,
-    "quarantined_candidates": 30,
+    "possible_events": 6,
+    "quarantined_candidates": 1,
     "candidates": 0,
     "revalidation_attempts": 1,
     "revalidated_ok": 1,
-    "errors": [
-      {
-        "source": "Municipalidad de San Pedro de la Paz",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
-      },
-      {
-        "source": "Municipalidad de Talcahuano",
-        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-      },
-      {
-        "source": "Municipalidad de Tomé",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Santa Juana",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Lebu",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Los Álamos",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Tirúa",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
-      },
-      {
-        "source": "Municipalidad de Antuco",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
-      },
-      {
-        "source": "Municipalidad de Hualqui",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
-      },
-      {
-        "source": "Municipalidad de Quilaco",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
-      },
-      {
-        "source": "Municipalidad de Tucapel",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Curanilahue",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
-      }
-    ],
-    "feeds": [
-      {
-        "source": "Municipalidad de Arauco",
-        "feeds": [
-          "https://muniarauco.cl/eventos/?ical=1",
-          "https://muniarauco.cl/wp-json/tribe/events/v1/events?per_page=50",
-          "https://muniarauco.cl/?post_type=tribe_events&ical=1&eventDisplay=list"
-        ]
-      }
-    ],
-    "skipped_by_cadence": 15
+    "errors": [],
+    "skipped_by_cadence": 48
   },
   "events": [
     {
@@ -108,7 +49,7 @@
           "type": "ticketing",
           "priority": 2,
           "official": false,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -145,7 +86,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -182,7 +123,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -219,7 +160,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -256,7 +197,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -293,7 +234,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-16T19:29:15"
+          "seen_at": "2026-12-17T15:51:29"
         }
       ],
       "changes": []
@@ -303,8 +244,8 @@
     {
       "source_name": "Corcudec (Teatro UdeC)",
       "source_url": "https://www.corcudec.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:59",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:51:39",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -317,8 +258,8 @@
     {
       "source_name": "Corcudec / Teatro Universidad de Concepción — Ticketplus",
       "source_url": "https://ticketplus.cl/c/corporacion-cultural-universidad-de-concepcion",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:50",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:51:31",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -331,473 +272,11 @@
     {
       "source_name": "Festival Internacional de Teatro del Biobío (FTB)",
       "source_url": "https://ftb.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:05",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:51:37",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 15,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Alto Biobío",
-      "source_url": "https://munialtobiobio.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:34",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 21,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Antuco",
-      "source_url": "https://www.antuco.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:47",
-      "ok": 0,
-      "http_status": 200,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
-    },
-    {
-      "source_name": "Municipalidad de Arauco",
-      "source_url": "https://muniarauco.cl/cultura/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:28",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 1,
-      "events_inserted": 1,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Cabrero",
-      "source_url": "https://www.cabrero.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:49",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 6,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Cañete",
-      "source_url": "https://municanete.cl/v2/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:14",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 9,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 2,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:32",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 8,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Concepción",
-      "source_url": "https://www.concepcion.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:43",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Contulmo",
-      "source_url": "https://www.contulmo.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:15",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 4,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Coronel",
-      "source_url": "https://www.coronel.cl/noticias/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:42",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 6,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 3,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Curanilahue",
-      "source_url": "https://www.curanilahue.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:22",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
-    },
-    {
-      "source_name": "Municipalidad de Florida",
-      "source_url": "https://muniflorida.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:01",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Hualpén",
-      "source_url": "http://www.hualpenciudad.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:52",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 18,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Hualqui",
-      "source_url": "https://www.munihualqui.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:42",
-      "ok": 0,
-      "http_status": 200,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Hualqui"
-    },
-    {
-      "source_name": "Municipalidad de Laja",
-      "source_url": "https://www.munilaja.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:19",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 15,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Lebu",
-      "source_url": "https://lebu.cl/eventos/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:16",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Los Álamos",
-      "source_url": "https://munilosalamos.cl/categoria/noticias/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:16",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Los Ángeles",
-      "source_url": "https://www.losangeles.cl/category/noticias/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:41",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 1,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Lota",
-      "source_url": "https://lota.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:51",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Mulchén",
-      "source_url": "https://www.munimulchen.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:36",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 6,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Nacimiento",
-      "source_url": "https://www.nacimiento.cl/actividades",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:40",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Negrete",
-      "source_url": "https://www.muninegrete.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:26",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 14,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 2,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Penco",
-      "source_url": "https://penco.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:31",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 6,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Quilaco",
-      "source_url": "https://www.quilaco.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:53",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
-    },
-    {
-      "source_name": "Municipalidad de Quilleco",
-      "source_url": "https://municipalidadquilleco.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:31:50",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de San Pedro de la Paz",
-      "source_url": "https://www.sanpedrodelapaz.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:19",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
-    },
-    {
-      "source_name": "Municipalidad de San Rosendo",
-      "source_url": "https://www.municipalidadsanrosendo.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:46",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 16,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Santa Bárbara",
-      "source_url": "https://www.santabarbara.cl/noticias/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:24",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 1,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Santa Juana",
-      "source_url": "https://www.santajuana.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:43",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Talcahuano",
-      "source_url": "https://www.talcahuano.cl/actividades",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:25",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "source_name": "Municipalidad de Tirúa",
-      "source_url": "https://www.tirua.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:30:29",
-      "ok": 0,
-      "http_status": 200,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
-    },
-    {
-      "source_name": "Municipalidad de Tomé",
-      "source_url": "https://www.tome.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:29:32",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Tucapel",
-      "source_url": "https://www.munitucapel.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:24",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Yumbel",
-      "source_url": "https://yumbel.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:49",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -807,22 +286,22 @@
     {
       "source_name": "PuntoTicket — todos los eventos",
       "source_url": "https://www.puntoticket.com/todos",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:25",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:52:10",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "Teatro Biobío",
       "source_url": "https://teatrobiobio.cl/",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:05",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:51:49",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -835,8 +314,8 @@
     {
       "source_name": "Teatro Biobío — Ticketplus",
       "source_url": "https://ticketplus.cl/en/companies/teatro-biobio",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:32:50",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:51:31",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -849,8 +328,8 @@
     {
       "source_name": "Ticketplus — Región del Biobío",
       "source_url": "https://ticketplus.cl/en/states/region-del-bio-bio",
-      "started_at": "2026-12-16T19:29:15",
-      "finished_at": "2026-12-16T19:33:35",
+      "started_at": "2026-12-17T15:51:29",
+      "finished_at": "2026-12-17T15:52:06",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
@@ -877,15 +356,15 @@
       "refresh_interval_hours": 48
     },
     "Corcudec (Teatro UdeC)": {
-      "last_checked_at": "2026-12-16T19:32:59",
-      "last_success_at": "2026-12-16T19:32:59",
+      "last_checked_at": "2026-12-17T15:51:39",
+      "last_success_at": "2026-12-17T15:51:39",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Corcudec / Teatro Universidad de Concepción — Ticketplus": {
-      "last_checked_at": "2026-12-16T19:32:50",
-      "last_success_at": "2026-12-16T19:32:50",
+      "last_checked_at": "2026-12-17T15:51:31",
+      "last_success_at": "2026-12-17T15:51:31",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -912,8 +391,8 @@
       "refresh_interval_hours": 48
     },
     "Festival Internacional de Teatro del Biobío (FTB)": {
-      "last_checked_at": "2026-12-16T19:33:05",
-      "last_success_at": "2026-12-16T19:33:05",
+      "last_checked_at": "2026-12-17T15:51:37",
+      "last_success_at": "2026-12-17T15:51:37",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1192,8 +671,8 @@
       "refresh_interval_hours": 48
     },
     "PuntoTicket — todos los eventos": {
-      "last_checked_at": "2026-12-16T19:33:25",
-      "last_success_at": "2026-12-16T19:33:25",
+      "last_checked_at": "2026-12-17T15:52:10",
+      "last_success_at": "2026-12-17T15:52:10",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1220,22 +699,22 @@
       "refresh_interval_hours": 48
     },
     "Teatro Biobío": {
-      "last_checked_at": "2026-12-16T19:33:05",
-      "last_success_at": "2026-12-16T19:33:05",
+      "last_checked_at": "2026-12-17T15:51:49",
+      "last_success_at": "2026-12-17T15:51:49",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Biobío — Ticketplus": {
-      "last_checked_at": "2026-12-16T19:32:50",
-      "last_success_at": "2026-12-16T19:32:50",
+      "last_checked_at": "2026-12-17T15:51:31",
+      "last_success_at": "2026-12-17T15:51:31",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Ticketplus — Región del Biobío": {
-      "last_checked_at": "2026-12-16T19:33:35",
-      "last_success_at": "2026-12-16T19:33:35",
+      "last_checked_at": "2026-12-17T15:52:06",
+      "last_success_at": "2026-12-17T15:52:06",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1249,6 +728,39 @@
     }
   },
   "skipped_by_cadence": [
+    "Municipalidad de Concepción",
+    "Municipalidad de Talcahuano",
+    "Municipalidad de Hualpén",
+    "Municipalidad de San Pedro de la Paz",
+    "Municipalidad de Chiguayante",
+    "Municipalidad de Penco",
+    "Municipalidad de Tomé",
+    "Municipalidad de Coronel",
+    "Municipalidad de Lota",
+    "Municipalidad de Hualqui",
+    "Municipalidad de Santa Juana",
+    "Municipalidad de Florida",
+    "Municipalidad de Arauco",
+    "Municipalidad de Cañete",
+    "Municipalidad de Contulmo",
+    "Municipalidad de Curanilahue",
+    "Municipalidad de Lebu",
+    "Municipalidad de Los Álamos",
+    "Municipalidad de Tirúa",
+    "Municipalidad de Los Ángeles",
+    "Municipalidad de Antuco",
+    "Municipalidad de Cabrero",
+    "Municipalidad de Laja",
+    "Municipalidad de Mulchén",
+    "Municipalidad de Nacimiento",
+    "Municipalidad de Negrete",
+    "Municipalidad de Quilaco",
+    "Municipalidad de Quilleco",
+    "Municipalidad de San Rosendo",
+    "Municipalidad de Santa Bárbara",
+    "Municipalidad de Tucapel",
+    "Municipalidad de Yumbel",
+    "Municipalidad de Alto Biobío",
     "Passline",
     "TuAcceso",
     "PrimeTicket",
@@ -1266,195 +778,6 @@
     "Biobío Cultura (Seremi) — RSS"
   ],
   "possible_events": [
-    {
-      "title": "Documentos Perdidos",
-      "raw_text": ", que se conocerá tras la llegada de la película a los cines en los próximos días. El estreno mundial es este miércoles 16 de diciembre, mientras que en Chile se podrá ver desde el jueves 17.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/12/15/solo-51-avengers-doomsday-debuta-con-la-puntuacion-mas-baja-de-la-saga-en-rotten-tomatoes.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Documentos Perdidos",
-      "raw_text": "Una figura de acción de Doctor Doom alcanzó los 31.360 metros de altura tras despegar en globo desde la Región de O’Higgins, en una misión liderada por el divulgador científico Faber Burgos. La cápsula enfrentó vientos de hasta 197 km/h y temperaturas de −53,6 °C; sus cámaras captaron la cordillera de los Andes y el océano Pacífico. Tras el estallido del globo, descendió con paracaídas y fue recuperada. El lanzamiento promociona \"Avengers: Doomsday\", que se estrenará el 16 de diciembre de 2026.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/12/15/figura-de-doctor-doom-viajo-a-la-estratosfera-desde-chile-grabo-los-andes-y-el-pacifico-en-una-toma.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "El lanzamiento ocurrió en el marco de la promoción de la película ‘Avengers: Doomsday’, que se estrena el 16 de diciembre.",
-      "raw_text": "El lanzamiento ocurrió en el marco de la promoción de la película ‘Avengers: Doomsday’, que se estrena el 16 de diciembre.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/12/15/figura-de-doctor-doom-viajo-a-la-estratosfera-desde-chile-grabo-los-andes-y-el-pacifico-en-una-toma.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Miércoles 16 Diciembre, 2026",
-      "raw_text": "Miércoles 16 Diciembre, 2026",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Miércoles 16 Diciembre, 2026 | 01:11",
-      "raw_text": "Miércoles 16 Diciembre, 2026 | 01:11",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Miércoles 16 diciembre de 2026 | 01:02",
-      "raw_text": "Miércoles 16 diciembre de 2026 | 01:02",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/16/ya-partio-gran-hermano-3-conoce-aca-a-todos-los-participantes-que-ingresaron-a-la-casa-reality.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
-      "raw_text": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre regresará a Concepción para presentar el disco y participar en actividades que vinculan música y neurociencia.",
-      "date": "2026-12-16",
-      "commune": "Concepción",
-      "source": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/cultura/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Una vez más Casa Lynch apoyando al comercio local: realizarán feria navideña solidaria este miércoles en Los Ángeles",
-      "raw_text": "Con espacios gratuitos para emprendedores locales y una variada oferta de productos para quienes buscan regalos de Navidad, Casa Lynch realizará este miércoles 16 de diciembre una Feria Navideña Solidaria en sus dependencias, ubicadas frente a Plaza Pinto, en el centro de Los Ángeles.",
-      "date": "2026-12-16",
-      "commune": "Los Ángeles",
-      "source": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/los_angeles/2026/12/14/una-vez-mas-casa-lynch-apoyando-al-comercio-local-realizaran-feria-navidena-solidaria-este-miercoles-en-los-angeles/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Corte programado: Esval adaptará sus redes de agua potable para permitir avance de la conexión vial Blanca Estela-Camino Internacional",
-      "raw_text": "Las obras del proyecto hacen necesario que Esval intervenga sus redes y realice un corte programado del suministro en sectores de Viña del Mar y Concón, desde las 09:00 horas del martes 15 hasta las 00:00 horas del miércoles 16 de diciembre.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/11/corte-programado-esval-adaptara-sus-redes-de-agua-potable-para-permitir-avance-de-la-conexion-vial-blanca-estela-camino-internacional/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Orquesta Juvenil de Pelarco se presentará en el Congreso Nacional como invitado a Concierto Navideño",
-      "raw_text": "La presentación se realizará en Valparaíso al mediodía del miércoles 16 de diciembre, en la explanada del edificio del Poder Legislativo, ante la presencia de parlamentarios de diversas regiones, funcionarios y visitantes.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/11/orquesta-juvenil-de-pelarco-se-presentara-en-el-congreso-nacional-como-invitado-a-concierto-navideno/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "El periodo de inscripción estará abierto desde el miércoles 16 de diciembre hasta el martes 19 de enero de 2027 en el sitio web",
-      "raw_text": "El periodo de inscripción estará abierto desde el miércoles 16 de diciembre hasta el martes 19 de enero de 2027 en el sitio web",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/ministerio-de-las-culturas-da-inicio-a-la-convocatoria-para-participar-en-el-dia-del-patrimonio-en-verano-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Ministerio de las Culturas, las Artes y el Patrimonio",
-      "raw_text": "Una cita imperdible con la identidad y las tradiciones de nuestro país vivirá la comunidad de Pichidegua y sus alrededores este miércoles 16 de diciembre, con la presentación del Ballet Folklórico Nacional, BAFONA, que regresa después de 12 años para ofrecer una función abierta a todo público.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/programas/ballet-folklorico-nacional-llega-este-miercoles-a-pichidegua/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "16 de diciembre | Concierto Coral",
-      "raw_text": "16 de diciembre | Concierto Coral",
-      "date": "2026-12-16",
-      "commune": "Cabrero",
-      "source": "Municipalidad de Cabrero",
-      "source_url": "https://www.cabrero.cl/index.php/comunicaciones/noticias/891-navidad-2026-conoce-la-programacion-de-actividades-en-cabrero-monte-aguila-y-charrua",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "16 Diciembre, 2026",
-      "raw_text": "16 Diciembre, 2026",
-      "date": "2026-12-16",
-      "commune": "Coronel",
-      "source": "Municipalidad de Coronel",
-      "source_url": "https://www.coronel.cl/noticias/programa-lazos-celebra-el-egreso-de-usuarios-de-parentalidad-positiva-y-multisistemica-en-coronel/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "16 Diciembre, 2026",
-      "raw_text": "16 Diciembre, 2026",
-      "date": "2026-12-16",
-      "commune": "Coronel",
-      "source": "Municipalidad de Coronel",
-      "source_url": "https://www.coronel.cl/noticias/ninos-y-ninas-de-la-salita-emit-sorprenden-a-funcionarios-municipales-con-galletas-navidenas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "16 Diciembre, 2026",
-      "raw_text": "16 Diciembre, 2026",
-      "date": "2026-12-16",
-      "commune": "Coronel",
-      "source": "Municipalidad de Coronel",
-      "source_url": "https://www.coronel.cl/noticias/coronel-conmemora-el-dia-de-los-derechos-humanos-con-feria-en-el-frontis-municipal/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "16 de Diciembre de 2026",
-      "raw_text": "16 de Diciembre de 2026",
-      "date": "2026-12-16",
-      "commune": "Santa Bárbara",
-      "source": "Municipalidad de Santa Bárbara",
-      "source_url": "https://www.santabarbara.cl/noticias/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Yerko Puchento en Casa Comedia",
-      "raw_text": "Casa Comedia Constitución 97, Providencia Providencia",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "PuntoTicket — todos los eventos",
-      "source_url": "https://www.puntoticket.com/evento/el-metafora?utm_medium=organic&utm_source=microformat",
-      "reason": "Evento estructurado sin comuna del Biobío identificable"
-    },
-    {
-      "title": "Miércoles 16 de diciembre",
-      "raw_text": "Miércoles 16 de diciembre",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/musica-a-la-carta/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Miércoles 16 de diciembre",
-      "raw_text": "Miércoles 16 de diciembre",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/un-paseo-por-la-musica/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Luis Miguel anunció concierto en Chile para diciembre de 2027: Cuándo comenzará la preventa de entradas",
-      "raw_text": ", exclusiva para clientes de Banco Falabella y CMR, se llevará cabo el próximo miércoles 16 de diciembre a las 11:00 horas a través del sistema PuntoTicket.",
-      "date": "2026-12-16",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
     {
       "title": "Documentos Perdidos",
       "raw_text": "Las primeras críticas de “Avengers: Doomsday” destacan su acción, emoción y el regreso de Robert Downey Jr. como Doctor Doom, aunque cuestionan el exceso de nostalgia, los efectos visuales irregulares y un tercer acto débil. Algunos la consideran un reinicio entretenido para Marvel; otros, una decepción cargada de cameos. La película, que reúne a Vengadores, Cuatro Fantásticos y X-Men, se estrena en Chile este jueves 17 de diciembre.",
@@ -2390,6 +1713,15 @@
       "source": "Sabes.cl",
       "source_url": "https://sabes.cl/2026/12/01/romanticismo-ranchera-y-cumbia-confirman-a-los-artistas-que-se-presentaran-en-el-festival-de-la-serena/",
       "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Cabron en Ramblas",
+      "raw_text": "Ramblas Av. Manuel Montt 370, Providencia Providencia",
+      "date": "2027-01-09",
+      "commune": null,
+      "source": "PuntoTicket — todos los eventos",
+      "source_url": "https://www.puntoticket.com/evento/en-sala-ramblas-cabron?utm_medium=organic&utm_source=microformat",
+      "reason": "Evento estructurado sin comuna del Biobío identificable"
     },
     {
       "title": "Metallica Sinfónico S&M en Teatro Municipal de Valparaíso",

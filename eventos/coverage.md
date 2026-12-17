@@ -1,44 +1,44 @@
 # Cobertura verificada · Eventos Región del Biobío
 
-Snapshot: `2026-12-16T19:33:35`
+Snapshot: `2026-12-17T15:52:10`
 
 La cobertura vigente cuenta solo eventos de `events` con fecha final igual o posterior al día de revisión en Chile y no cancelados. El snapshot puede conservar hasta 30 días de eventos históricos. HTTP 2xx y candidatos no acreditan eventos verificados.
 
 | Comuna | Fuentes locales habilitadas | Fuentes HTTP 2xx | Eventos publicados | Candidatos por revisar |
 |---|---:|---:|---:|---:|
-| Concepción | 8 | 6 | 1 | 65 |
+| Concepción | 8 | 5 | 1 | 64 |
 | Talcahuano | 1 | 0 | 0 | 0 |
-| Hualpén | 1 | 1 | 0 | 0 |
+| Hualpén | 1 | 0 | 0 | 0 |
 | San Pedro de la Paz | 1 | 0 | 0 | 0 |
-| Chiguayante | 1 | 1 | 0 | 1 |
-| Penco | 1 | 1 | 0 | 0 |
+| Chiguayante | 1 | 0 | 0 | 1 |
+| Penco | 1 | 0 | 0 | 0 |
 | Tomé | 1 | 0 | 0 | 0 |
-| Coronel | 1 | 1 | 0 | 3 |
-| Lota | 1 | 1 | 0 | 2 |
+| Coronel | 1 | 0 | 0 | 0 |
+| Lota | 1 | 0 | 0 | 2 |
 | Hualqui | 1 | 0 | 0 | 3 |
 | Santa Juana | 1 | 0 | 0 | 0 |
-| Florida | 1 | 1 | 0 | 0 |
-| Arauco | 1 | 1 | 0 | 3 |
-| Cañete | 1 | 1 | 0 | 2 |
-| Contulmo | 1 | 1 | 0 | 4 |
+| Florida | 1 | 0 | 0 | 0 |
+| Arauco | 1 | 0 | 0 | 3 |
+| Cañete | 1 | 0 | 0 | 2 |
+| Contulmo | 1 | 0 | 0 | 4 |
 | Curanilahue | 1 | 0 | 0 | 0 |
 | Lebu | 1 | 0 | 0 | 0 |
 | Los Álamos | 1 | 0 | 0 | 0 |
 | Tirúa | 1 | 0 | 0 | 0 |
-| Los Ángeles | 2 | 1 | 0 | 9 |
+| Los Ángeles | 2 | 0 | 0 | 8 |
 | Antuco | 1 | 0 | 0 | 0 |
-| Cabrero | 1 | 1 | 0 | 6 |
-| Laja | 1 | 1 | 0 | 0 |
-| Mulchén | 1 | 1 | 0 | 1 |
-| Nacimiento | 1 | 1 | 0 | 10 |
-| Negrete | 1 | 1 | 0 | 3 |
+| Cabrero | 1 | 0 | 0 | 5 |
+| Laja | 1 | 0 | 0 | 0 |
+| Mulchén | 1 | 0 | 0 | 1 |
+| Nacimiento | 1 | 0 | 0 | 10 |
+| Negrete | 1 | 0 | 0 | 3 |
 | Quilaco | 1 | 0 | 0 | 0 |
-| Quilleco | 1 | 1 | 0 | 0 |
-| San Rosendo | 1 | 1 | 0 | 5 |
-| Santa Bárbara | 1 | 1 | 0 | 2 |
+| Quilleco | 1 | 0 | 0 | 0 |
+| San Rosendo | 1 | 0 | 0 | 5 |
+| Santa Bárbara | 1 | 0 | 0 | 1 |
 | Tucapel | 1 | 0 | 0 | 1 |
-| Yumbel | 1 | 1 | 0 | 0 |
-| Alto Biobío | 1 | 1 | 0 | 3 |
+| Yumbel | 1 | 0 | 0 | 0 |
+| Alto Biobío | 1 | 0 | 0 | 3 |
 
 **Cobertura vigente: 1/33 comunas.**
 
@@ -52,21 +52,21 @@ La tabla prioriza fuentes con candidatos por revisar. Las fuentes omitidas por c
 |---|---:|---|---:|---:|
 | Noticias UdeC | 35 | No consultada | 0 | 0 |
 | PuntoTicket — todos los eventos | 31 | 200 | 30 | 0 |
-| BioBioChile — Región del Biobío | 30 | No consultada | 0 | 0 |
 | Festival Internacional de Teatro del Biobío (FTB) | 26 | 200 | 15 | 0 |
-| Radio UdeC | 24 | No consultada | 0 | 0 |
+| BioBioChile — Región del Biobío | 24 | No consultada | 0 | 0 |
+| Radio UdeC | 22 | No consultada | 0 | 0 |
 | TVU Prensa | 22 | No consultada | 0 | 0 |
-| Diario Concepción — Cultura | 18 | No consultada | 0 | 0 |
-| G5 Noticias | 12 | No consultada | 0 | 0 |
+| Diario Concepción — Cultura | 17 | No consultada | 0 | 0 |
 | La Tribuna (Los Ángeles) | 12 | No consultada | 0 | 0 |
-| Municipalidad de Nacimiento | 10 | 200 | 25 | 0 |
-| Ministerio de las Culturas — Agenda cultural | 8 | No consultada | 0 | 0 |
-| Sabes.cl | 7 | No consultada | 0 | 0 |
-| Municipalidad de Cabrero | 6 | 200 | 3 | 0 |
-| Municipalidad de San Rosendo | 5 | 200 | 16 | 0 |
-| Municipalidad de Contulmo | 4 | 200 | 2 | 0 |
+| G5 Noticias | 10 | No consultada | 0 | 0 |
+| Municipalidad de Nacimiento | 10 | No consultada | 0 | 0 |
+| Sabes.cl | 6 | No consultada | 0 | 0 |
+| Ministerio de las Culturas — Agenda cultural | 6 | No consultada | 0 | 0 |
+| Municipalidad de Cabrero | 5 | No consultada | 0 | 0 |
+| Municipalidad de San Rosendo | 5 | No consultada | 0 | 0 |
+| Municipalidad de Contulmo | 4 | No consultada | 0 | 0 |
 
-**Fuentes omitidas por cadencia:** 15 (sin petición nueva).
+**Fuentes omitidas por cadencia:** 48 (sin petición nueva).
 
 **Revalidación de fichas vigentes:** 1/1 respuestas satisfactorias.
 
@@ -76,7 +76,7 @@ Estos registros están en cuarentena; no son eventos publicados ni se verifican 
 
 | Motivo registrado | Candidatos |
 |---|---:|
-| Texto con fecha futura sin datos estructurados | 246 |
+| Texto con fecha futura sin datos estructurados | 226 |
 | Evento estructurado sin comuna del Biobío identificable | 34 |
 | Proceso electoral/administrativo interno: verificar acceso público antes de difundir | 3 |
 
