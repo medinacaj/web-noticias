@@ -1,75 +1,20 @@
 {
   "_notes": "Generado por actualizar.py. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-28T20:13:30",
+  "generated_at": "2026-12-29T17:21:22",
   "summary": {
-    "sources_attempted": 55,
-    "sources_ok": 44,
-    "sources_failed": 11,
-    "events_found": 5,
-    "events_inserted": 2,
+    "sources_attempted": 7,
+    "sources_ok": 7,
+    "sources_failed": 0,
+    "events_found": 2,
+    "events_inserted": 1,
     "events_merged": 0,
-    "possible_events": 228,
-    "quarantined_candidates": 26,
-    "candidates": 1,
+    "possible_events": 14,
+    "quarantined_candidates": 1,
+    "candidates": 0,
     "revalidation_attempts": 2,
     "revalidated_ok": 2,
-    "errors": [
-      {
-        "source": "Municipalidad de San Pedro de la Paz",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
-      },
-      {
-        "source": "Municipalidad de Talcahuano",
-        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-      },
-      {
-        "source": "Municipalidad de Tomé",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Santa Juana",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Lebu",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Los Álamos",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Tirúa",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
-      },
-      {
-        "source": "Municipalidad de Antuco",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
-      },
-      {
-        "source": "Municipalidad de Quilaco",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
-      },
-      {
-        "source": "Municipalidad de Tucapel",
-        "error": "HTTP 403"
-      },
-      {
-        "source": "Municipalidad de Curanilahue",
-        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
-      }
-    ],
-    "feeds": [
-      {
-        "source": "Municipalidad de Arauco",
-        "feeds": [
-          "https://muniarauco.cl/eventos/?ical=1",
-          "https://muniarauco.cl/wp-json/tribe/events/v1/events?per_page=50",
-          "https://muniarauco.cl/?post_type=tribe_events&ical=1&eventDisplay=list"
-        ]
-      }
-    ],
-    "skipped_by_cadence": 0
+    "errors": [],
+    "skipped_by_cadence": 48
   },
   "events": [
     {
@@ -104,44 +49,7 @@
           "type": "ticketing",
           "priority": 2,
           "official": false,
-          "seen_at": "2026-12-28T20:06:46"
-        }
-      ],
-      "changes": []
-    },
-    {
-      "title": "Cine al aire libre ” Interestellar”",
-      "description": null,
-      "date": "2026-11-28",
-      "end_date": null,
-      "time": null,
-      "end_time": null,
-      "venue": "Patio de la Casa de la Cultura",
-      "address": "Patio de la Casa de la Cultura, Chiguayante, Biobío, Chile",
-      "commune": "Chiguayante",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/Chgte/?actividad=cine-al-aire-libre-interestellar",
-      "source_type": "municipal",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://chiguayante.cl/Chgte/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-13.05.58-2.jpeg",
-      "discovered_at": "2026-11-23T21:29:31",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Municipalidad de Chiguayante",
-          "url": "https://chiguayante.cl/Chgte/?actividad=cine-al-aire-libre-interestellar",
-          "type": "municipal",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-28T20:06:46"
+          "seen_at": "2026-12-29T17:20:44"
         }
       ],
       "changes": []
@@ -178,7 +86,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-28T20:06:46"
+          "seen_at": "2026-12-29T17:20:44"
         }
       ],
       "changes": []
@@ -215,7 +123,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-28T20:06:46"
+          "seen_at": "2026-12-29T17:20:44"
         }
       ],
       "changes": []
@@ -252,7 +160,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-28T20:06:46"
+          "seen_at": "2026-12-29T17:20:44"
         }
       ],
       "changes": []
@@ -279,7 +187,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-28T20:10:18",
+      "discovered_at": "2026-12-29T17:20:51",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -291,7 +199,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-28T20:10:18"
+          "seen_at": "2026-12-29T17:20:51"
         }
       ],
       "changes": []
@@ -299,38 +207,10 @@
   ],
   "runs": [
     {
-      "source_name": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:12:31",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 40,
-      "error": null
-    },
-    {
-      "source_name": "Biobío Cultura (Seremi) — RSS",
-      "source_url": "https://www.cultura.gob.cl/feed/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:47",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
       "source_name": "Corcudec (Teatro UdeC)",
       "source_url": "https://www.corcudec.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:17",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:20:55",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -343,53 +223,11 @@
     {
       "source_name": "Corcudec / Teatro Universidad de Concepción — Ticketplus",
       "source_url": "https://ticketplus.cl/c/corporacion-cultural-universidad-de-concepcion",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:06",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:20:45",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/cultura",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:37",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 11,
-      "error": null
-    },
-    {
-      "source_name": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/los_angeles/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:46",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 3,
-      "error": null
-    },
-    {
-      "source_name": "Extensión Universidad del Bío-Bío",
-      "source_url": "https://extension.ubiobio.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:31",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -399,559 +237,13 @@
     {
       "source_name": "Festival Internacional de Teatro del Biobío (FTB)",
       "source_url": "https://ftb.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:18",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:20:51",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 15,
       "events_found": 1,
       "events_inserted": 1,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:42",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 9,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 7,
-      "error": null
-    },
-    {
-      "source_name": "La Tribuna (Los Ángeles)",
-      "source_url": "https://www.latribuna.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:43",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 7,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Ministerio de las Culturas — Agenda cultural",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:28",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 21,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Alto Biobío",
-      "source_url": "https://munialtobiobio.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:04",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 21,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Antuco",
-      "source_url": "https://www.antuco.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:11",
-      "ok": 0,
-      "http_status": 200,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
-    },
-    {
-      "source_name": "Municipalidad de Arauco",
-      "source_url": "https://muniarauco.cl/cultura/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:58",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 1,
-      "events_inserted": 1,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Cabrero",
-      "source_url": "https://www.cabrero.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:09",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Cañete",
-      "source_url": "https://municanete.cl/v2/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:52",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 8,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Chiguayante",
-      "source_url": "https://chiguayante.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:04",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 9,
-      "events_found": 2,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Concepción",
-      "source_url": "https://www.concepcion.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:16",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Contulmo",
-      "source_url": "https://www.contulmo.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:53",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Coronel",
-      "source_url": "https://www.coronel.cl/noticias/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:09",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 7,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Curanilahue",
-      "source_url": "https://www.curanilahue.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:25",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
-    },
-    {
-      "source_name": "Municipalidad de Florida",
-      "source_url": "https://muniflorida.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:37",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 4,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Hualpén",
-      "source_url": "http://www.hualpenciudad.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:27",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 18,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Hualqui",
-      "source_url": "https://www.munihualqui.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:24",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Laja",
-      "source_url": "https://www.munilaja.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:42",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 15,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Lebu",
-      "source_url": "https://lebu.cl/eventos/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:53",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Los Álamos",
-      "source_url": "https://munilosalamos.cl/categoria/noticias/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:53",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Los Ángeles",
-      "source_url": "https://www.losangeles.cl/category/noticias/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:06",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Lota",
-      "source_url": "https://lota.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:44",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Mulchén",
-      "source_url": "https://www.munimulchen.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:32",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 6,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Nacimiento",
-      "source_url": "https://www.nacimiento.cl/actividades",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:47",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Negrete",
-      "source_url": "https://www.muninegrete.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:09:42",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 16,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Penco",
-      "source_url": "https://penco.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:06:58",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Quilaco",
-      "source_url": "https://www.quilaco.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:59",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
-    },
-    {
-      "source_name": "Municipalidad de Quilleco",
-      "source_url": "https://municipalidadquilleco.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:09:05",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 2,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de San Pedro de la Paz",
-      "source_url": "https://www.sanpedrodelapaz.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:06:49",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
-    },
-    {
-      "source_name": "Municipalidad de San Rosendo",
-      "source_url": "https://www.municipalidadsanrosendo.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:09:53",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 16,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 16,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Santa Bárbara",
-      "source_url": "https://www.santabarbara.cl/noticias/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:09:44",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Municipalidad de Santa Juana",
-      "source_url": "https://www.santajuana.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:07:17",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Talcahuano",
-      "source_url": "https://www.talcahuano.cl/actividades",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:06:55",
-      "ok": 0,
-      "http_status": null,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "source_name": "Municipalidad de Tirúa",
-      "source_url": "https://www.tirua.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:08:05",
-      "ok": 0,
-      "http_status": 200,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
-    },
-    {
-      "source_name": "Municipalidad de Tomé",
-      "source_url": "https://www.tome.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:06:58",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Tucapel",
-      "source_url": "https://www.munitucapel.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:09:42",
-      "ok": 0,
-      "http_status": 403,
-      "pages_fetched": 0,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_name": "Municipalidad de Yumbel",
-      "source_url": "https://yumbel.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:04",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 3,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Noticias UdeC",
-      "source_url": "https://noticias.udec.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:00",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 7,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "Passline",
-      "source_url": "https://www.passline.com/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:36",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 1,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
-      "error": null
-    },
-    {
-      "source_name": "PrimeTicket",
-      "source_url": "https://www.primeticket.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:07",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -959,25 +251,11 @@
     {
       "source_name": "PuntoTicket — todos los eventos",
       "source_url": "https://www.puntoticket.com/todos",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:51",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:21:22",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 1,
-      "error": null
-    },
-    {
-      "source_name": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:13:30",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 13,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
@@ -985,38 +263,10 @@
       "error": null
     },
     {
-      "source_name": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:11:43",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 17,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 100,
-      "error": null
-    },
-    {
-      "source_name": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:12:01",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 36,
-      "error": null
-    },
-    {
       "source_name": "Teatro Biobío",
       "source_url": "https://teatrobiobio.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:10",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:21:03",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -1029,8 +279,8 @@
     {
       "source_name": "Teatro Biobío — Ticketplus",
       "source_url": "https://ticketplus.cl/en/companies/teatro-biobio",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:05",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:20:46",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -1043,8 +293,8 @@
     {
       "source_name": "Ticketplus — Región del Biobío",
       "source_url": "https://ticketplus.cl/en/states/region-del-bio-bio",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:59",
+      "started_at": "2026-12-29T17:20:44",
+      "finished_at": "2026-12-29T17:21:22",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
@@ -1052,20 +302,6 @@
       "events_inserted": 0,
       "events_merged": 0,
       "possible_found": 14,
-      "error": null
-    },
-    {
-      "source_name": "TuAcceso",
-      "source_url": "https://www.tuacceso.cl/",
-      "started_at": "2026-12-28T20:06:46",
-      "finished_at": "2026-12-28T20:10:50",
-      "ok": 1,
-      "http_status": 200,
-      "pages_fetched": 25,
-      "events_found": 0,
-      "events_inserted": 0,
-      "events_merged": 0,
-      "possible_found": 0,
       "error": null
     }
   ],
@@ -1085,15 +321,15 @@
       "refresh_interval_hours": 48
     },
     "Corcudec (Teatro UdeC)": {
-      "last_checked_at": "2026-12-28T20:10:17",
-      "last_success_at": "2026-12-28T20:10:17",
+      "last_checked_at": "2026-12-29T17:20:55",
+      "last_success_at": "2026-12-29T17:20:55",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Corcudec / Teatro Universidad de Concepción — Ticketplus": {
-      "last_checked_at": "2026-12-28T20:10:06",
-      "last_success_at": "2026-12-28T20:10:06",
+      "last_checked_at": "2026-12-29T17:20:45",
+      "last_success_at": "2026-12-29T17:20:45",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1120,8 +356,8 @@
       "refresh_interval_hours": 48
     },
     "Festival Internacional de Teatro del Biobío (FTB)": {
-      "last_checked_at": "2026-12-28T20:10:18",
-      "last_success_at": "2026-12-28T20:10:18",
+      "last_checked_at": "2026-12-29T17:20:51",
+      "last_success_at": "2026-12-29T17:20:51",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1400,8 +636,8 @@
       "refresh_interval_hours": 48
     },
     "PuntoTicket — todos los eventos": {
-      "last_checked_at": "2026-12-28T20:10:51",
-      "last_success_at": "2026-12-28T20:10:51",
+      "last_checked_at": "2026-12-29T17:21:22",
+      "last_success_at": "2026-12-29T17:21:22",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1428,22 +664,22 @@
       "refresh_interval_hours": 48
     },
     "Teatro Biobío": {
-      "last_checked_at": "2026-12-28T20:10:10",
-      "last_success_at": "2026-12-28T20:10:10",
+      "last_checked_at": "2026-12-29T17:21:03",
+      "last_success_at": "2026-12-29T17:21:03",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Biobío — Ticketplus": {
-      "last_checked_at": "2026-12-28T20:10:05",
-      "last_success_at": "2026-12-28T20:10:05",
+      "last_checked_at": "2026-12-29T17:20:46",
+      "last_success_at": "2026-12-29T17:20:46",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Ticketplus — Región del Biobío": {
-      "last_checked_at": "2026-12-28T20:10:59",
-      "last_success_at": "2026-12-28T20:10:59",
+      "last_checked_at": "2026-12-29T17:21:22",
+      "last_success_at": "2026-12-29T17:21:22",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -1456,1610 +692,57 @@
       "refresh_interval_hours": 48
     }
   },
-  "skipped_by_cadence": [],
+  "skipped_by_cadence": [
+    "Municipalidad de Concepción",
+    "Municipalidad de Talcahuano",
+    "Municipalidad de Hualpén",
+    "Municipalidad de San Pedro de la Paz",
+    "Municipalidad de Chiguayante",
+    "Municipalidad de Penco",
+    "Municipalidad de Tomé",
+    "Municipalidad de Coronel",
+    "Municipalidad de Lota",
+    "Municipalidad de Hualqui",
+    "Municipalidad de Santa Juana",
+    "Municipalidad de Florida",
+    "Municipalidad de Arauco",
+    "Municipalidad de Cañete",
+    "Municipalidad de Contulmo",
+    "Municipalidad de Curanilahue",
+    "Municipalidad de Lebu",
+    "Municipalidad de Los Álamos",
+    "Municipalidad de Tirúa",
+    "Municipalidad de Los Ángeles",
+    "Municipalidad de Antuco",
+    "Municipalidad de Cabrero",
+    "Municipalidad de Laja",
+    "Municipalidad de Mulchén",
+    "Municipalidad de Nacimiento",
+    "Municipalidad de Negrete",
+    "Municipalidad de Quilaco",
+    "Municipalidad de Quilleco",
+    "Municipalidad de San Rosendo",
+    "Municipalidad de Santa Bárbara",
+    "Municipalidad de Tucapel",
+    "Municipalidad de Yumbel",
+    "Municipalidad de Alto Biobío",
+    "Passline",
+    "TuAcceso",
+    "PrimeTicket",
+    "Noticias UdeC",
+    "Extensión Universidad del Bío-Bío",
+    "Ministerio de las Culturas — Agenda cultural",
+    "BioBioChile — Región del Biobío",
+    "Diario Concepción — Cultura",
+    "Sabes.cl",
+    "G5 Noticias",
+    "TVU Prensa",
+    "La Tribuna (Los Ángeles)",
+    "El Contraste (Los Ángeles)",
+    "Radio UdeC",
+    "Biobío Cultura (Seremi) — RSS"
+  ],
   "possible_events": [
-    {
-      "title": "Lunes 28 Diciembre, 2026",
-      "raw_text": "Lunes 28 Diciembre, 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 00:47",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 00:47",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 06:50",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 06:50",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 06:50",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 06:50",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/notas-espectaculos-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 07:52",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 07:52",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 08:24",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 08:24",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 08:51",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 08:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 11:08",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 11:08",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 11:08",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 11:08",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 11:08",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 11:08",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/familia-de-francisca-silva-de-gh-desmiente-que-sus-estudios-hayan-sido-pagados-por-narcotraficantes.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 11:34",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 11:34",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 11:34",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 11:34",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/notas-espectaculos-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 12:38",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 12:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 12:38",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 12:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/notas-espectaculos-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 13:01",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 13:01",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/feriado-bancario-2026-cuando-es-el-ultimo-dia-habil-para-hacer-tramites-en-tu-sucursal.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 13:17",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 13:17",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/notas-espectaculos-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 13:44",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 13:44",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/revisa-aqui-todos-los-pagos-que-tienes-pendientes-por-cobrar-antes-de-que-termine-el-ano.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 13:47",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 13:47",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 13:47",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 13:47",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/notas-espectaculos-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 14:30",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 14:30",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/familia-de-francisca-silva-de-gh-desmiente-que-sus-estudios-hayan-sido-pagados-por-narcotraficantes.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 14:44",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 14:44",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 15:26",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 15:26",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 16:03",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 16:03",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 16:43",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 16:43",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/espectaculos-y-tv",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 16:49",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 16:49",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 Diciembre, 2026 | 17:06",
-      "raw_text": "Lunes 28 Diciembre, 2026 | 17:06",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/lista/categorias/region-del-bio-bio",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 00:47",
-      "raw_text": "Lunes 28 diciembre de 2026 | 00:47",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 06:50",
-      "raw_text": "Lunes 28 diciembre de 2026 | 06:50",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/12/28/actriz-hilary-swank-dio-a-luz-a-su-tercer-hijo-a-los-52-anos-mejor-regalo-de-navidad.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 07:52",
-      "raw_text": "Lunes 28 diciembre de 2026 | 07:52",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/gran-hermano-sanciona-a-jugadora-por-mensaje-en-clave-sobre-sus-perros-y-la-envia-directo-a-placa.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 08:51",
-      "raw_text": "Lunes 28 diciembre de 2026 | 08:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/12/28/avengers-doomsday-supera-los-us1-500-millones-de-recaudacion-tras-dos-fines-de-semana-en-cartelera.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 13:06",
-      "raw_text": "Lunes 28 diciembre de 2026 | 13:06",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/12/28/financiamiento-universitario-una-mesa-que-definira-la-agenda-de-2028.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 13:44",
-      "raw_text": "Lunes 28 diciembre de 2026 | 13:44",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/feriado-bancario-2026-cuando-es-el-ultimo-dia-habil-para-hacer-tramites-en-tu-sucursal.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 13:47",
-      "raw_text": "Lunes 28 diciembre de 2026 | 13:47",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/12/28/ha-sido-impactante-jhendelyn-nunez-hablo-sobre-complejo-diagnostico-de-endometriosis.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 14:16",
-      "raw_text": "Lunes 28 diciembre de 2026 | 14:16",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/revisa-aqui-todos-los-pagos-que-tienes-pendientes-por-cobrar-antes-de-que-termine-el-ano.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 15:26",
-      "raw_text": "Lunes 28 diciembre de 2026 | 15:26",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/familia-de-francisca-silva-de-gh-desmiente-que-sus-estudios-hayan-sido-pagados-por-narcotraficantes.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 16:35",
-      "raw_text": "Lunes 28 diciembre de 2026 | 16:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/nacional/region-de-antofagasta/2026/12/28/salud-prohibe-funcionamiento-de-parque-llacoplay-en-antofagasta-tras-detectar-graves-falencias.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 diciembre de 2026 | 16:43",
-      "raw_text": "Lunes 28 diciembre de 2026 | 16:43",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "BioBioChile — Región del Biobío",
-      "source_url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/12/28/relato-de-maria-luisa-godoy-sobre-reto-a-su-hijo-divide-redes-eduardo-fuentes-tambien-la-cuestiono.shtml",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de Diciembre 2026",
-      "raw_text": "28 de Diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/os10-requisitos-seguridad-privada-eventos-masivos.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de Diciembre 2026",
-      "raw_text": "28 de Diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Diario Concepción — Cultura",
-      "source_url": "https://www.diarioconcepcion.cl/pais/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "raw_text": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "date": "2026-12-28",
-      "commune": "Los Ángeles",
-      "source": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/los_angeles/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "raw_text": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "date": "2026-12-28",
-      "commune": "Los Ángeles",
-      "source": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/internacional/2026/12/28/estampida-en-concierto-de-conocido-rapero-deja-21-personas-fallecidas-y-varios-lesionados-en-camerun/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "raw_text": "Corte de luz afectará un amplio sector de Los Ángeles este lunes 28 de diciembre",
-      "date": "2026-12-28",
-      "commune": "Los Ángeles",
-      "source": "El Contraste (Los Ángeles)",
-      "source_url": "https://elcontraste.cl/Destacados/concierto-2/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 diciembre 2026",
-      "raw_text": "28 diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/28/carabineros-despliega-a-1-435-funcionarios-para-reforzar-la-seguridad-durante-el-verano-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 diciembre 2026",
-      "raw_text": "28 diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/28/carabineros-detuvo-a-89-personas-y-realizo-mas-de-5-800-controles-preventivos-durante-el-fin-de-semana-largo-de-navidad-en-la-provincia-del-elqui/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 diciembre 2026",
-      "raw_text": "28 diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/28/fiestas-de-fin-de-ano-como-mantener-la-actividad-fisica-sin-dejar-de-disfrutar-las-celebraciones-2/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 diciembre 2026",
-      "raw_text": "28 diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/28/vuelve-la-fiesta-del-teatro-independiente-todo-listo-para-el-21-festival-de-teatro-verano-festeve-2027-en-valparaiso-y-casablanca/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 diciembre 2026",
-      "raw_text": "28 diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/28/direccion-del-trabajo-suspendio-labores-de-72-trabajadores-del-comercio-para-proteger-su-derecho-al-descanso-en-el-feriado-de-navidad/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Quilpué Audiovisual cierra su cartelera anual de cine chileno con cinco películas y homenajes a Shenda Román y Patricio Guzmán",
-      "raw_text": "Las exhibiciones se realizarán los martes 22, 29 y el lunes 28 de diciembre, a las 17:00 y 19:00 horas, en el Teatro Municipal Juan Bustos Ramírez. Todas las funciones tendrán entrada liberada y el ingreso será por orden de llegada.",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "G5 Noticias",
-      "source_url": "https://g5noticias.cl/2026/12/22/quilpue-audiovisual-cierra-su-cartelera-anual-de-cine-chileno-con-cinco-peliculas-y-homenajes-a-shenda-roman-y-patricio-guzman/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Actividades Tradicionales",
-      "raw_text": "Mulchén celebra cada año su aniversario, el 28 de diciembre, con diversas actividades para toda la comunidad. En los últimos años, la Municipalidad ha puesto especial énfasis en la gala de reconocimiento, donde se destacan a agrupaciones y ciudadanos distinguidos en la Casa de la Cultura, así como en un show artístico en la Plaza de Armas, que permite a los vecinos disfrutar de música, danza y otras expresiones culturales.",
-      "date": "2026-12-28",
-      "commune": "Mulchén",
-      "source": "Municipalidad de Mulchén",
-      "source_url": "https://www.munimulchen.cl/actividades-tradicionales/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 de diciembre",
-      "raw_text": "Lunes 28 de diciembre",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/musica-a-la-carta/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Lunes 28 de diciembre",
-      "raw_text": "Lunes 28 de diciembre",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/un-paseo-por-la-musica/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 07:35",
-      "raw_text": "28 de diciembre de 2026, 07:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:57",
-      "raw_text": "28 de diciembre de 2026, 14:57",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:59",
-      "raw_text": "28 de diciembre de 2026, 14:59",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:59",
-      "raw_text": "28 de diciembre de 2026, 14:59",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:59",
-      "raw_text": "28 de diciembre de 2026, 14:59",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:59",
-      "raw_text": "28 de diciembre de 2026, 14:59",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 14:59",
-      "raw_text": "28 de diciembre de 2026, 14:59",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:02",
-      "raw_text": "28 de diciembre de 2026, 15:02",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:05",
-      "raw_text": "28 de diciembre de 2026, 15:05",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:35",
-      "raw_text": "28 de diciembre de 2026, 15:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:35",
-      "raw_text": "28 de diciembre de 2026, 15:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:35",
-      "raw_text": "28 de diciembre de 2026, 15:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:35",
-      "raw_text": "28 de diciembre de 2026, 15:35",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/04/te-gustan-filtran-la-lista-de-humoristas-que-desafiaran-al-monstruo-en-el-festival-de-vina-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/musica",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/concierto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 15:38",
-      "raw_text": "28 de diciembre de 2026, 15:38",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/04/te-gustan-filtran-la-lista-de-humoristas-que-desafiaran-al-monstruo-en-el-festival-de-vina-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/musica",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/concierto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:10",
-      "raw_text": "28 de diciembre de 2026, 16:10",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/04/te-gustan-filtran-la-lista-de-humoristas-que-desafiaran-al-monstruo-en-el-festival-de-vina-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/musica",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/concierto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:51",
-      "raw_text": "28 de diciembre de 2026, 16:51",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/04/te-gustan-filtran-la-lista-de-humoristas-que-desafiaran-al-monstruo-en-el-festival-de-vina-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/musica",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/concierto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 16:58",
-      "raw_text": "28 de diciembre de 2026, 16:58",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/24/gobernador-cumple-fallo-judicial-y-pide-disculpas-publicas-a-ex-funcionaria/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/28/crimen-de-navidad-ignoran-tecnologia-para-robar-obras-de-arte-en-la-casa-pencopolitana-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/26/festival-plural-2026-reunio-a-mil-personas-en-historico-barrio-de-tome-pese-a-dificultades-de-financiamiento-cultural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/07/luis-miguel-anuncio-concierto-en-chile-para-diciembre-de-2027-cuando-comenzara-la-preventa-de-entradas/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/04/te-gustan-filtran-la-lista-de-humoristas-que-desafiaran-al-monstruo-en-el-festival-de-vina-2027/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/21/con-todo-el-espiritu-de-las-fiestas-ucsc-realizara-concierto-navideno-en-la-catedral-de-concepcion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/11/14/the-50-best-vineyards-llegaran-al-biobio-para-conocer-sus-vinos-en-la-precuela-de-un-evento-mas-grande/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/obras-de-arte/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/2026/12/17/la-agenda-del-teatro-biobio-para-enero-2027-beneficios-de-tener-un-sistema-de-financiamiento-mixto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/musica",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-plural-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/concierto/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de diciembre de 2026, 17:09",
-      "raw_text": "28 de diciembre de 2026, 17:09",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "Sabes.cl",
-      "source_url": "https://sabes.cl/tag/festival-de-vina-del-mar/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de Diciembre 2026",
-      "raw_text": "28 de Diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de Diciembre 2026",
-      "raw_text": "28 de Diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "28 de Diciembre 2026",
-      "raw_text": "28 de Diciembre 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/28/manifestaciones-de-docentes-en-lota.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Balance de seguridad tras fin de semana largo - TVU Noticias 2 PM - 28 de diciembre de 2026",
-      "raw_text": "Balance de seguridad tras fin de semana largo - TVU Noticias 2 PM - 28 de diciembre de 2026",
-      "date": "2026-12-28",
-      "commune": null,
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/28/manifestaciones-de-docentes-en-lota.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-regional-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/25/feriado-por-navidad-como-funcionara-el-comercio-este-viernes.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/24/viviendas-en-miramar-y-viajes-por-navidad.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/23/relleno-en-humedal-paicavi-y-crisis-mapocho.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/22/alerta-en-biobio-mascotas-en-navidad-y-puente-chacabuco-matinal-siempre-juntos-22-de-diciembre.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/21/dengue-salud-visual-y-navidad-matinal-siempre-juntos-21-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/20/sinfonica-y-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-el-concierto-navijazz.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/18/cambio-de-gabinete-de-presidente-kast-matinal-siempre-juntos-18-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/17/festival-plural-2026-matinal-siempre-juntos-17-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/16/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-antesala-de-ley-de-los-60-minutos-de-actividad-fisica.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/16/juegos-de-agua-en-parque-ecuador-matinal-siempre-juntos-16-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/15/inti-illimani-se-presenta-en-concepcion-matinal-siempre-juntos-15-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/14/robo-del-siglo-y-diligencias-del-robo-en-bci-matinal-siempre-juntos-14-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/11/noche-de-todas-las-artes-en-la-pinacoteca.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/2026/12/11/huachipato-y-el-leon-de-collao-suman-refuerzos-la-cancha-es-nuestra-11-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/11/agenda-ministros-vivienda-seguridad-biobio.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/tvu-noticias/2026/12/10/obras-de-conservacion-del-puente-juan-pablo-ii-tvu-noticias-central-10-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/10/apertura-plaza-peru-matinal.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/siempre-juntos/2026/12/09/lanzan-nuevo-subsidio-electrico.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/programas/2026/12/07/comenzo-torneo-julio-vergara-en-huachipato-la-cancha-es-nuestra-7-de-diciembre-de-2026.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "raw_text": "Manifestaciones de docentes en Lota - Matinal Siempre Juntos - 28 de diciembre 2026",
-      "date": "2026-12-28",
-      "commune": "Lota",
-      "source": "TVU Prensa",
-      "source_url": "https://www.tvu.cl/prensa/2026/12/07/feriado-del-8-de-diciembre-como-funcionara-el-comercio-este-martes.html",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
     {
       "title": "29 DE DICIEMBRE",
       "raw_text": "29 DE DICIEMBRE",
