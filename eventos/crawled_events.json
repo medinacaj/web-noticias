@@ -1,20 +1,71 @@
 {
   "_notes": "Generado por actualizar.py. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-29T17:21:22",
+  "generated_at": "2026-12-30T17:09:34",
   "summary": {
-    "sources_attempted": 7,
-    "sources_ok": 7,
-    "sources_failed": 0,
-    "events_found": 2,
-    "events_inserted": 1,
+    "sources_attempted": 40,
+    "sources_ok": 30,
+    "sources_failed": 10,
+    "events_found": 5,
+    "events_inserted": 2,
     "events_merged": 0,
-    "possible_events": 14,
-    "quarantined_candidates": 1,
-    "candidates": 0,
-    "revalidation_attempts": 2,
-    "revalidated_ok": 2,
-    "errors": [],
-    "skipped_by_cadence": 48
+    "possible_events": 40,
+    "quarantined_candidates": 30,
+    "candidates": 1,
+    "revalidation_attempts": 3,
+    "revalidated_ok": 3,
+    "errors": [
+      {
+        "source": "Municipalidad de San Pedro de la Paz",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
+      },
+      {
+        "source": "Municipalidad de Talcahuano",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      },
+      {
+        "source": "Municipalidad de Tomé",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Municipalidad de Santa Juana",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Municipalidad de Lebu",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Municipalidad de Tirúa",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
+      },
+      {
+        "source": "Municipalidad de Antuco",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
+      },
+      {
+        "source": "Municipalidad de Quilaco",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
+      },
+      {
+        "source": "Municipalidad de Tucapel",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Municipalidad de Curanilahue",
+        "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
+      }
+    ],
+    "feeds": [
+      {
+        "source": "Municipalidad de Arauco",
+        "feeds": [
+          "https://muniarauco.cl/eventos/?ical=1",
+          "https://muniarauco.cl/wp-json/tribe/events/v1/events?per_page=50",
+          "https://muniarauco.cl/?post_type=tribe_events&ical=1&eventDisplay=list"
+        ]
+      }
+    ],
+    "skipped_by_cadence": 15
   },
   "events": [
     {
@@ -49,7 +100,7 @@
           "type": "ticketing",
           "priority": 2,
           "official": false,
-          "seen_at": "2026-12-29T17:20:44"
+          "seen_at": "2026-12-30T17:04:56"
         }
       ],
       "changes": []
@@ -86,7 +137,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-29T17:20:44"
+          "seen_at": "2026-12-30T17:04:56"
         }
       ],
       "changes": []
@@ -123,7 +174,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-29T17:20:44"
+          "seen_at": "2026-12-30T17:04:56"
         }
       ],
       "changes": []
@@ -160,7 +211,7 @@
           "type": "municipal",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-29T17:20:44"
+          "seen_at": "2026-12-30T17:04:56"
         }
       ],
       "changes": []
@@ -187,7 +238,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-29T17:20:51",
+      "discovered_at": "2026-12-30T17:08:50",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -199,7 +250,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-29T17:20:51"
+          "seen_at": "2026-12-30T17:08:50"
         }
       ],
       "changes": []
@@ -209,8 +260,8 @@
     {
       "source_name": "Corcudec (Teatro UdeC)",
       "source_url": "https://www.corcudec.cl/",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:20:55",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:44",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 8,
@@ -223,8 +274,8 @@
     {
       "source_name": "Corcudec / Teatro Universidad de Concepción — Ticketplus",
       "source_url": "https://ticketplus.cl/c/corporacion-cultural-universidad-de-concepcion",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:20:45",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:33",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -237,8 +288,8 @@
     {
       "source_name": "Festival Internacional de Teatro del Biobío (FTB)",
       "source_url": "https://ftb.cl/",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:20:51",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:50",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 15,
@@ -249,10 +300,472 @@
       "error": null
     },
     {
+      "source_name": "Municipalidad de Alto Biobío",
+      "source_url": "https://munialtobiobio.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:09:34",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 21,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Antuco",
+      "source_url": "https://www.antuco.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:40",
+      "ok": 0,
+      "http_status": 200,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Antuco"
+    },
+    {
+      "source_name": "Municipalidad de Arauco",
+      "source_url": "https://muniarauco.cl/cultura/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:20",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 25,
+      "events_found": 1,
+      "events_inserted": 1,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Cabrero",
+      "source_url": "https://www.cabrero.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:43",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 3,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Cañete",
+      "source_url": "https://municanete.cl/v2/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:09",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 9,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 1,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Chiguayante",
+      "source_url": "https://chiguayante.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:14",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 9,
+      "events_found": 2,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Concepción",
+      "source_url": "https://www.concepcion.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:25",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 2,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Contulmo",
+      "source_url": "https://www.contulmo.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:05",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 2,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 2,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Coronel",
+      "source_url": "https://www.coronel.cl/noticias/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:23",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 5,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Curanilahue",
+      "source_url": "https://www.curanilahue.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:09:16",
+      "ok": 0,
+      "http_status": null,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Curanilahue"
+    },
+    {
+      "source_name": "Municipalidad de Florida",
+      "source_url": "https://muniflorida.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:46",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 4,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 1,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Hualpén",
+      "source_url": "http://www.hualpenciudad.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:40",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 18,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Hualqui",
+      "source_url": "https://www.munihualqui.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:22",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 25,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Laja",
+      "source_url": "https://www.munilaja.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:22",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 15,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Lebu",
+      "source_url": "https://lebu.cl/eventos/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:09",
+      "ok": 0,
+      "http_status": 403,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_name": "Municipalidad de Los Álamos",
+      "source_url": "https://munilosalamos.cl/categoria/noticias/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:32",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 1,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Los Ángeles",
+      "source_url": "https://www.losangeles.cl/category/noticias/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:43",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 1,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Lota",
+      "source_url": "https://lota.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:51",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 25,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Mulchén",
+      "source_url": "https://www.munimulchen.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:02",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 6,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Nacimiento",
+      "source_url": "https://www.nacimiento.cl/actividades",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:19",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 25,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 5,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Negrete",
+      "source_url": "https://www.muninegrete.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:17",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 16,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Penco",
+      "source_url": "https://penco.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:16",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 5,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Quilaco",
+      "source_url": "https://www.quilaco.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:34",
+      "ok": 0,
+      "http_status": null,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Quilaco"
+    },
+    {
+      "source_name": "Municipalidad de Quilleco",
+      "source_url": "https://municipalidadquilleco.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:07:29",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 1,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de San Pedro de la Paz",
+      "source_url": "https://www.sanpedrodelapaz.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:00",
+      "ok": 0,
+      "http_status": null,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de San Pedro de la Paz"
+    },
+    {
+      "source_name": "Municipalidad de San Rosendo",
+      "source_url": "https://www.municipalidadsanrosendo.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:25",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 16,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 16,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Santa Bárbara",
+      "source_url": "https://www.santabarbara.cl/noticias/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:07",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 13,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 1,
+      "error": null
+    },
+    {
+      "source_name": "Municipalidad de Santa Juana",
+      "source_url": "https://www.santajuana.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:25",
+      "ok": 0,
+      "http_status": 403,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_name": "Municipalidad de Talcahuano",
+      "source_url": "https://www.talcahuano.cl/actividades",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:07",
+      "ok": 0,
+      "http_status": null,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source_name": "Municipalidad de Tirúa",
+      "source_url": "https://www.tirua.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:06:34",
+      "ok": 0,
+      "http_status": 200,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "Ningún dominio candidato se identificó como sitio de la Municipalidad de Tirúa"
+    },
+    {
+      "source_name": "Municipalidad de Tomé",
+      "source_url": "https://www.tome.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:05:14",
+      "ok": 0,
+      "http_status": 403,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_name": "Municipalidad de Tucapel",
+      "source_url": "https://www.munitucapel.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:08",
+      "ok": 0,
+      "http_status": 403,
+      "pages_fetched": 0,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_name": "Municipalidad de Yumbel",
+      "source_url": "https://yumbel.cl/",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:30",
+      "ok": 1,
+      "http_status": 200,
+      "pages_fetched": 3,
+      "events_found": 0,
+      "events_inserted": 0,
+      "events_merged": 0,
+      "possible_found": 0,
+      "error": null
+    },
+    {
       "source_name": "PuntoTicket — todos los eventos",
       "source_url": "https://www.puntoticket.com/todos",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:21:22",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:09:25",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
@@ -265,8 +778,8 @@
     {
       "source_name": "Teatro Biobío",
       "source_url": "https://teatrobiobio.cl/",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:21:03",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:45",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 2,
@@ -279,8 +792,8 @@
     {
       "source_name": "Teatro Biobío — Ticketplus",
       "source_url": "https://ticketplus.cl/en/companies/teatro-biobio",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:20:46",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:08:31",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -293,8 +806,8 @@
     {
       "source_name": "Ticketplus — Región del Biobío",
       "source_url": "https://ticketplus.cl/en/states/region-del-bio-bio",
-      "started_at": "2026-12-29T17:20:44",
-      "finished_at": "2026-12-29T17:21:22",
+      "started_at": "2026-12-30T17:04:56",
+      "finished_at": "2026-12-30T17:09:21",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 30,
@@ -321,15 +834,15 @@
       "refresh_interval_hours": 48
     },
     "Corcudec (Teatro UdeC)": {
-      "last_checked_at": "2026-12-29T17:20:55",
-      "last_success_at": "2026-12-29T17:20:55",
+      "last_checked_at": "2026-12-30T17:08:44",
+      "last_success_at": "2026-12-30T17:08:44",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Corcudec / Teatro Universidad de Concepción — Ticketplus": {
-      "last_checked_at": "2026-12-29T17:20:45",
-      "last_success_at": "2026-12-29T17:20:45",
+      "last_checked_at": "2026-12-30T17:08:33",
+      "last_success_at": "2026-12-30T17:08:33",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -356,8 +869,8 @@
       "refresh_interval_hours": 48
     },
     "Festival Internacional de Teatro del Biobío (FTB)": {
-      "last_checked_at": "2026-12-29T17:20:51",
-      "last_success_at": "2026-12-29T17:20:51",
+      "last_checked_at": "2026-12-30T17:08:50",
+      "last_success_at": "2026-12-30T17:08:50",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -384,232 +897,232 @@
       "refresh_interval_hours": 48
     },
     "Municipalidad de Alto Biobío": {
-      "last_checked_at": "2026-12-28T20:11:04",
-      "last_success_at": "2026-12-28T20:11:04",
+      "last_checked_at": "2026-12-30T17:09:34",
+      "last_success_at": "2026-12-30T17:09:34",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Antuco": {
-      "last_checked_at": "2026-12-28T20:08:11",
+      "last_checked_at": "2026-12-30T17:06:40",
       "last_success_at": null,
       "last_http_status": 200,
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Arauco": {
-      "last_checked_at": "2026-12-28T20:08:58",
-      "last_success_at": "2026-12-28T20:08:58",
+      "last_checked_at": "2026-12-30T17:07:20",
+      "last_success_at": "2026-12-30T17:07:20",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cabrero": {
-      "last_checked_at": "2026-12-28T20:08:09",
-      "last_success_at": "2026-12-28T20:08:09",
+      "last_checked_at": "2026-12-30T17:06:43",
+      "last_success_at": "2026-12-30T17:06:43",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Cañete": {
-      "last_checked_at": "2026-12-28T20:07:52",
-      "last_success_at": "2026-12-28T20:07:52",
+      "last_checked_at": "2026-12-30T17:06:09",
+      "last_success_at": "2026-12-30T17:06:09",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Chiguayante": {
-      "last_checked_at": "2026-12-28T20:07:04",
-      "last_success_at": "2026-12-28T20:07:04",
+      "last_checked_at": "2026-12-30T17:05:14",
+      "last_success_at": "2026-12-30T17:05:14",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Concepción": {
-      "last_checked_at": "2026-12-28T20:07:16",
-      "last_success_at": "2026-12-28T20:07:16",
+      "last_checked_at": "2026-12-30T17:05:25",
+      "last_success_at": "2026-12-30T17:05:25",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Contulmo": {
-      "last_checked_at": "2026-12-28T20:07:53",
-      "last_success_at": "2026-12-28T20:07:53",
+      "last_checked_at": "2026-12-30T17:06:05",
+      "last_success_at": "2026-12-30T17:06:05",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Coronel": {
-      "last_checked_at": "2026-12-28T20:07:09",
-      "last_success_at": "2026-12-28T20:07:09",
+      "last_checked_at": "2026-12-30T17:05:23",
+      "last_success_at": "2026-12-30T17:05:23",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Curanilahue": {
-      "last_checked_at": "2026-12-28T20:10:25",
+      "last_checked_at": "2026-12-30T17:09:16",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Florida": {
-      "last_checked_at": "2026-12-28T20:07:37",
-      "last_success_at": "2026-12-28T20:07:37",
+      "last_checked_at": "2026-12-30T17:05:46",
+      "last_success_at": "2026-12-30T17:05:46",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualpén": {
-      "last_checked_at": "2026-12-28T20:07:27",
-      "last_success_at": "2026-12-28T20:07:27",
+      "last_checked_at": "2026-12-30T17:05:40",
+      "last_success_at": "2026-12-30T17:05:40",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Hualqui": {
-      "last_checked_at": "2026-12-28T20:07:24",
-      "last_success_at": "2026-12-28T20:07:24",
+      "last_checked_at": "2026-12-30T17:06:22",
+      "last_success_at": "2026-12-30T17:06:22",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Laja": {
-      "last_checked_at": "2026-12-28T20:08:42",
-      "last_success_at": "2026-12-28T20:08:42",
+      "last_checked_at": "2026-12-30T17:07:22",
+      "last_success_at": "2026-12-30T17:07:22",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lebu": {
-      "last_checked_at": "2026-12-28T20:07:53",
+      "last_checked_at": "2026-12-30T17:06:09",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Álamos": {
-      "last_checked_at": "2026-12-28T20:07:53",
-      "last_success_at": null,
-      "last_http_status": 403,
-      "consecutive_failures": 52,
+      "last_checked_at": "2026-12-30T17:06:32",
+      "last_success_at": "2026-12-30T17:06:32",
+      "last_http_status": 200,
+      "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Los Ángeles": {
-      "last_checked_at": "2026-12-28T20:08:06",
-      "last_success_at": "2026-12-28T20:08:06",
+      "last_checked_at": "2026-12-30T17:06:43",
+      "last_success_at": "2026-12-30T17:06:43",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Lota": {
-      "last_checked_at": "2026-12-28T20:07:44",
-      "last_success_at": "2026-12-28T20:07:44",
+      "last_checked_at": "2026-12-30T17:05:51",
+      "last_success_at": "2026-12-30T17:05:51",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Mulchén": {
-      "last_checked_at": "2026-12-28T20:08:32",
-      "last_success_at": "2026-12-28T20:08:32",
+      "last_checked_at": "2026-12-30T17:07:02",
+      "last_success_at": "2026-12-30T17:07:02",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Nacimiento": {
-      "last_checked_at": "2026-12-28T20:08:47",
-      "last_success_at": "2026-12-28T20:08:47",
+      "last_checked_at": "2026-12-30T17:07:19",
+      "last_success_at": "2026-12-30T17:07:19",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Negrete": {
-      "last_checked_at": "2026-12-28T20:09:42",
-      "last_success_at": "2026-12-28T20:09:42",
+      "last_checked_at": "2026-12-30T17:08:17",
+      "last_success_at": "2026-12-30T17:08:17",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Penco": {
-      "last_checked_at": "2026-12-28T20:06:58",
-      "last_success_at": "2026-12-28T20:06:58",
+      "last_checked_at": "2026-12-30T17:05:16",
+      "last_success_at": "2026-12-30T17:05:16",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilaco": {
-      "last_checked_at": "2026-12-28T20:08:59",
+      "last_checked_at": "2026-12-30T17:07:34",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Quilleco": {
-      "last_checked_at": "2026-12-28T20:09:05",
-      "last_success_at": "2026-12-28T20:09:05",
+      "last_checked_at": "2026-12-30T17:07:29",
+      "last_success_at": "2026-12-30T17:07:29",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Pedro de la Paz": {
-      "last_checked_at": "2026-12-28T20:06:49",
+      "last_checked_at": "2026-12-30T17:05:00",
       "last_success_at": null,
       "last_http_status": null,
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "refresh_interval_hours": 24
     },
     "Municipalidad de San Rosendo": {
-      "last_checked_at": "2026-12-28T20:09:53",
-      "last_success_at": "2026-12-28T20:09:53",
+      "last_checked_at": "2026-12-30T17:08:25",
+      "last_success_at": "2026-12-30T17:08:25",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Bárbara": {
-      "last_checked_at": "2026-12-28T20:09:44",
-      "last_success_at": "2026-12-28T20:09:44",
+      "last_checked_at": "2026-12-30T17:08:07",
+      "last_success_at": "2026-12-30T17:08:07",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Municipalidad de Santa Juana": {
-      "last_checked_at": "2026-12-28T20:07:17",
+      "last_checked_at": "2026-12-30T17:05:25",
       "last_success_at": "2026-12-14T01:03:47",
+      "last_http_status": 403,
+      "consecutive_failures": 13,
+      "refresh_interval_hours": 24
+    },
+    "Municipalidad de Talcahuano": {
+      "last_checked_at": "2026-12-30T17:05:07",
+      "last_success_at": null,
+      "last_http_status": null,
+      "consecutive_failures": 53,
+      "refresh_interval_hours": 24
+    },
+    "Municipalidad de Tirúa": {
+      "last_checked_at": "2026-12-30T17:06:34",
+      "last_success_at": null,
+      "last_http_status": 200,
+      "consecutive_failures": 53,
+      "refresh_interval_hours": 24
+    },
+    "Municipalidad de Tomé": {
+      "last_checked_at": "2026-12-30T17:05:14",
+      "last_success_at": null,
+      "last_http_status": 403,
+      "consecutive_failures": 53,
+      "refresh_interval_hours": 24
+    },
+    "Municipalidad de Tucapel": {
+      "last_checked_at": "2026-12-30T17:08:08",
+      "last_success_at": "2026-12-15T06:48:30",
       "last_http_status": 403,
       "consecutive_failures": 12,
       "refresh_interval_hours": 24
     },
-    "Municipalidad de Talcahuano": {
-      "last_checked_at": "2026-12-28T20:06:55",
-      "last_success_at": null,
-      "last_http_status": null,
-      "consecutive_failures": 52,
-      "refresh_interval_hours": 24
-    },
-    "Municipalidad de Tirúa": {
-      "last_checked_at": "2026-12-28T20:08:05",
-      "last_success_at": null,
-      "last_http_status": 200,
-      "consecutive_failures": 52,
-      "refresh_interval_hours": 24
-    },
-    "Municipalidad de Tomé": {
-      "last_checked_at": "2026-12-28T20:06:58",
-      "last_success_at": null,
-      "last_http_status": 403,
-      "consecutive_failures": 52,
-      "refresh_interval_hours": 24
-    },
-    "Municipalidad de Tucapel": {
-      "last_checked_at": "2026-12-28T20:09:42",
-      "last_success_at": "2026-12-15T06:48:30",
-      "last_http_status": 403,
-      "consecutive_failures": 11,
-      "refresh_interval_hours": 24
-    },
     "Municipalidad de Yumbel": {
-      "last_checked_at": "2026-12-28T20:10:04",
-      "last_success_at": "2026-12-28T20:10:04",
+      "last_checked_at": "2026-12-30T17:08:30",
+      "last_success_at": "2026-12-30T17:08:30",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
@@ -636,8 +1149,8 @@
       "refresh_interval_hours": 48
     },
     "PuntoTicket — todos los eventos": {
-      "last_checked_at": "2026-12-29T17:21:22",
-      "last_success_at": "2026-12-29T17:21:22",
+      "last_checked_at": "2026-12-30T17:09:25",
+      "last_success_at": "2026-12-30T17:09:25",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -664,22 +1177,22 @@
       "refresh_interval_hours": 48
     },
     "Teatro Biobío": {
-      "last_checked_at": "2026-12-29T17:21:03",
-      "last_success_at": "2026-12-29T17:21:03",
+      "last_checked_at": "2026-12-30T17:08:45",
+      "last_success_at": "2026-12-30T17:08:45",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Biobío — Ticketplus": {
-      "last_checked_at": "2026-12-29T17:20:46",
-      "last_success_at": "2026-12-29T17:20:46",
+      "last_checked_at": "2026-12-30T17:08:31",
+      "last_success_at": "2026-12-30T17:08:31",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Ticketplus — Región del Biobío": {
-      "last_checked_at": "2026-12-29T17:21:22",
-      "last_success_at": "2026-12-29T17:21:22",
+      "last_checked_at": "2026-12-30T17:09:21",
+      "last_success_at": "2026-12-30T17:09:21",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -693,39 +1206,6 @@
     }
   },
   "skipped_by_cadence": [
-    "Municipalidad de Concepción",
-    "Municipalidad de Talcahuano",
-    "Municipalidad de Hualpén",
-    "Municipalidad de San Pedro de la Paz",
-    "Municipalidad de Chiguayante",
-    "Municipalidad de Penco",
-    "Municipalidad de Tomé",
-    "Municipalidad de Coronel",
-    "Municipalidad de Lota",
-    "Municipalidad de Hualqui",
-    "Municipalidad de Santa Juana",
-    "Municipalidad de Florida",
-    "Municipalidad de Arauco",
-    "Municipalidad de Cañete",
-    "Municipalidad de Contulmo",
-    "Municipalidad de Curanilahue",
-    "Municipalidad de Lebu",
-    "Municipalidad de Los Álamos",
-    "Municipalidad de Tirúa",
-    "Municipalidad de Los Ángeles",
-    "Municipalidad de Antuco",
-    "Municipalidad de Cabrero",
-    "Municipalidad de Laja",
-    "Municipalidad de Mulchén",
-    "Municipalidad de Nacimiento",
-    "Municipalidad de Negrete",
-    "Municipalidad de Quilaco",
-    "Municipalidad de Quilleco",
-    "Municipalidad de San Rosendo",
-    "Municipalidad de Santa Bárbara",
-    "Municipalidad de Tucapel",
-    "Municipalidad de Yumbel",
-    "Municipalidad de Alto Biobío",
     "Passline",
     "TuAcceso",
     "PrimeTicket",
@@ -744,168 +1224,6 @@
   ],
   "possible_events": [
     {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/municipio/dom/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2026/12/fosis-lanzamiento-regional-programa-habitabilidad-2026/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2025/02/con-inversion-historica-se-inician-obras-del-paseo-ferroviario-en-san-rosendo/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/tag/programa-red-local-de-apoyos-y-cuidados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2025/02/programa-vinculos-malon-metodologico/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2025/03/feria-oferta-programatica-2025/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2025/02/prlac-actividad-moviendonos-al-ritmo-del-agua/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2024/12/san-rosendo-programa-de-accion-regional-contra-la-discriminacion/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2024/01/autoridades-realizan-visita-en-el-marco-del-trabajo-desarrollado-por-el-programa-red-local-de-apoyos-y-cuidados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2023/12/prlac-san-rosendo-desarrollo-diversas-actividades-conmemorando-la-diversidad-por-construir-un-mundo-inclusivo/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2023/06/en-un-entorno-familiar-programa-red-local-de-apoyos-y-cuidados-realizo-mateada-recreativa/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2023/03/programa-red-local-de-apoyos-resalto-el-rol-de-cuidadoras-en-el-marco-del-mes-de-la-mujer/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2022/12/con-actividad-participativa-y-recreativa-se-conmemoro-dia-internacional-de-las-personas-con-discapacidad/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2022/04/seremi-de-desarrollo-social-visito-la-comuna-para-conocer-desarrollo-del-programa-red-local-de-apoyos-y-cuidados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "29 DE DICIEMBRE",
-      "raw_text": "29 DE DICIEMBRE",
-      "date": "2026-12-29",
-      "commune": "San Rosendo",
-      "source": "Municipalidad de San Rosendo",
-      "source_url": "https://municipalidadsanrosendo.cl/2021/10/llamado-a-concurso-para-cargo-gestora-comunitarioa-del-programa-red-local-de-apoyos-y-cuidados/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Martes 29 de diciembre",
-      "raw_text": "Martes 29 de diciembre",
-      "date": "2026-12-29",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/musica-a-la-carta/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
-      "title": "Martes 29 de diciembre",
-      "raw_text": "Martes 29 de diciembre",
-      "date": "2026-12-29",
-      "commune": null,
-      "source": "Radio UdeC",
-      "source_url": "https://www.radioudec.cl/un-paseo-por-la-musica/",
-      "reason": "Texto con fecha futura sin datos estructurados"
-    },
-    {
       "title": "• El último día de atención presencial en bancos será el miércoles 30 de diciembre en horario bancario habitual.",
       "raw_text": "• El último día de atención presencial en bancos será el miércoles 30 de diciembre en horario bancario habitual.",
       "date": "2026-12-30",
@@ -921,6 +1239,159 @@
       "commune": null,
       "source": "Diario Concepción — Cultura",
       "source_url": "https://www.diarioconcepcion.cl/cultura/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/municipio/dom/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2026/12/fosis-lanzamiento-regional-programa-habitabilidad-2026/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2025/02/con-inversion-historica-se-inician-obras-del-paseo-ferroviario-en-san-rosendo/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/tag/programa-red-local-de-apoyos-y-cuidados/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2025/02/programa-vinculos-malon-metodologico/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2025/03/feria-oferta-programatica-2025/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2025/02/prlac-actividad-moviendonos-al-ritmo-del-agua/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2024/12/san-rosendo-programa-de-accion-regional-contra-la-discriminacion/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2024/01/autoridades-realizan-visita-en-el-marco-del-trabajo-desarrollado-por-el-programa-red-local-de-apoyos-y-cuidados/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2023/12/prlac-san-rosendo-desarrollo-diversas-actividades-conmemorando-la-diversidad-por-construir-un-mundo-inclusivo/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2023/06/en-un-entorno-familiar-programa-red-local-de-apoyos-y-cuidados-realizo-mateada-recreativa/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2023/03/programa-red-local-de-apoyos-resalto-el-rol-de-cuidadoras-en-el-marco-del-mes-de-la-mujer/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2022/12/con-actividad-participativa-y-recreativa-se-conmemoro-dia-internacional-de-las-personas-con-discapacidad/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2022/04/seremi-de-desarrollo-social-visito-la-comuna-para-conocer-desarrollo-del-programa-red-local-de-apoyos-y-cuidados/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 DE DICIEMBRE",
+      "raw_text": "30 DE DICIEMBRE",
+      "date": "2026-12-30",
+      "commune": "San Rosendo",
+      "source": "Municipalidad de San Rosendo",
+      "source_url": "https://municipalidadsanrosendo.cl/2021/10/llamado-a-concurso-para-cargo-gestora-comunitarioa-del-programa-red-local-de-apoyos-y-cuidados/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "30 de Diciembre de 2026",
+      "raw_text": "30 de Diciembre de 2026",
+      "date": "2026-12-30",
+      "commune": "Santa Bárbara",
+      "source": "Municipalidad de Santa Bárbara",
+      "source_url": "https://www.santabarbara.cl/noticias/",
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
@@ -1029,6 +1500,24 @@
       "commune": null,
       "source": "G5 Noticias",
       "source_url": "https://g5noticias.cl/2026/12/09/colegio-de-profesores-y-gremios-denuncian-plan-de-despidos-masivos-que-amenaza-el-funcionamiento-tanto-del-sistema-publico-como-de-la-educacion-chilena/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "La empresa Frontel informa a los vecinos y vecinas de Contulmo que el jueves 31 de diciembre de 2026 no...",
+      "raw_text": "La empresa Frontel informa a los vecinos y vecinas de Contulmo que el jueves 31 de diciembre de 2026 no...",
+      "date": "2026-12-31",
+      "commune": "Contulmo",
+      "source": "Municipalidad de Contulmo",
+      "source_url": "https://www.contulmo.cl/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Oficina Comercial de Frontel en Contulmo no atenderá público el jueves 31 de diciembre",
+      "raw_text": "Oficina Comercial de Frontel en Contulmo no atenderá público el jueves 31 de diciembre",
+      "date": "2026-12-31",
+      "commune": "Contulmo",
+      "source": "Municipalidad de Contulmo",
+      "source_url": "https://www.contulmo.cl/",
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
@@ -1815,6 +2304,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "ELECCIÓN TALLER LABORAL EL GIRASOL PODER Y FUERZA DE MUJER",
+      "raw_text": "Artículo 21 bis de la ley 19.418. «La comisión electoral deberá comunicar al secretario municipal la realización de la elección del directorio con al menos quince días hábiles de anticipación a la fecha fijada para ella. En caso de omitir esta comunicación, la elección no tendrá validez. Esta información deberá ser publicada por el secretario municipal en la página web institucional de la municipalidad al día siguiente hábil de la comunicación y hasta la fecha de la elección…",
+      "date": "2027-01-15",
+      "commune": "Arauco",
+      "source": "Municipalidad de Arauco",
+      "source_url": "https://muniarauco.cl/evento/eleccion-taller-laboral-el-girasol-poder-y-fuerza-de-mujer/",
+      "reason": "Proceso electoral/administrativo interno: verificar acceso público antes de difundir"
+    },
+    {
       "title": "15 al 17 de enero",
       "raw_text": "15 al 17 de enero",
       "date": "2027-01-15",
@@ -1903,6 +2401,15 @@
       "source": "Diario Concepción — Cultura",
       "source_url": "https://www.diarioconcepcion.cl/politica/2026/12/05/salida-ivan-poduje-minvu-reconstruccion-obras-pendientes-biobio.html",
       "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "ELECCIÓN COMITÉ HABITACIONAL LAS ARAUCARIAS",
+      "raw_text": "Artículo 21 bis de la ley 19.418. «La comisión electoral deberá comunicar al secretario municipal la realización de la elección del directorio con al menos quince días hábiles de anticipación a la fecha fijada para ella. En caso de omitir esta comunicación, la elección no tendrá validez. Esta información deberá ser publicada por el secretario municipal en la página web institucional de la municipalidad al día siguiente hábil de la comunicación y hasta la fecha de la elección…",
+      "date": "2027-01-17",
+      "commune": "Arauco",
+      "source": "Municipalidad de Arauco",
+      "source_url": "https://muniarauco.cl/evento/eleccion-comite-habitacional-las-araucarias/",
+      "reason": "Proceso electoral/administrativo interno: verificar acceso público antes de difundir"
     },
     {
       "title": "17 de enero, 19:00 hrs.",
@@ -2244,6 +2751,15 @@
       "commune": "San Rosendo",
       "source": "Municipalidad de San Rosendo",
       "source_url": "https://municipalidadsanrosendo.cl/2025/02/prlac-actividad-moviendonos-al-ritmo-del-agua/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "¡SÉ PARTE DE LA FAGAF 2027! CAÑETE INVITA A EXPOSITORES A PARTICIPAR EN LA FERIA MÁS GRANDE DEL SUR DE CHILE",
+      "raw_text": "La Ilustre Municipalidad de Cañete invita a emprendedores, artesanos, productores y expositores a participar en una nueva edición de la Feria Agrícola, Ganadera y Forestal (FAGAF) 2027, que se desarrollará desde el 28 al 31 de enero de 2027.",
+      "date": "2027-01-28",
+      "commune": "Cañete",
+      "source": "Municipalidad de Cañete",
+      "source_url": "https://municanete.cl/v2/se-parte-de-la-fagaf-2027-canete-invita-a-expositores-a-participar-en-la-feria-mas-grande-del-sur-de-chile/",
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
@@ -2868,6 +3384,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "Comuna",
+      "raw_text": "Desde el municipio se informó que, entre el 1 de abril y el 30 de noviembre, la frecuencia del servicio será cada 15 días, permitiendo asegurar una cobertura ordenada y eficiente en los distintos sectores rurales de la comuna. Asimismo, se recordó a la comunidad que no se realizará servicio en feriados irrenunciables, como ocurre el 1 de mayo.",
+      "date": "2027-04-01",
+      "commune": "Nacimiento",
+      "source": "Municipalidad de Nacimiento",
+      "source_url": "https://nacimiento.cl/noticias/municipalidad-de-nacimiento-informa-calendario-de--23367",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
       "title": "Municipalidad de Nacimiento informa calendario de recolección de residuos domiciliarios en sectores rurales durante abril",
       "raw_text": "Desde el municipio se informó que, entre el 1 de abril y el 30 de noviembre, la frecuencia del servicio será cada 15 días, permitiendo asegurar una cobertura ordenada y eficiente en los distintos sectores rurales de la comuna. Asimismo, se recordó a la comunidad que no se realizará servicio en feriados irrenunciables, como ocurre el 1 de mayo.",
       "date": "2027-04-01",
@@ -2964,6 +3489,15 @@
       "commune": "Nacimiento",
       "source": "Municipalidad de Nacimiento",
       "source_url": "https://nacimiento.cl/noticias/municipalidad-de-nacimiento-informa-calendario-de--23367",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Comuna",
+      "raw_text": "En el marco de la conmemoración del Día de la Convivencia Escolar, el pasado martes 28 de abril se realizó una Feria Preventiva, instancia orientada a fortalecer factores protectores y promover estilos de vida saludables entre niños, niñas y adolescentes de la comuna.",
+      "date": "2027-04-28",
+      "commune": "Nacimiento",
+      "source": "Municipalidad de Nacimiento",
+      "source_url": "https://nacimiento.cl/noticias/feria-preventiva-en-nacimiento-fortalecio-la-convi-23513",
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
@@ -3327,6 +3861,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "Comuna",
+      "raw_text": "La Ilustre Municipalidad de Nacimiento, a través de su Programa de Desarrollo Rural, informó que el próximo miércoles 24 de junio se realizará la entrega de árboles frutales correspondientes a la Compra Comunitaria 2026, iniciativa que busca fortalecer el autoconsumo, promover la reforestación y apoyar el desarrollo de la agricultura familiar campesina.",
+      "date": "2027-06-24",
+      "commune": "Nacimiento",
+      "source": "Municipalidad de Nacimiento",
+      "source_url": "https://nacimiento.cl/noticias/programa-de-desarrollo-rural-realizara-entrega-de--23863",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
       "title": "Programa de Desarrollo Rural realizará entrega de árboles frutales de Compra Comunitaria 2026",
       "raw_text": "La Ilustre Municipalidad de Nacimiento, a través de su Programa de Desarrollo Rural, informó que el próximo miércoles 24 de junio se realizará la entrega de árboles frutales correspondientes a la Compra Comunitaria 2026, iniciativa que busca fortalecer el autoconsumo, promover la reforestación y apoyar el desarrollo de la agricultura familiar campesina.",
       "date": "2027-06-24",
@@ -3409,6 +3952,15 @@
     },
     {
       "title": "Ciclo de Cine Preventivo culminó con una exitosa participación de la comunidad",
+      "raw_text": "Con una gran participación de vecinos y vecinas finalizó este jueves 2 de julio el ciclo de Cine Preventivo \"Mirar, Reflexionar y Prevenir\", iniciativa desarrollada gracias al trabajo conjunto entre SENDA Previene Nacimiento y la Corporación Cultural de Nacimiento, a través de la Casa de la Cultura y el Arte.",
+      "date": "2027-07-02",
+      "commune": "Nacimiento",
+      "source": "Municipalidad de Nacimiento",
+      "source_url": "https://nacimiento.cl/noticias/ciclo-de-cine-preventivo-culmino-con-una-exitosa-p-24027",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Comuna",
       "raw_text": "Con una gran participación de vecinos y vecinas finalizó este jueves 2 de julio el ciclo de Cine Preventivo \"Mirar, Reflexionar y Prevenir\", iniciativa desarrollada gracias al trabajo conjunto entre SENDA Previene Nacimiento y la Corporación Cultural de Nacimiento, a través de la Casa de la Cultura y el Arte.",
       "date": "2027-07-02",
       "commune": "Nacimiento",
@@ -3507,6 +4059,15 @@
       "reason": "Texto con fecha futura sin datos estructurados"
     },
     {
+      "title": "Comuna",
+      "raw_text": "Con el propósito de promover las tradiciones chilenas y generar espacios de encuentro para la comunidad, la Municipalidad de Nacimiento dará inicio el próximo 10 de agosto a una nueva versión de los Talleres de Cueca 2026, iniciativa gratuita dirigida tanto a la comunidad en general como a personas mayores.",
+      "date": "2027-08-10",
+      "commune": "Nacimiento",
+      "source": "Municipalidad de Nacimiento",
+      "source_url": "https://nacimiento.cl/noticias/invitamos-a-participar-en-los-talleres-de-cueca-20-24261",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
       "title": "Invitamos a participar en los Talleres de Cueca 2026",
       "raw_text": "Con el propósito de promover las tradiciones chilenas y generar espacios de encuentro para la comunidad, la Municipalidad de Nacimiento dará inicio el próximo 10 de agosto a una nueva versión de los Talleres de Cueca 2026, iniciativa gratuita dirigida tanto a la comunidad en general como a personas mayores.",
       "date": "2027-08-10",
@@ -3576,6 +4137,15 @@
       "commune": "Alto Biobío",
       "source": "Municipalidad de Alto Biobío",
       "source_url": "https://munialtobiobio.cl/modificacion-fecha-de-cierre-concurso-publico-profesional-arquitecto-y-social-programa-para-pequenas-localidades/",
+      "reason": "Texto con fecha futura sin datos estructurados"
+    },
+    {
+      "title": "Rodrigo Alexis Montero Cuevas",
+      "raw_text": "Rodrigo Alexis Montero Cuevas nació el 26 de agosto de 1983, en el Hospital San Agustín de Florida. Es el primer hijo del matrimonio de Salvador Montero y Olga Cuevas. Es padre de cuatro hijos.",
+      "date": "2027-08-26",
+      "commune": "Florida",
+      "source": "Municipalidad de Florida",
+      "source_url": "https://muniflorida.cl/",
       "reason": "Texto con fecha futura sin datos estructurados"
     }
   ],
@@ -5144,6 +5714,12 @@
       "url": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7068236-financiamiento-universitario-una-mesa-que-definira-la-agenda-de-2028.png",
       "domain": "media.biobiochile.cl",
       "found_on": "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/12/28/financiamiento-universitario-una-mesa-que-definira-la-agenda-de-2028.shtml",
+      "reason": "Enlace externo con pinta de agenda/eventos"
+    },
+    {
+      "url": "https://munilosalamos.gob.cl/noticias/presentacion-de-atencedentes/",
+      "domain": "munilosalamos.gob.cl",
+      "found_on": "https://munilosalamos.cl/categoria/noticias/",
       "reason": "Enlace externo con pinta de agenda/eventos"
     }
   ]
