@@ -1,18 +1,18 @@
 {
   "_notes": "Generado por actualizar.py --nacional. Solo contiene lo que las fuentes publicaron en esta corrida y en corridas anteriores; nada se completa a mano.",
-  "generated_at": "2026-12-31T17:23:12",
+  "generated_at": "2027-01-01T17:39:23",
   "summary": {
     "sources_attempted": 9,
     "sources_ok": 8,
     "sources_failed": 1,
-    "events_found": 66,
-    "events_inserted": 41,
+    "events_found": 77,
+    "events_inserted": 40,
     "events_merged": 0,
-    "possible_events": 3,
+    "possible_events": 1,
     "quarantined_candidates": 0,
     "candidates": 0,
-    "revalidation_attempts": 15,
-    "revalidated_ok": 15,
+    "revalidation_attempts": 17,
+    "revalidated_ok": 17,
     "errors": [
       {
         "source": "ChileCultura (Ministerio de las Culturas)",
@@ -25,158 +25,6 @@
     {
       "title": "Exposición \"Arte en fuga\"",
       "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
-      "date": "2026-12-01",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "19:30",
-      "venue": "1º nivel del Edificio de la Ex Galería de Reos",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Arte_en_fuga_PCdV_web_01.png",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-arte-en-fuga/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-31T17:22:09"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Matta: Memorias de Guerra\"",
-      "description": "Matta: Memorias de guerra reúne una selección significativa de grabados de Roberto Matta (1911-2002), uno de los artistas chilenos de mayor proyección internacional y figura fundamental del surrealismo del siglo XX. La exposición propone una aproximación a su pensamiento artístico y humanista, atravesado por las guerras, los conflictos políticos y las transformaciones sociales de su…",
-      "date": "2026-12-01",
-      "end_date": null,
-      "time": "10:00",
-      "end_time": "18:30",
-      "venue": "Galería de Artes Visuales",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/11/Matta_Memorias_de_guerra_PCdV_web_01.jpg",
-      "discovered_at": "2026-11-24T20:19:50",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/exposicion-matta-memorias-de-guerra/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-31T17:22:09"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Lanzamiento Creative Bureaucracy Festival LATAM",
-      "description": "Una instancia para reflexionar sobre el futuro de la innovación pública en América Latina y conocer una iniciativa que busca impulsar nuevas formas de colabo...",
-      "date": "2026-12-01",
-      "end_date": null,
-      "time": "10:30",
-      "end_time": "10:30",
-      "venue": "Centro Gabriela Mistral - GAM - Sala A1 (Edificio A, piso 1)",
-      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
-      "commune": "Santiago",
-      "category": "Empresarial",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Confirmado",
-      "source": "Centro Cultural Gabriela Mistral (GAM)",
-      "source_url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://gam.cl/media/images/Latam.2e16d0ba.fill-1200x630.png",
-      "discovered_at": "2026-11-18T18:16:30",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Centro Cultural Gabriela Mistral (GAM)",
-          "url": "https://gam.cl/es/que-hacer-en-gam/ideasypensamiento/lanzamiento-creative-bureaucracy-festival-latam/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-31T17:22:09"
-        }
-      ],
-      "changes": [],
-      "region": "Metropolitana"
-    },
-    {
-      "title": "Música Master Class: recursos de estudio e interpretación del piano cubano y latin jazz",
-      "description": "Les invitamos a la clase magistral “Recursos para la interpretación y el estudio del piano cubano y latin jazz” impartido por la pianista Gabriela Cáceres, en sus estudios con la pianista cubana Ariacne Trujillo, como parte de la actividad de cierre y transferencia de conocimientos del proyecto de beca de especialización, financiado por el fondo…",
-      "date": "2026-12-01",
-      "end_date": null,
-      "time": "18:00",
-      "end_time": "19:30",
-      "venue": "Sala de Lectura del Parque Cultural de Valparaíso",
-      "address": "Calle Cumming 590, Cerro Cárcel, Valparaíso",
-      "commune": "Valparaíso",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": null,
-      "price_status": "pending",
-      "status": "Confirmado",
-      "source": "Parque Cultural de Valparaíso",
-      "source_url": "https://parquecultural.cl/events/musica-master-class-recursos-de-estudio-e-interpretacion-del-piano-cubano-y-latin-jazz/",
-      "source_type": "venue",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://parquecultural.cl/wp-content/uploads/2026/12/Mastejazz_PCdV_Web_01.jpg",
-      "discovered_at": "2026-12-02T07:06:49",
-      "changed_at": null,
-      "tags": [],
-      "sources": [
-        {
-          "name": "Parque Cultural de Valparaíso",
-          "url": "https://parquecultural.cl/events/musica-master-class-recursos-de-estudio-e-interpretacion-del-piano-cubano-y-latin-jazz/",
-          "type": "venue",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-31T17:22:09"
-        }
-      ],
-      "changes": [],
-      "region": "Valparaíso"
-    },
-    {
-      "title": "Exposición \"Arte en fuga\"",
-      "description": "La ex Cárcel de Valparaíso, hoy Parque Cultural, será el escenario del 7° Encuentro Internacional de Artes en Cárceles: “Arte en fuga”, una instancia que reúne y visibiliza procesos creativos desarrollados en recintos penitenciarios de Chile y Latinoamérica. En un espacio cuya historia está profundamente vinculada al encierro, este encuentro adquiere un significado especial e…",
       "date": "2026-12-02",
       "end_date": null,
       "time": "10:00",
@@ -206,7 +54,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -244,7 +92,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -282,7 +130,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -320,7 +168,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -358,7 +206,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -396,7 +244,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -434,7 +282,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -472,7 +320,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -510,7 +358,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -548,7 +396,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -586,7 +434,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -624,7 +472,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -662,7 +510,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -700,7 +548,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -738,7 +586,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -776,7 +624,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -814,7 +662,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -852,7 +700,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -890,7 +738,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -928,7 +776,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -966,7 +814,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1004,7 +852,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1042,7 +890,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1080,7 +928,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1118,7 +966,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [
@@ -1221,7 +1069,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1259,7 +1107,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1297,7 +1145,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1335,7 +1183,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1373,7 +1221,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1411,7 +1259,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1449,7 +1297,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1487,7 +1335,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1525,7 +1373,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1563,7 +1411,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1601,7 +1449,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1639,7 +1487,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1677,7 +1525,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1715,7 +1563,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1753,7 +1601,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -1791,7 +1639,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [
@@ -2486,7 +2334,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2524,7 +2372,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2562,7 +2410,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2600,12 +2448,12 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         },
         {
           "name": "Centro Cultural Gabriela Mistral (GAM)",
           "url": "https://gam.cl/es/que-hacer-en-gam/actividades/festival-periscopio-26/",
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [
@@ -2668,7 +2516,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2706,7 +2554,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [
@@ -2825,7 +2673,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2863,7 +2711,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2901,7 +2749,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2939,7 +2787,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -2977,7 +2825,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3015,7 +2863,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3053,7 +2901,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3091,7 +2939,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3129,7 +2977,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3167,7 +3015,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3205,7 +3053,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3243,7 +3091,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3281,7 +3129,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3319,7 +3167,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3357,7 +3205,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3395,7 +3243,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3433,7 +3281,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3471,7 +3319,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3509,7 +3357,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3547,7 +3395,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3585,7 +3433,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3623,7 +3471,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3661,7 +3509,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3699,7 +3547,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3737,7 +3585,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [
@@ -3832,7 +3680,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3870,7 +3718,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3908,7 +3756,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3946,7 +3794,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -3984,7 +3832,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4022,7 +3870,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4060,7 +3908,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4098,7 +3946,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4136,7 +3984,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4174,7 +4022,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4212,7 +4060,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4250,7 +4098,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4288,7 +4136,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4326,7 +4174,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4364,7 +4212,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4402,7 +4250,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4440,7 +4288,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4478,7 +4326,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4516,7 +4364,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4554,7 +4402,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4592,7 +4440,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4630,7 +4478,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4668,7 +4516,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4706,7 +4554,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4744,7 +4592,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4782,7 +4630,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4820,51 +4668,11 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
-    },
-    {
-      "title": "Día Regional del Teatro se celebrará con tres obras gratuitas en Iquique",
-      "description": null,
-      "date": "2026-12-31",
-      "end_date": "2027-01-09",
-      "time": null,
-      "end_time": null,
-      "venue": null,
-      "address": null,
-      "commune": "Iquique",
-      "category": "Cultura",
-      "audience": null,
-      "access": null,
-      "price_value": 0,
-      "price_status": "free",
-      "status": "Por confirmar",
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/eventos-actividades/dia-regional-del-teatro-se-celebrara-con-tres-obras-gratuitas-en-iquique/",
-      "source_type": "aggregator",
-      "source_priority": 1,
-      "official": true,
-      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/guillermo-jorquera-reg-teatro-468x300.png",
-      "discovered_at": "2026-12-31T17:22:30",
-      "changed_at": null,
-      "tags": [
-        "ficha sin datos estructurados"
-      ],
-      "sources": [
-        {
-          "name": "Agenda Cultural del Ministerio de las Culturas",
-          "url": "https://www.cultura.gob.cl/eventos-actividades/dia-regional-del-teatro-se-celebrara-con-tres-obras-gratuitas-en-iquique/",
-          "type": "aggregator",
-          "priority": 1,
-          "official": true,
-          "seen_at": "2026-12-31T17:22:30"
-        }
-      ],
-      "changes": [],
-      "region": "Tarapacá"
     },
     {
       "title": "Exposición \"Arte en fuga\"",
@@ -4898,7 +4706,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4936,7 +4744,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -4974,7 +4782,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5012,7 +4820,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5050,7 +4858,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5088,7 +4896,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5126,7 +4934,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5164,7 +4972,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5202,7 +5010,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5240,7 +5048,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5278,7 +5086,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5316,7 +5124,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5344,7 +5152,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/11/Teatro-a-mil_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-31T17:22:46",
+      "discovered_at": "2027-01-01T17:38:40",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5356,7 +5164,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:46"
+          "seen_at": "2027-01-01T17:38:40"
         }
       ],
       "changes": [],
@@ -5394,7 +5202,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5432,7 +5240,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5470,7 +5278,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5508,7 +5316,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5546,7 +5354,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5584,7 +5392,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5612,7 +5420,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:46",
+      "discovered_at": "2027-01-01T17:38:40",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5624,7 +5432,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:46"
+          "seen_at": "2027-01-01T17:38:40"
         }
       ],
       "changes": [],
@@ -5652,7 +5460,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/12/Guerra-de-verano_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-31T17:22:46",
+      "discovered_at": "2027-01-01T17:38:40",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -5664,7 +5472,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:46"
+          "seen_at": "2027-01-01T17:38:40"
         }
       ],
       "changes": [],
@@ -5702,7 +5510,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5740,7 +5548,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5778,7 +5586,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5816,7 +5624,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5854,7 +5662,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5892,11 +5700,51 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "Día Regional del Teatro se celebrará con tres obras gratuitas en Iquique",
+      "description": null,
+      "date": "2027-01-09",
+      "end_date": null,
+      "time": null,
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Iquique",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Por confirmar",
+      "source": "Agenda Cultural del Ministerio de las Culturas",
+      "source_url": "https://www.cultura.gob.cl/eventos-actividades/dia-regional-del-teatro-se-celebrara-con-tres-obras-gratuitas-en-iquique/",
+      "source_type": "aggregator",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/guillermo-jorquera-reg-teatro-468x300.png",
+      "discovered_at": "2027-01-01T17:38:32",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Agenda Cultural del Ministerio de las Culturas",
+          "url": "https://www.cultura.gob.cl/eventos-actividades/dia-regional-del-teatro-se-celebrara-con-tres-obras-gratuitas-en-iquique/",
+          "type": "aggregator",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:32"
+        }
+      ],
+      "changes": [],
+      "region": "Tarapacá"
     },
     {
       "title": "Exposición \"Hasta que la muerte no nos separe\"",
@@ -5930,7 +5778,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -5968,7 +5816,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6006,11 +5854,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "Biblioteca en la plaza: trueque y lectura: Vacaciones de verano en GAM 2027",
+      "description": "¡Este verano, los libros salen a la plaza!",
+      "date": "2027-01-09",
+      "end_date": "2027-01-30",
+      "time": "12:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Central",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/biblioteca-en-la-plaza-trueque-y-lectura/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Rueque_de_librosVacaciones_de_ver.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/biblioteca-en-la-plaza-trueque-y-lectura/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "Exposición \"Hasta que la muerte no nos separe\"",
@@ -6044,7 +5930,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6082,7 +5968,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6120,7 +6006,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6158,11 +6044,163 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "A qué suena una obra: Vacaciones de verano en GAM 2027",
+      "description": "¿Te imaginas cómo suena una obra de arte? ¿Qué sonidos esconden sus imágenes, colores y materiales?",
+      "date": "2027-01-12",
+      "end_date": null,
+      "time": "11:00",
+      "end_time": "11:00",
+      "venue": "Centro Gabriela Mistral - GAM - Sala C2 (Edificio B, piso —1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/a-que-suena-una-obra/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/VacacionesInterprestacionSonora.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/a-que-suena-una-obra/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Jóvenes mediadores: Vacaciones de verano 2027",
+      "description": "¿Te interesa el arte, descubrir nuevas formas de expresión y compartir tus ideas con otras personas?",
+      "date": "2027-01-12",
+      "end_date": "2027-01-21",
+      "time": "15:30",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Sala B2 (Edificio B, piso 2)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/jovenes-mediadores/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Jovenes_mediadores__Vacaciones_de.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/jovenes-mediadores/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Activación Pepo antes y después de condorito: Vacaciones de verano en GAM 2027",
+      "description": "¿Sabías que detrás de Condorito existe un universo de personajes, historias y dibujos creados por uno de los grandes humoristas gráficos de Chile?",
+      "date": "2027-01-12",
+      "end_date": "2027-01-19",
+      "time": "16:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Sala de Artes Visuales (Edificio B, piso —1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/activacion-pepo-antes-y-despues-de-condorito/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/MundoPepoVacaciones_de_verano.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/activacion-pepo-antes-y-despues-de-condorito/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "La fiesta del té: Vacaciones de verano en GAM 2027",
+      "description": "¿Te imaginas compartir una mesa con el Sombrerero Loco, resolver adivinanzas disparatadas e inventar historias donde todo es posible?",
+      "date": "2027-01-12",
+      "end_date": "2027-01-14",
+      "time": "16:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - BiblioGAM (Edificio A, piso 3)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/la-fiesta-del-te/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Fiesta_de_te__Vacaciones_de_veran.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/la-fiesta-del-te/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "PARQUE EN VERANO 2027",
@@ -6196,11 +6234,49 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "Exposición El Valle de los Moomin (activación): Vacaciones de verano en GAM 2027",
+      "description": "¿Conoces a los Moomin? ¡Ven a descubrir un mundo lleno de aventuras, personajes entrañables e historias sorprendentes!",
+      "date": "2027-01-13",
+      "end_date": "2027-01-20",
+      "time": "11:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - BiblioGAM (Edificio A, piso 3)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/valle-de-los-moomin-activacion/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/moomin_1.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/valle-de-los-moomin-activacion/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "La novicia rebelde",
@@ -6224,7 +6300,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:43",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6236,7 +6312,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:43"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6264,7 +6340,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:43",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6276,7 +6352,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:43"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6314,11 +6390,87 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "El sonido de los Polinizadores - activación: Vacaciones de verano en GAM 2027",
+      "description": "¿Te has detenido a escuchar los sonidos de un jardín? ¿Sabes qué relaciones existen entre las plantas, los insectos y las personas?",
+      "date": "2027-01-14",
+      "end_date": "2027-01-21",
+      "time": "10:30",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Zócalo",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores-activacion-2027/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/polinizadores__Vacaciones_de_vera.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/el-sonido-de-los-polinizadores-activacion-2027/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Hablemos de fósiles con la Sociedad Paleontológica de Chile: Vacaciones de verano 2027",
+      "description": "¿Qué secretos esconden los fósiles? ¿Cómo podemos conocer animales que vivieron hace millones de años?",
+      "date": "2027-01-14",
+      "end_date": null,
+      "time": "15:30",
+      "end_time": "15:30",
+      "venue": "Centro Gabriela Mistral - GAM - Sala C1 (Edificio B, piso —1)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/hablemos-de-fosiles-con-la-sociedad-paleontologica-de-chile-spach/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/SPACH_Vacaciones_de_verano.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/hablemos-de-fosiles-con-la-sociedad-paleontologica-de-chile-spach/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "PARQUE EN VERANO 2027",
@@ -6352,11 +6504,87 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
       "region": "Valparaíso"
+    },
+    {
+      "title": "Descubriendo GAM (sensorial): Vacaciones de verano en GAM 2027",
+      "description": "¿Sabías que GAM es un edificio lleno de historias, secretos y curiosidades por descubrir?",
+      "date": "2027-01-15",
+      "end_date": "2027-01-22",
+      "time": "11:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Central",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/descubriendo-gam-sensorial/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/edificio_GAM_4.2e16d0ba.fill-1200x630.jpg",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/descubriendo-gam-sensorial/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Ciudades posibles: Vacaciones de verano en GAM 2027",
+      "description": "¿Qué podemos crear con una simple caja de cartón? ¡Todo lo que nuestra imaginación nos permita!",
+      "date": "2027-01-15",
+      "end_date": "2027-01-22",
+      "time": "16:30",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Oriente",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/ciudades-posibles/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Ciudadesposibles_Vacaciones_de_ve.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/ciudades-posibles/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "MFEST 2027",
@@ -6380,7 +6608,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.m100.cl/wp-content/uploads/2026/12/mfest27_slidehome_1920x1488.jpg",
-      "discovered_at": "2026-12-31T17:22:46",
+      "discovered_at": "2027-01-01T17:38:40",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6392,7 +6620,45 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:46"
+          "seen_at": "2027-01-01T17:38:40"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Laboratorios Abiertos MIM: Señales interactivas: Vacaciones de verano en GAM 2027",
+      "description": "¿Te gustaría programar tus propias creaciones, controlar dispositivos tecnológicos y diseñar experiencias que reaccionen a tus movimientos?",
+      "date": "2027-01-18",
+      "end_date": "2027-01-22",
+      "time": "11:00",
+      "end_time": null,
+      "venue": "Centro Gabriela Mistral - GAM - BiblioGAM (Edificio A, piso 3)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/senales-interactivas/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Senales_Vacaciones_de_verano.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/senales-interactivas/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
         }
       ],
       "changes": [],
@@ -6420,7 +6686,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/dpcv2027-10-400x300.jpeg",
-      "discovered_at": "2026-12-31T17:22:30",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6432,11 +6698,87 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:30"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
       "region": "Aysén"
+    },
+    {
+      "title": "Jardín de Gabriela: Vacaciones de verano en GAM 2027",
+      "description": "¡Los fines de semana en GAM son una oportunidad para jugar, crear y descubrir en familia!",
+      "date": "2027-01-23",
+      "end_date": null,
+      "time": "11:00",
+      "end_time": "11:00",
+      "venue": "Centro Gabriela Mistral - GAM - Plaza Central",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Comunidad",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/jardin-de-gabriela-2027/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Jardin_de_Gabriela_Vacaciones_de_.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/jardin-de-gabriela-2027/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Jornada de juegos de mesa: Vacaciones de verano en GAM 2027",
+      "description": "¿Te gustan los desafíos, los juegos de estrategia o simplemente compartir un buen momento con otras personas?",
+      "date": "2027-01-23",
+      "end_date": null,
+      "time": "11:00",
+      "end_time": "11:00",
+      "venue": "Centro Gabriela Mistral - GAM - BiblioGAM (Edificio A, piso 3)",
+      "address": "Av. Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": 0,
+      "price_status": "free",
+      "status": "Confirmado",
+      "source": "Centro Cultural Gabriela Mistral (GAM)",
+      "source_url": "https://gam.cl/es/que-hacer-en-gam/actividades/jornada-juegos-de-mesa/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": "https://gam.cl/media/images/Juegos_de_MesaVacaciones_de_veran.2e16d0ba.fill-1200x630.png",
+      "discovered_at": "2027-01-01T17:38:47",
+      "changed_at": null,
+      "tags": [],
+      "sources": [
+        {
+          "name": "Centro Cultural Gabriela Mistral (GAM)",
+          "url": "https://gam.cl/es/que-hacer-en-gam/actividades/jornada-juegos-de-mesa/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:47"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     },
     {
       "title": "Unidad de Públicos y Territorios extiende la apertura de su Refugio Climático en CEINA con nuevas actividades culturales gratuitas",
@@ -6460,7 +6802,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": "https://www.cultura.gob.cl/wp-content/uploads/2026/12/refugio-climaatico-450x300.jpg",
-      "discovered_at": "2026-12-31T17:22:30",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6472,7 +6814,7 @@
           "type": "aggregator",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:30"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6510,7 +6852,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:09"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6548,7 +6890,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6586,7 +6928,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6624,7 +6966,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:11"
+          "seen_at": "2027-01-01T17:38:03"
         }
       ],
       "changes": [],
@@ -6652,7 +6994,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:43",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6664,7 +7006,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:43"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6692,7 +7034,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:43",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6704,7 +7046,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:43"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6732,7 +7074,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:22:43",
+      "discovered_at": "2027-01-01T17:38:32",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6744,7 +7086,7 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:22:43"
+          "seen_at": "2027-01-01T17:38:32"
         }
       ],
       "changes": [],
@@ -6772,7 +7114,7 @@
       "source_priority": 1,
       "official": true,
       "image_url": null,
-      "discovered_at": "2026-12-31T17:23:12",
+      "discovered_at": "2027-01-01T17:39:05",
       "changed_at": null,
       "tags": [
         "ficha sin datos estructurados"
@@ -6784,38 +7126,78 @@
           "type": "venue",
           "priority": 1,
           "official": true,
-          "seen_at": "2026-12-31T17:23:12"
+          "seen_at": "2027-01-01T17:39:05"
         }
       ],
       "changes": [],
       "region": "Maule"
+    },
+    {
+      "title": "Tristán e Isolda",
+      "description": null,
+      "date": "2027-04-01",
+      "end_date": null,
+      "time": "18:00",
+      "end_time": null,
+      "venue": null,
+      "address": null,
+      "commune": "Santiago",
+      "category": "Cultura",
+      "audience": null,
+      "access": null,
+      "price_value": null,
+      "price_status": "pending",
+      "status": "Por confirmar",
+      "source": "Teatro Municipal de Santiago",
+      "source_url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
+      "source_type": "venue",
+      "source_priority": 1,
+      "official": true,
+      "image_url": null,
+      "discovered_at": "2027-01-01T17:38:32",
+      "changed_at": null,
+      "tags": [
+        "ficha sin datos estructurados"
+      ],
+      "sources": [
+        {
+          "name": "Teatro Municipal de Santiago",
+          "url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
+          "type": "venue",
+          "priority": 1,
+          "official": true,
+          "seen_at": "2027-01-01T17:38:32"
+        }
+      ],
+      "changes": [],
+      "region": "Metropolitana"
     }
   ],
   "runs": [
     {
       "source_name": "Agenda Cultural del Ministerio de las Culturas",
       "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:30",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:32",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 22,
       "events_found": 3,
       "events_inserted": 3,
       "events_merged": 0,
-      "possible_found": 1,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Centro Cultural Gabriela Mistral (GAM)",
       "source_url": "https://gam.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:53",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:47",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 1,
-      "events_inserted": 0,
+      "events_found": 14,
+      "events_inserted": 13,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -6823,22 +7205,22 @@
     {
       "source_name": "Centro Cultural La Moneda",
       "source_url": "https://www.cclm.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:27",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:21",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
       "events_found": 0,
       "events_inserted": 0,
       "events_merged": 0,
-      "possible_found": 0,
+      "possible_found": 1,
       "error": null
     },
     {
       "source_name": "ChileCultura (Ministerio de las Culturas)",
       "source_url": "https://chilecultura.gob.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:11",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:05",
       "ok": 0,
       "http_status": 403,
       "pages_fetched": 0,
@@ -6851,27 +7233,27 @@
     {
       "source_name": "Matucana 100",
       "source_url": "https://www.m100.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:46",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:40",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
       "events_found": 5,
       "events_inserted": 4,
       "events_merged": 0,
-      "possible_found": 1,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Parque Cultural de Valparaíso",
       "source_url": "https://parquecultural.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:23:11",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:39:23",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 50,
-      "events_inserted": 27,
+      "events_found": 47,
+      "events_inserted": 12,
       "events_merged": 0,
       "possible_found": 0,
       "error": null
@@ -6879,22 +7261,22 @@
     {
       "source_name": "Teatro Municipal de Santiago",
       "source_url": "https://www.municipal.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:43",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:32",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 25,
-      "events_found": 6,
-      "events_inserted": 6,
+      "events_found": 7,
+      "events_inserted": 7,
       "events_merged": 0,
-      "possible_found": 1,
+      "possible_found": 0,
       "error": null
     },
     {
       "source_name": "Teatro Municipal de Temuco",
       "source_url": "https://www.teatromunicipaltemuco.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:22:56",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:38:51",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 1,
@@ -6907,8 +7289,8 @@
     {
       "source_name": "Teatro Regional del Maule",
       "source_url": "https://www.teatroregional.cl/",
-      "started_at": "2026-12-31T17:22:09",
-      "finished_at": "2026-12-31T17:23:12",
+      "started_at": "2027-01-01T17:38:03",
+      "finished_at": "2027-01-01T17:39:05",
       "ok": 1,
       "http_status": 200,
       "pages_fetched": 16,
@@ -6921,64 +7303,64 @@
   ],
   "source_state": {
     "Agenda Cultural del Ministerio de las Culturas": {
-      "last_checked_at": "2026-12-31T17:22:30",
-      "last_success_at": "2026-12-31T17:22:30",
+      "last_checked_at": "2027-01-01T17:38:32",
+      "last_success_at": "2027-01-01T17:38:32",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 24
     },
     "Centro Cultural Gabriela Mistral (GAM)": {
-      "last_checked_at": "2026-12-31T17:22:53",
-      "last_success_at": "2026-12-31T17:22:53",
+      "last_checked_at": "2027-01-01T17:38:47",
+      "last_success_at": "2027-01-01T17:38:47",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Centro Cultural La Moneda": {
-      "last_checked_at": "2026-12-31T17:22:27",
-      "last_success_at": "2026-12-31T17:22:27",
+      "last_checked_at": "2027-01-01T17:38:21",
+      "last_success_at": "2027-01-01T17:38:21",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "ChileCultura (Ministerio de las Culturas)": {
-      "last_checked_at": "2026-12-31T17:22:11",
+      "last_checked_at": "2027-01-01T17:38:05",
       "last_success_at": null,
       "last_http_status": 403,
-      "consecutive_failures": 54,
+      "consecutive_failures": 55,
       "refresh_interval_hours": 24
     },
     "Matucana 100": {
-      "last_checked_at": "2026-12-31T17:22:46",
-      "last_success_at": "2026-12-31T17:22:46",
+      "last_checked_at": "2027-01-01T17:38:40",
+      "last_success_at": "2027-01-01T17:38:40",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Parque Cultural de Valparaíso": {
-      "last_checked_at": "2026-12-31T17:23:11",
-      "last_success_at": "2026-12-31T17:23:11",
+      "last_checked_at": "2027-01-01T17:39:23",
+      "last_success_at": "2027-01-01T17:39:23",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Santiago": {
-      "last_checked_at": "2026-12-31T17:22:43",
-      "last_success_at": "2026-12-31T17:22:43",
+      "last_checked_at": "2027-01-01T17:38:32",
+      "last_success_at": "2027-01-01T17:38:32",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Municipal de Temuco": {
-      "last_checked_at": "2026-12-31T17:22:56",
-      "last_success_at": "2026-12-31T17:22:56",
+      "last_checked_at": "2027-01-01T17:38:51",
+      "last_success_at": "2027-01-01T17:38:51",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
     },
     "Teatro Regional del Maule": {
-      "last_checked_at": "2026-12-31T17:23:12",
-      "last_success_at": "2026-12-31T17:23:12",
+      "last_checked_at": "2027-01-01T17:39:05",
+      "last_success_at": "2027-01-01T17:39:05",
       "last_http_status": 200,
       "consecutive_failures": 0,
       "refresh_interval_hours": 12
@@ -6986,26 +7368,6 @@
   },
   "skipped_by_cadence": [],
   "possible_events": [
-    {
-      "title": "31.12.2026 / Tarapacá",
-      "raw_text": "31.12.2026 / Tarapacá",
-      "date": "2026-12-31",
-      "commune": null,
-      "source": "Agenda Cultural del Ministerio de las Culturas",
-      "source_url": "https://www.cultura.gob.cl/agendacultural/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": null
-    },
-    {
-      "title": "Hasta el 31 de diciembre",
-      "raw_text": "Hasta el 31 de diciembre",
-      "date": "2026-12-31",
-      "commune": "Santiago",
-      "source": "Teatro Municipal de Santiago",
-      "source_url": "https://municipal.cl/",
-      "reason": "Texto con fecha futura sin datos estructurados",
-      "region": "Metropolitana"
-    },
     {
       "title": "Obra en exhibición hasta el 03 de enero | 2026",
       "raw_text": "Obra en exhibición hasta el 03 de enero | 2026",
@@ -8153,6 +8515,16 @@
       "commune": "Santiago",
       "source": "Teatro Municipal de Santiago",
       "source_url": "https://municipal.cl/espectaculos/aida-2027/",
+      "reason": "Texto con fecha futura sin datos estructurados",
+      "region": "Metropolitana"
+    },
+    {
+      "title": "Mis tickets",
+      "raw_text": "El filme estará disponible para ser visto desde el sábado 29 de agosto a las 20:00, y por un periodo de 24 horas. Los tickets podrán ser adquiridos a partir del viernes 21 de agosto.",
+      "date": "2027-08-29",
+      "commune": "Santiago",
+      "source": "Centro Cultural La Moneda",
+      "source_url": "https://www.cclm.cl/actividades/el-maestro-humberto-maturana/",
       "reason": "Texto con fecha futura sin datos estructurados",
       "region": "Metropolitana"
     }
